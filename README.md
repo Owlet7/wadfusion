@@ -87,23 +87,23 @@ The WadFusion options menu has an option to switch the Master Levels between the
 
 To integrate the Master Levels Rejects, you must include The Ultimate DOOM, DOOM II, Master Levels for DOOM II (either the original 20 WAD files, or preferably `masterlevels.wad` from the KEX-based re-release), and *all* of the following WADs:
 
-| Link to WAD                                                                                  | WAD filename            | MD5 hash code                      |
-| :------------------------------------------------------------------------------------------- | :---------------------- | :--------------------------------- |
-| [The C.P.U.](https://www.doomworld.com/idgames/levels/doom2/a-c/cpu)                         | `cpu.wad`               | `b346e39e3a3f60f9f6b09a3c68c00764` |
-| [Device One](https://www.doomworld.com/idgames/levels/doom2/d-f/device_1)                    | `device_1.wad`          | `7a377bf109886caaea83c5786ae1f711` |
-| [The D.M.Z.](https://www.doomworld.com/idgames/levels/doom2/d-f/dmz)                         | `dmz.wad`               | `ebc27a4459c932067a80b0ec01dcf122` |
-| [The Fury](https://www.doomworld.com/idgames/levels/doom2/a-c/cdk_fury)                      | `cdk_fury.wad`          | `149a79c153d7031f685b83d4d7379385` |
-| [The Enemy Inside](https://www.doomworld.com/idgames/levels/doom2/d-f/e_inside)              | `e_inside.wad`          | `185fea1f3ce7224c83620d29f6b36fd3` |
-| [The Hive](https://www.doomworld.com/idgames/levels/doom2/g-i/hive)                          | `hive.wad`              | `4cb405b9ae5bb04fd80dfc81ecb9960a` |
-| [Doom2 Map14 Homage](https://www.doomworld.com/idgames/levels/doom2/s-u/twm01)               | `TWM01.WAD`             | `f9134bb5449bc17a2c37cb207281cd95` |
-| [Mines of Titan](https://www.doomworld.com/idgames/levels/doom2/m-o/mines2)                  | `MINES.WAD`             | `b4e975d9a824759a45302ad3d3894dcc` |
-| [The Titan Anomaly](https://www.doomworld.com/idgames/levels/doom2/a-c/anomaly)              | `anomaly.wad`           | `00a605251b95e4a4853d09cfbc151399` |
-| [The Farside of Titan](https://www.doomworld.com/idgames/levels/doom2/d-f/farside)           | `FARSIDE.WAD`           | `857933d2018470d49a15381f34c124b6` |
-| [Trouble on Titan](https://www.doomworld.com/idgames/levels/doom2/s-u/trouble)               | `TROUBLE.WAD`           | `ee7a0adf490b495de1a4ad8388dbe3c6` |
-| [Dante's Gate](https://www.doomworld.com/idgames/levels/doom2/d-f/dante25)                   | `DANTE25.WAD`           | `bb8269f8ec1fe408ef946e48b2b185d1` |
-| [Crossing Acheron](https://www.doomworld.com/idgames/levels/doom2/a-c/achron22)              | `ACHRON22.WAD`          | `58fdafefd08cb2e1841aa49052ff78bd` |
-| [Caball](https://web.archive.org/web/20260426230100/http://doomshack.org/uploads/caball.zip) | `CABALL.WAD`            | `a4a7e7b33233014601e1ba74c5dae1fe` |
-| [Ultimate Doom The Way id Did](https://www.doomworld.com/idgames/levels/doom/s-u/udtwid)     | `UDTWiD.wad`            | `c04696a6abda5ed345b040065e2934c6` |
+| WAD                          | WAD filename            | MD5 hash code                      | Where to get                                                                                    |
+| :--------------------------- | :---------------------- | :--------------------------------- | :---------------------------------------------------------------------------------------------- |
+| The C.P.U.                   | `cpu.wad`               | `b346e39e3a3f60f9f6b09a3c68c00764` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom2/a-c/cpu)                      |
+| Device One                   | `device_1.wad`          | `7a377bf109886caaea83c5786ae1f711` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom2/d-f/device_1)                 |
+| The D.M.Z.                   | `dmz.wad`               | `ebc27a4459c932067a80b0ec01dcf122` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom2/d-f/dmz)                      |
+| The Fury                     | `cdk_fury.wad`          | `149a79c153d7031f685b83d4d7379385` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom2/a-c/cdk_fury)                 |
+| The Enemy Inside             | `e_inside.wad`          | `185fea1f3ce7224c83620d29f6b36fd3` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom2/d-f/e_inside)                 |
+| The Hive                     | `hive.wad`              | `4cb405b9ae5bb04fd80dfc81ecb9960a` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom2/g-i/hive)                     |
+| Doom2 Map14 Homage           | `TWM01.WAD`             | `f9134bb5449bc17a2c37cb207281cd95` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom2/s-u/twm01)                    |
+| Mines of Titan               | `MINES.WAD`             | `b4e975d9a824759a45302ad3d3894dcc` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom2/m-o/mines2)                   |
+| The Titan Anomaly            | `anomaly.wad`           | `00a605251b95e4a4853d09cfbc151399` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom2/a-c/anomaly)                  |
+| The Farside of Titan         | `FARSIDE.WAD`           | `857933d2018470d49a15381f34c124b6` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom2/d-f/farside)                  |
+| Trouble on Titan             | `TROUBLE.WAD`           | `ee7a0adf490b495de1a4ad8388dbe3c6` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom2/s-u/trouble)                  |
+| Dante's Gate                 | `DANTE25.WAD`           | `bb8269f8ec1fe408ef946e48b2b185d1` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom2/d-f/dante25)                  |
+| Crossing Acheron             | `ACHRON22.WAD`          | `58fdafefd08cb2e1841aa49052ff78bd` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom2/a-c/achron22)                 |
+| Caball                       | `CABALL.WAD`            | `a4a7e7b33233014601e1ba74c5dae1fe` | [Doomshack](https://web.archive.org/web/20260426230100/http://doomshack.org/uploads/caball.zip) |
+| Ultimate Doom The Way id Did | `UDTWiD.wad`            | `c04696a6abda5ed345b040065e2934c6` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom/s-u/udtwid)                    |
 
 > [!CAUTION]
 > [Works of the Masters](https://jp.itch.io/deluxe-master-levels) is not supported by WadFusion! Do not use the WADs included with it!
