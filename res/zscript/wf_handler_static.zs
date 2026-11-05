@@ -22,7 +22,7 @@ class WadFusionStaticHandler : StaticEventHandler
 {
 	String nextMap;
 	String intermission;
-	bool teeth;
+	bool masterLevelsTeeth;
 	
 	override void OnRegister()
 	{
@@ -59,7 +59,7 @@ class WadFusionStaticHandler : StaticEventHandler
 		{
 			nextMap = "";
 			intermission = "";
-			teeth = true;
+			masterLevelsTeeth = false;
 		}
 	}
 	
@@ -80,7 +80,7 @@ class WadFusionStaticHandler : StaticEventHandler
 				
 				if ( !CVar.FindCVar("wf_map_mlr").GetBool() )
 					mlPistolStarts.PushV(10, 11, 12, 13, 14, 15, 18, 20);
-				if ( CVar.FindCVar("wf_map_mlr").GetBool() || !teeth )
+				if ( CVar.FindCVar("wf_map_mlr").GetBool() || masterLevelsTeeth )
 					mlPistolStarts.PushV(19);
 				
 				for ( int i = 0; i < mlPistolStarts.Size(); i++ )
@@ -97,12 +97,12 @@ class WadFusionStaticHandler : StaticEventHandler
 	
 	override void WorldLinePreActivated(WorldEvent e)
 	{
-		// return false if ml_map18 was exited using the normal exit.
+		// return true if ml_map18 was exited using the normal exit.
 		// this is needed to support forcing a pistol start on ml_map19,
 		// without also forcing it for ml_map21
 		String mapName = Level.MapName.MakeLower();
 		if ( mapName == "ml_map18" && e.ActivatedLine.Special == 243 )
-			teeth = false;
+			masterLevelsTeeth = true;
 	}
 	
 	override void WorldTick()
