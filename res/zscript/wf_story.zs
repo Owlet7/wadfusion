@@ -130,12 +130,7 @@ extend class WadFusionStaticHandler
 			StoryStartIntermission();
 			
 			if ( compatTitlePics && Level.MapTime >= 1 || !compatTitlePics )
-			{
-				let isPistolStart = CVar.FindCVar("wf_compat_pistolstart").GetBool();
-				let pistolStart = CHANGELEVEL_RESETINVENTORY|CHANGELEVEL_RESETHEALTH|CHANGELEVEL_NOINTERMISSION;
-				
-				Level.ChangeLevel(nextMap, 0, isPistolStart ? pistolStart : CHANGELEVEL_NOINTERMISSION);
-			}
+				Level.ChangeLevel(nextMap, 0, CHANGELEVEL_NOINTERMISSION);
 		}
 	}
 	
