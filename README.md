@@ -60,26 +60,26 @@ For SIGIL and SIGIL II, all the filenames for different releases of those WADs a
 
 WadFusion will work with most versions of the supported WADs, but in order to generate a "best" version of `doom_fusion.ipk3`, it is recommended to use the following versions ([Master Levels Rejects](#master-levels-rejects) listed separately):
 
-| WAD                       | WAD filename            | MD5 hash code                      | Where to get                                                                                                                     |
-| :------------------------ | :---------------------- | :--------------------------------- | :------------------------------------------------------------------------------------------------------------------------------- |
-| DOOM                      | `DOOM.WAD`              | `1cd63c5ddff1bf8ce844237f580e9cf3` | Mail order from id Software in 1993                                                                                              |
-| The Ultimate DOOM         | `DOOM.WAD`              | `c4fe9fd920207691a9f493668e0a2083` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (DOS) (rename to `DOOMU.WAD`) |
-| DOOM II                   | `DOOM2.WAD`             | `25e1459ca71d321525f84628f45ca8cd` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (DOS)                         |
-| TNT: Evilution            | `TNT.WAD`               | `4e158d9953c79ccf97bd0663244cc6b6` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (DOS)                         |
-| The Plutonia Experiment   | `PLUTONIA.WAD`          | `75c8cf89566741fa9d22447604053bd7` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (DOS)                         |
-| Master Levels for DOOM II | `masterlevels.wad`      | `ab3ce78e085e50a61f6dff46aabbfaeb` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (KEX)                         |
-| No Rest for the Living    | `nerve.wad`             | `23422eb42833ac7b0dd59c0c7ae18a6f` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (KEX)                         |
-| SIGIL                     | `sigil.wad`             | `08ee05388c137db5f5d7996e89425b95` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (KEX)                         |
-| SIGIL II                  | `sigil2.wad`            | `953f65cf079d0ba9a25be2c407da7ec1` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (KEX)                         |
-| Legacy of Rust            | `id1.wad`               | `713c5a3c1734b1d55b2813a3dd0136d9` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (KEX)                         |
-| id Deathmatch Pack #1     | `iddm1.wad`             | `cb92010b8ec05f8924ac966a8ed95b74` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (KEX)                         |
-| DOOM + DOOM II Extras     | `extras.wad`            | `2e76d93d52ef64fb9db3cee2437c686b` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (KEX)                         |
-| SIGIL + Buckethead        | `SIGIL_V1_23_REG.wad`   | `25c5835ec5352c9587440b7403ff6e8f` | [The Romero Shop](https://romero.com/sigil)                                                                                      |
-| SIGIL II + THORR          | `SIGIL_II_MP3_V1_0.WAD` | `732fb8f9c470e857189c206a9279af74` | [The Romero Shop](https://romero.com/sigil)                                                                                      |
-| Tech Gone Bad             | `e1m8b.wad`             | `86e94729257b94f982dbe3e3a81e2679` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m8b)                                                |
-| Phobos Mission Control    | `e1m4b.wad`             | `ffce7f3a2e42ba779e211c4cf17fa591` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b)                                                |
-| Sewers                    | `SEWERS.WAD`            | `7b30cba8c9a79405a7240fd68eb013a5` | [ClassicDoom.com](https://classicdoom.com/xboxspec.htm)                                                                          |
-| Betray                    | `BETRAY.WAD`            | `2bb99c282627b58ef3c753a9544255b9` | [ClassicDoom.com](https://classicdoom.com/xboxspec.htm)                                                                          |
+| WAD                       | WAD filename             | MD5 hash code                      | Where to get                                                                                                                     |
+| :------------------------ | :----------------------- | :--------------------------------- | :------------------------------------------------------------------------------------------------------------------------------- |
+| DOOM                      | `DOOM.WAD`               | `1cd63c5ddff1bf8ce844237f580e9cf3` | Mail order from id Software in 1993                                                                                              |
+| The Ultimate DOOM         | `DOOM.WAD` / `DOOMU.WAD` | `c4fe9fd920207691a9f493668e0a2083` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (DOS)                         |
+| DOOM II                   | `DOOM2.WAD`              | `25e1459ca71d321525f84628f45ca8cd` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (DOS)                         |
+| TNT: Evilution            | `TNT.WAD`                | `4e158d9953c79ccf97bd0663244cc6b6` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (DOS)                         |
+| The Plutonia Experiment   | `PLUTONIA.WAD`           | `75c8cf89566741fa9d22447604053bd7` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (DOS)                         |
+| Master Levels for DOOM II | `masterlevels.wad`       | `ab3ce78e085e50a61f6dff46aabbfaeb` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (KEX)                         |
+| No Rest for the Living    | `nerve.wad`              | `23422eb42833ac7b0dd59c0c7ae18a6f` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (KEX)                         |
+| SIGIL                     | `sigil.wad`              | `08ee05388c137db5f5d7996e89425b95` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (KEX)                         |
+| SIGIL II                  | `sigil2.wad`             | `953f65cf079d0ba9a25be2c407da7ec1` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (KEX)                         |
+| Legacy of Rust            | `id1.wad`                | `713c5a3c1734b1d55b2813a3dd0136d9` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (KEX)                         |
+| id Deathmatch Pack #1     | `iddm1.wad`              | `cb92010b8ec05f8924ac966a8ed95b74` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (KEX)                         |
+| DOOM + DOOM II Extras     | `extras.wad`             | `2e76d93d52ef64fb9db3cee2437c686b` | [GOG](https://www.gog.com/en/game/doom_doom_ii) / [Steam](https://store.steampowered.com/app/2280) (KEX)                         |
+| SIGIL + Buckethead        | `SIGIL_V1_23_REG.wad`    | `25c5835ec5352c9587440b7403ff6e8f` | [The Romero Shop](https://romero.com/sigil)                                                                                      |
+| SIGIL II + THORR          | `SIGIL_II_MP3_V1_0.WAD`  | `732fb8f9c470e857189c206a9279af74` | [The Romero Shop](https://romero.com/sigil)                                                                                      |
+| Tech Gone Bad             | `e1m8b.wad`              | `86e94729257b94f982dbe3e3a81e2679` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m8b)                                                |
+| Phobos Mission Control    | `e1m4b.wad`              | `ffce7f3a2e42ba779e211c4cf17fa591` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b)                                                |
+| Sewers                    | `SEWERS.WAD`             | `7b30cba8c9a79405a7240fd68eb013a5` | [ClassicDoom.com](https://classicdoom.com/xboxspec.htm)                                                                          |
+| Betray                    | `BETRAY.WAD`             | `2bb99c282627b58ef3c753a9544255b9` | [ClassicDoom.com](https://classicdoom.com/xboxspec.htm)                                                                          |
 
 ## Master Levels Rejects
 
@@ -87,23 +87,23 @@ The WadFusion options menu has an option to switch the Master Levels between the
 
 To integrate the Master Levels Rejects, you must include The Ultimate DOOM, DOOM II, Master Levels for DOOM II (either the original 20 WAD files, or preferably `masterlevels.wad` from the KEX-based re-release), and *all* of the following WADs:
 
-| Link to WAD                                                                              | WAD file                | MD5 hash code                      |
-| :--------------------------------------------------------------------------------------- | :---------------------- | :--------------------------------- |
-| [The C.P.U.](https://www.doomworld.com/idgames/levels/doom2/a-c/cpu)                     | `cpu.wad`               | `b346e39e3a3f60f9f6b09a3c68c00764` |
-| [Device One](https://www.doomworld.com/idgames/levels/doom2/d-f/device_1)                | `device_1.wad`          | `7a377bf109886caaea83c5786ae1f711` |
-| [The D.M.Z.](https://www.doomworld.com/idgames/levels/doom2/d-f/dmz)                     | `dmz.wad`               | `ebc27a4459c932067a80b0ec01dcf122` |
-| [The Fury](https://www.doomworld.com/idgames/levels/doom2/a-c/cdk_fury)                  | `cdk_fury.wad`          | `149a79c153d7031f685b83d4d7379385` |
-| [The Enemy Inside](https://www.doomworld.com/idgames/levels/doom2/d-f/e_inside)          | `e_inside.wad`          | `185fea1f3ce7224c83620d29f6b36fd3` |
-| [The Hive](https://www.doomworld.com/idgames/levels/doom2/g-i/hive)                      | `hive.wad`              | `4cb405b9ae5bb04fd80dfc81ecb9960a` |
-| [Doom2 Map14 Homage](https://www.doomworld.com/idgames/levels/doom2/s-u/twm01)           | `TWM01.WAD`             | `f9134bb5449bc17a2c37cb207281cd95` |
-| [Mines of Titan](https://www.doomworld.com/idgames/levels/doom2/m-o/mines2)              | `MINES.WAD`             | `b4e975d9a824759a45302ad3d3894dcc` |
-| [The Titan Anomaly](https://www.doomworld.com/idgames/levels/doom2/a-c/anomaly)          | `anomaly.wad`           | `00a605251b95e4a4853d09cfbc151399` |
-| [The Farside of Titan](https://www.doomworld.com/idgames/levels/doom2/d-f/farside)       | `FARSIDE.WAD`           | `857933d2018470d49a15381f34c124b6` |
-| [Trouble on Titan](https://www.doomworld.com/idgames/levels/doom2/s-u/trouble)           | `TROUBLE.WAD`           | `ee7a0adf490b495de1a4ad8388dbe3c6` |
-| [Dante's Gate](https://www.doomworld.com/idgames/levels/doom2/d-f/dante25)               | `DANTE25.WAD`           | `bb8269f8ec1fe408ef946e48b2b185d1` |
-| [Crossing Acheron](https://www.doomworld.com/idgames/levels/doom2/a-c/achron22)          | `ACHRON22.WAD`          | `58fdafefd08cb2e1841aa49052ff78bd` |
-| [Caball](https://doomshack.org/uploads/caball.zip)                                       | `CABALL.WAD`            | `a4a7e7b33233014601e1ba74c5dae1fe` |
-| [Ultimate Doom The Way id Did](https://www.doomworld.com/idgames/levels/doom/s-u/udtwid) | `UDTWiD.wad`            | `c04696a6abda5ed345b040065e2934c6` |
+| Link to WAD                                                                                  | WAD filename            | MD5 hash code                      |
+| :------------------------------------------------------------------------------------------- | :---------------------- | :--------------------------------- |
+| [The C.P.U.](https://www.doomworld.com/idgames/levels/doom2/a-c/cpu)                         | `cpu.wad`               | `b346e39e3a3f60f9f6b09a3c68c00764` |
+| [Device One](https://www.doomworld.com/idgames/levels/doom2/d-f/device_1)                    | `device_1.wad`          | `7a377bf109886caaea83c5786ae1f711` |
+| [The D.M.Z.](https://www.doomworld.com/idgames/levels/doom2/d-f/dmz)                         | `dmz.wad`               | `ebc27a4459c932067a80b0ec01dcf122` |
+| [The Fury](https://www.doomworld.com/idgames/levels/doom2/a-c/cdk_fury)                      | `cdk_fury.wad`          | `149a79c153d7031f685b83d4d7379385` |
+| [The Enemy Inside](https://www.doomworld.com/idgames/levels/doom2/d-f/e_inside)              | `e_inside.wad`          | `185fea1f3ce7224c83620d29f6b36fd3` |
+| [The Hive](https://www.doomworld.com/idgames/levels/doom2/g-i/hive)                          | `hive.wad`              | `4cb405b9ae5bb04fd80dfc81ecb9960a` |
+| [Doom2 Map14 Homage](https://www.doomworld.com/idgames/levels/doom2/s-u/twm01)               | `TWM01.WAD`             | `f9134bb5449bc17a2c37cb207281cd95` |
+| [Mines of Titan](https://www.doomworld.com/idgames/levels/doom2/m-o/mines2)                  | `MINES.WAD`             | `b4e975d9a824759a45302ad3d3894dcc` |
+| [The Titan Anomaly](https://www.doomworld.com/idgames/levels/doom2/a-c/anomaly)              | `anomaly.wad`           | `00a605251b95e4a4853d09cfbc151399` |
+| [The Farside of Titan](https://www.doomworld.com/idgames/levels/doom2/d-f/farside)           | `FARSIDE.WAD`           | `857933d2018470d49a15381f34c124b6` |
+| [Trouble on Titan](https://www.doomworld.com/idgames/levels/doom2/s-u/trouble)               | `TROUBLE.WAD`           | `ee7a0adf490b495de1a4ad8388dbe3c6` |
+| [Dante's Gate](https://www.doomworld.com/idgames/levels/doom2/d-f/dante25)                   | `DANTE25.WAD`           | `bb8269f8ec1fe408ef946e48b2b185d1` |
+| [Crossing Acheron](https://www.doomworld.com/idgames/levels/doom2/a-c/achron22)              | `ACHRON22.WAD`          | `58fdafefd08cb2e1841aa49052ff78bd` |
+| [Caball](https://web.archive.org/web/20260426230100/http://doomshack.org/uploads/caball.zip) | `CABALL.WAD`            | `a4a7e7b33233014601e1ba74c5dae1fe` |
+| [Ultimate Doom The Way id Did](https://www.doomworld.com/idgames/levels/doom/s-u/udtwid)     | `UDTWiD.wad`            | `c04696a6abda5ed345b040065e2934c6` |
 
 > [!CAUTION]
 > [Works of the Masters](https://jp.itch.io/deluxe-master-levels) is not supported by WadFusion! Do not use the WADs included with it!
