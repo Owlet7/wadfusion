@@ -20,7 +20,7 @@
 
 version "4.14.3"
 
-const WF_VERSION = "1.6.2-dev";
+const WF_VERSION = "1.7.0-dev";
 
 #include "zscript/wf_handler.zs"
 #include "zscript/wf_handler_static.zs"
