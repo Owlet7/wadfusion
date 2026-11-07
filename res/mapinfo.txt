@@ -17,6 +17,7 @@ include mapinfo/maps_masterlevels_story.txt
 include mapinfo/maps_nerve.txt
 include mapinfo/maps_tnt.txt
 include mapinfo/maps_plutonia.txt
+include mapinfo/maps_kickdm.txt
 include mapinfo/maps_xbox.txt
 include mapinfo/maps_blackroom.txt
 include mapinfo/maps_sigil.txt

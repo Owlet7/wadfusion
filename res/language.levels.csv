@@ -120,6 +120,8 @@ ML_DANTES,,,Dante's Gate,,,,Dantes Pforte,,,,,,,,,I Cancelli di Dante,,,,,Brama 
 ML_ACHERON,,,Crossing Acheron,,,,Überquerung des Acheron,,,,,,,,,Attraversando l'Acheronte,,,,,Przejście Archeon,,,,Пересечение Ахерона,,,,,
 ML_CHIRON,,,Chiron,,,,,,,,,,,,,Chirone,,,,,,,,,Хирон,,,,,
 ML_LETHE,,,Waters of Lethe,,,,Gewässer von Lethe,,,,,,,,,Acque di Lethe,,,,,Wody Lete,,,,Воды Леты,,,,,
+,kick attack level name,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+HUSTR_KICKDM,,,Kick Attack!,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,blackroom warmup level names,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 HUSTR_E1M4B,,,Phobos Mission Control,,,,Phobos Missionsleitung,,,,,,,,,Centro di Controllo di Phobos,,,,,Centrum Kontroli Fobosa,,,,Центр управления Фобоса,,,,,
 HUSTR_E1M8B,,,Tech Gone Bad,,,,Fehlerhafte Technik,,,,,,,,,Tecnologia Marcia,,,,,Popsuta technologia,,,,Испортившаяся технология,,,,,

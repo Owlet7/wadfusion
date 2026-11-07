@@ -1,0 +1,23 @@
+// Kick Attack! maps
+
+defaultmap
+{
+	SuckTime = 1
+	Sky1 = "SKY1"
+	TitlePatch = "KWILV00", 1
+	Author = "$WF_AU_WILLITS"
+}
+
+map KA_E1M1 "$HUSTR_KICKDM"
+{
+	// The sky gets replaced by texture substitution compatibility options
+	Music = "$MUSIC_E1M1"
+	ExitPic = "$IN_EPI1"
+	InterMusic = "$MUSIC_INTER"
+	BorderTexture = "FLOOR7_2"
+}
+
+map KA_MAP01 "$HUSTR_KICKDM"
+{
+	Music = "$MUSIC_RUNNIN"
+}

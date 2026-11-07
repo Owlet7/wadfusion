@@ -57,6 +57,13 @@ episode WF_NEWGAME_ML_MAP01
 	Optional
 }
 
+episode WF_NEWGAME_KICKDM
+{
+	Name = "$WF_EPISODE_KICKDM"
+	PicName = "M_KICKDM"
+	Optional
+}
+
 episode WF_NEWGAME_NV_MAP01
 {
 	Name = "$TXT_D2E2"
