@@ -64,6 +64,7 @@ SRC_WAD_DIR = ['source_wads/']
 DEST_DIR = 'temp/'
 DEST_DIR_MUS = DEST_DIR + 'music/'
 DEST_DIR_GRAPHICS = DEST_DIR + 'graphics/'
+DEST_DIR_SPRITES = DEST_DIR + 'sprites/'
 DEST_FILENAME = 'doom_fusion.ipk3'
 LOG_FILENAME = 'wadfusion.log'
 
@@ -278,7 +279,7 @@ def declare_data():
         'id1', 'iddm1', 'extras',
         'doomunity', 'doom2unity', 'tntunity', 'plutoniaunity',
         'doomkex', 'doom2kex', 'tntkex', 'plutoniakex',
-        'masterlevels', 'nerve'
+        'masterlevels', 'nerve', 'kickdm', 'kickdm2'
     ]
     
     # wads to search for and report if found
@@ -294,6 +295,7 @@ def declare_data():
         'cpu', 'device_1', 'dmz', 'cdk_fury', 'e_inside',
         'hive', 'twm01', 'mines', 'anomaly', 'farside',
         'trouble', 'dante25', 'achron22', 'udtwid', 'caball',
+        'kickdm', 'kickdm2',
         'nerve', 'id1', 'iddm1', 'tnt', 'plutonia',
         'sewers', 'betray', 'e1m4b', 'e1m8b', 'extras',
         'doomunity', 'doom2unity', 'tntunity', 'plutoniaunity',
@@ -320,6 +322,10 @@ def declare_data():
         'sounds_id1', 'sprites_id1'
     ]
     
+    KICKDM_LUMPS = [
+        'graphics_kickdm', 'patches_kickdm', 'sounds_kickdm', 'sprites_kickdm'
+    ]
+    
     # lists of lumps to extract from each IWAD
     WAD_LUMP_LISTS = {
         'doom': COMMON_LUMPS + DOOM1_LUMPS + ['graphics_doom1_registered'],
@@ -334,6 +340,8 @@ def declare_data():
         SIGIL2_MP3_WAD: ['music_sigil2_shreds'],
         'id1': ID1_LUMPS,
         'iddm1': [],
+        'kickdm': KICKDM_LUMPS + ['graphics_kickdm1'],
+        'kickdm2': KICKDM_LUMPS + ['data_kickdm2', 'graphics_kickdm2', 'patches_kickdm2'],
         # widescreen assets from unity and kex ports
         'doomunity': ['graphics_doom1_unity'],
         'doom2unity': ['graphics_doom2_unity'],
@@ -358,6 +366,8 @@ def declare_data():
         'nerve': 'NV_',
         # master levels not processed like other wads, bespoke prefix lookup
         'masterlevels': 'ML_',
+        'kickdm': 'KA_',
+        'kickdm2': 'KA_',
         SIGIL_WAD: '',
         SIGIL2_WAD: '',
         'id1': 'LR_',
@@ -816,6 +826,15 @@ def move_help2():
         logs('  Moving %s lump to %s' % (old_name, new_name))
         os.rename(old_name, new_name)
 
+def move_kickdm_berserk():
+    # the kick attack berserk sprite lump gets extracted to the base directory first
+    logs('Moving KATRA0 lump if present...')
+    old_name = DEST_DIR + 'KATRA0.lmp'
+    new_name = DEST_DIR_SPRITES + 'KATRA0.lmp'
+    if path.exists(old_name):
+        logs('  Moving %s lump to %s' % (old_name, new_name))
+        os.rename(old_name, new_name)
+
 def rename_ogg():
     # remove .lmp file extension from Andrew Hulshult's IDKFA .ogg music if it's present
     logs('Renaming OGG music lumps if present...')
@@ -1000,6 +1019,14 @@ def extract_iwads():
         if iwad_name == 'doomu' and doom_is_retail():
             logg('  ERROR: Skipping doomu.wad as doom.wad appears to also be the retail version', error=True)
             continue
+        if iwad_name == 'kickdm':
+            if not doom_is_registered():
+                if not doomu_is_retail():
+                    logg('  ERROR: Skipping kickdm.wad as registered or retail doom.wad is not present', error=True)
+                    continue
+        if iwad_name == 'kickdm2' and not get_wad_filename('doom2'):
+            logg('  ERROR: Skipping kickdm2.wad as doom2.wad is not present', error=True)
+            continue
         logs('Processing WAD %s...' % iwad_name)
         extract_lumps(iwad_name)
         prefix = WAD_MAP_PREFIXES.get(iwad_name, None)
@@ -1151,6 +1178,8 @@ def extract():
                 copy_id1_doom1_skies()
     # move the HELP2 graphics lump from the base directory to the graphics folder
     move_help2()
+    # move the kick attack berserk sprite lump from the base directory to the sprites folder
+    move_kickdm_berserk()
     # rename file extensions of Sigil mp3 music
     rename_mp3()
     # rename file extensions of Andrew Hulshult's IDKFA soundtrack ogg music
@@ -1263,6 +1292,14 @@ def get_eps(wads_found):
             eps += ['The Vulcan Abyss', 'Counterfeit Eden']
         elif wadname == 'iddm1' and 'doom2' in wads_found:
             eps += ['id Deathmatch Pack #1']
+        elif (wadname == 'kickdm' and (doom_is_registered() or doomu_is_retail())) or (wadname == 'kickdm2' and 'doom2' in wads_found):
+            if wadname == 'kickdm2' and 'kickdm' in wads_found and (doom_is_registered() or doomu_is_retail()):
+                continue
+            else:
+                if ('kickdm' in wads_found and (doom_is_registered() or doomu_is_retail())) and ('kickdm2' in wads_found and 'doom2' in wads_found):
+                    extra += ' (both versions)'
+                eps += ['Kick Attack' + extra]
+                extra = ''
     return eps
 
 def pk3_compress():

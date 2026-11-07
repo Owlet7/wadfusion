@@ -44,6 +44,7 @@ Here is the official list of WADs that WadFusion will recognize:
 - Legacy of Rust (`id1.wad` and `iddm1.wad` from the [KEX-based re-release](https://doomwiki.org/wiki/Doom_%2B_Doom_II))
 - Xbox secret levels (`sewers.wad` and `betray.wad` from the [original Xbox port of DOOM](https://doomwiki.org/wiki/Xbox))
 - Tech Gone Bad and Phobos Mission Control (`e1m8b.wad` and `e1m4b.wad`, John Romero's map remakes)
+- Kick Attack (`kickdm.wad` and `kickdm2.wad`, a Tim Willits level for RC Cola, included in some releases of Quake)
 - Extras (`extras.wad` from the [Unity](https://doomwiki.org/wiki/Doom_Classic_Unity_port) or [KEX-based](https://doomwiki.org/wiki/Doom_%2B_Doom_II) re-releases)
 
 If IWADs from the Unity or KEX-based re-releases are also included (must be named `doomunity.wad`, `doom2unity.wad`, `tntunity.wad`, `plutoniaunity.wad` or `doomkex.wad`, `doom2kex.wad`, `tntkex.wad`, `plutoniakex.wad`), WadFusion will extract the official widescreen assets from them. These versions can also be used as the main IWADs for extraction, but do keep in mind that they are censored, and that WadFusion already comes with optional super-ultrawide assets.
@@ -55,6 +56,8 @@ None of the "official add-on" content from the Unity or KEX-based re-releases of
 For SIGIL and SIGIL II, all the filenames for different releases of those WADs are also recognized; you shouldn't have to rename your original files. If the registered versions of SIGIL or SIGIL II are included, WadFusion will extract both MIDI and MP3 soundtracks from them, which can be toggled from the WadFusion options menu. The MP3 versions aren't supported on their own, the MIDI versions must be included alongside them.
 
 [Tech Gone Bad](https://doomwiki.org/wiki/Tech_Gone_Bad) and [Phobos Mission Control](https://doomwiki.org/wiki/Phobos_Mission_Control) are levels that were made as a warm-up exercise for John Romero's cancelled game, Blackroom. If they're included, enabling them in the WadFusion options menu will replace E1M8 or E1M4 in the Knee-Deep in the Dead episode.
+
+[Kick Attack!](https://doomwiki.org/wiki/Kick_Attack!) is a level that was designed by Tim Willits as part of a promotional campaign for RC Cola's (now discontinued) soda brand Kick. Originally released through Kick's website, it was later bundled with some registered copies of Quake. Either the version designed for DOOM or DOOM II can be used. If both are included, either version can be chosen from the WadFusion options menu.
 
 ## Recommended WADs
 
@@ -80,6 +83,8 @@ WadFusion will work with most versions of the supported WADs, but in order to ge
 | Phobos Mission Control    | `e1m4b.wad`              | `ffce7f3a2e42ba779e211c4cf17fa591` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom/Ports/d-f/e1m4b)                                                |
 | Sewers                    | `SEWERS.WAD`             | `7b30cba8c9a79405a7240fd68eb013a5` | [ClassicDoom.com](https://classicdoom.com/xboxspec.htm)                                                                          |
 | Betray                    | `BETRAY.WAD`             | `2bb99c282627b58ef3c753a9544255b9` | [ClassicDoom.com](https://classicdoom.com/xboxspec.htm)                                                                          |
+| Kick Attack! for DOOM     | `kickdm.wad`             | `46a98c9551f577161a7d1c4629a73ea1` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom/j-l/kickdm)                                                     |
+| Kick Attack! for DOOM II  | `kickdm2.wad`            | `ed7b317f9cfb00c151efe11a488fad6e` | [/idgames archive](https://www.doomworld.com/idgames/levels/doom2/j-l/kickdm2)                                                   |
 
 ## Master Levels Rejects
 
