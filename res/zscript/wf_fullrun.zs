@@ -31,6 +31,7 @@ extend class WadFusionStaticHandler
 				String endMap = mapName.Mid(11);
 				int fullRun = CVar.FindCVar("wf_fullrun").GetInt();
 				let fullRunMasterLevels = CVar.FindCVar("wf_fullrun_ml").GetBool();
+				let fullRunKickDM = CVar.FindCVar("wf_fullrun_kickdm").GetBool();
 				let fullRunCast = CVar.FindCVar("wf_fullrun_cast").GetBool();
 				let fullRunLoop = CVar.FindCVar("wf_fullrun_loop").GetBool();
 				
@@ -46,6 +47,8 @@ extend class WadFusionStaticHandler
 						"e6m8",
 						"map30",
 						"masterlevels",
+						"ka_e1m1",
+						"ka_map01",
 						"nv_map08",
 						"lr_map07",
 						"lr_map14",
@@ -63,6 +66,8 @@ extend class WadFusionStaticHandler
 						"e6m1",
 						"map01",
 						"ml_map01",
+						"kickdm",
+						"kickdm",
 						"nv_map01",
 						"lr_map01",
 						"lr_map08",
@@ -88,6 +93,15 @@ extend class WadFusionStaticHandler
 										break;
 									}
 								}
+								if ( fullRunKickDM && newGameFullRun1[j] == "kickdm" && endMap != "ka_e1m1")
+								{
+									if ( Wads.CheckNumForFullName("maps/ka_e1m1.wad") != -1 ||
+										 Wads.CheckNumForFullName("maps/ka_map01.wad") != -1 )
+									{
+										nextMap = "wf_newgame_kickdm";
+										break;
+									}
+								}
 							}
 						}
 					}
@@ -103,6 +117,8 @@ extend class WadFusionStaticHandler
 						"map30",
 						"e4m8",
 						"masterlevels",
+						"ka_e1m1",
+						"ka_map01",
 						"tn_map30",
 						"pl_map30",
 						"nv_map08",
@@ -120,6 +136,8 @@ extend class WadFusionStaticHandler
 						"map01",
 						"e4m1",
 						"ml_map01",
+						"kickdm",
+						"kickdm",
 						"tn_map01",
 						"pl_map01",
 						"nv_map01",
@@ -147,6 +165,15 @@ extend class WadFusionStaticHandler
 										break;
 									}
 								}
+								if ( fullRunKickDM && newGameFullRun2[j] == "kickdm" && endMap != "ka_e1m1")
+								{
+									if ( Wads.CheckNumForFullName("maps/ka_e1m1.wad") != -1 ||
+										 Wads.CheckNumForFullName("maps/ka_map01.wad") != -1 )
+									{
+										nextMap = "wf_newgame_kickdm";
+										break;
+									}
+								}
 							}
 						}
 					}
@@ -165,6 +192,8 @@ extend class WadFusionStaticHandler
 						"map30",
 						"nv_map08",
 						"masterlevels",
+						"ka_e1m1",
+						"ka_map01",
 						"tn_map30",
 						"pl_map30",
 						"lr_map07",
@@ -182,6 +211,8 @@ extend class WadFusionStaticHandler
 						"map01",
 						"nv_map01",
 						"ml_map01",
+						"kickdm",
+						"kickdm",
 						"tn_map01",
 						"pl_map01",
 						"lr_map01",
@@ -206,6 +237,15 @@ extend class WadFusionStaticHandler
 										break;
 									}
 								}
+								if ( fullRunKickDM && newGameFullRun3[j] == "kickdm" && endMap != "ka_e1m1")
+								{
+									if ( Wads.CheckNumForFullName("maps/ka_e1m1.wad") != -1 ||
+										 Wads.CheckNumForFullName("maps/ka_map01.wad") != -1 )
+									{
+										nextMap = "wf_newgame_kickdm";
+										break;
+									}
+								}
 							}
 						}
 					}
@@ -221,6 +261,8 @@ extend class WadFusionStaticHandler
 					"e6m8",
 					"map30",
 					"masterlevels",
+					"ka_e1m1",
+					"ka_map01",
 					"nv_map08",
 					"lr_map07",
 					"lr_map14",
@@ -238,6 +280,8 @@ extend class WadFusionStaticHandler
 					"Doom1_Ep6_Fusion_FullRun_Off",
 					"Inter_Cast",
 					"MasterLevels_End",
+					"KickDM1_End",
+					"KickDM2_End",
 					"Inter_Cast",
 					"Id1_Ep1_Fusion_FullRun_Off",
 					"Id1Cast",
@@ -255,6 +299,8 @@ extend class WadFusionStaticHandler
 					"Doom1_Ep6_Fusion_FullRun",
 					"Inter_Cast_Fusion_FullRun",
 					"MasterLevels_End_Fusion_FullRun",
+					"KickDM1_End_FullRun",
+					"KickDM2_End_FullRun",
 					"Inter_Cast_Fusion_FullRun_NoCredits",
 					"Id1_Ep1_Fusion_FullRun",
 					"Id1Cast_Fusion_FullRun",
@@ -272,6 +318,8 @@ extend class WadFusionStaticHandler
 					"Doom1_Ep6_Fusion_FullRun",
 					"Doom2_End_Fusion_FullRun_NoCast",
 					"MasterLevels_End_Fusion_FullRun_NoCast",
+					"KickDM1_End_FullRun",
+					"KickDM2_End_FullRun",
 					"Doom2_End_Fusion_FullRun_NoCast_NoCredits",
 					"Id1_Ep1_Fusion_FullRun",
 					"Id1_End_Fusion_FullRun_NoCast",
@@ -309,9 +357,11 @@ extend class WadFusionStaticHandler
 			}
 		}
 		
+		String masterLevelsEndGame = CVar.FindCVar("wf_map_mlr").GetBool() ? "ml_map43" : "ml_map20";
+		
 		if ( CVar.FindCVar("wf_compat_nextmap").GetBool() )
 		{
-			if ( mapName == GetMasterLevelsEndGame() )
+			if ( mapName == masterLevelsEndGame || mapName == "ml_map43" )
 				Level.NextMap = "wf_endgame_masterlevels";
 			else if ( mapName == "e1m8b" )
 				Level.NextMap = "wf_endgame_e1m8";
@@ -322,7 +372,8 @@ extend class WadFusionStaticHandler
 				mapName == "e5m8" ||
 				mapName == "e6m8" ||
 				mapName == "map30" ||
-				mapName == "ml_map43" ||
+				mapName == "ka_e1m1" ||
+				mapName == "ka_map01" ||
 				mapName == "nv_map08" ||
 				mapName == "lr_map07" ||
 				mapName == "lr_map14" ||
@@ -332,13 +383,5 @@ extend class WadFusionStaticHandler
 				Level.NextMap = "wf_endgame_"..mapName;
 			}
 		}
-	}
-	
-	String GetMasterLevelsEndGame()
-	{
-		if ( CVar.FindCVar("wf_map_mlr").GetBool() )
-			return "ml_map43";
-		else
-			return "ml_map20";
 	}
 }

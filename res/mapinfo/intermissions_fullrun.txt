@@ -380,6 +380,26 @@ intermission MasterLevels_End_Fusion_FullRun_NoCast
 	Link = Doom2_End_Fusion_FullRun_NoCast_NoCredits
 }
 
+// Kick Attack
+
+intermission KickDM1_End_FullRun
+{
+	Image
+	{
+		Background = "CREDITKA"
+		Music = "$MUSIC_VICTOR"
+	}
+}
+
+intermission KickDM2_End_FullRun
+{
+	Image
+	{
+		Background = "CREDITKA"
+		Music = "$MUSIC_EVIL"
+	}
+}
+
 // Cast
 
 intermission Inter_Cast_Fusion_FullRun

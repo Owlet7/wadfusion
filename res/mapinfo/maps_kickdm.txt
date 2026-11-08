@@ -11,6 +11,7 @@ defaultmap
 map KA_E1M1 "$HUSTR_KICKDM"
 {
 	// The sky gets replaced by texture substitution compatibility options
+	Next = EndSequence, "KickAttack1_End"
 	Music = "$MUSIC_E1M1"
 	ExitPic = "$IN_EPI1"
 	InterMusic = "$MUSIC_INTER"
@@ -19,5 +20,6 @@ map KA_E1M1 "$HUSTR_KICKDM"
 
 map KA_MAP01 "$HUSTR_KICKDM"
 {
+	Next = EndSequence, "KickAttack2_End"
 	Music = "$MUSIC_RUNNIN"
 }

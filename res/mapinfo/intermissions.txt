@@ -98,6 +98,28 @@ intermission MasterLevels_End
 	Link = Inter_Cast
 }
 
+// Kick Attack
+
+intermission KickDM1_End
+{
+	Image
+	{
+		Background = "CREDITKA"
+		Music = "$MUSIC_VICTOR"
+	}
+	Link = KickDM1_End
+}
+
+intermission KickDM2_End
+{
+	Image
+	{
+		Background = "CREDITKA"
+		Music = "$MUSIC_EVIL"
+	}
+	Link = KickDM2_End
+}
+
 // Cast
 
 intermission Inter_Cast_Tnt

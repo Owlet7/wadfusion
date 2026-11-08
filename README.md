@@ -127,16 +127,17 @@ It can be enabled from the WadFusion options menu, and is available in three con
 | Thy Flesh Consumed      | Hell On Earth           | Thy Flesh Consumed      |
 | SIGIL                   | Thy Flesh Consumed      | SIGIL                   |
 | SIGIL II                | Master Levels           | SIGIL II                |
-| Hell On Earth           | TNT: Evilution          | Hell On Earth           |
-| Master Levels           | The Plutonia Experiment | No Rest for the Living  |
-| No Rest for the Living  | No Rest for the Living  | Master Levels           |
+| Hell On Earth           | Kick Attack             | Hell On Earth           |
+| Master Levels           | TNT: Evilution          | No Rest for the Living  |
+| Kick Attack             | The Plutonia Experiment | Master Levels           |
+| No Rest for the Living  | No Rest for the Living  | Kick Attack             |
 | The Vulcan Abyss        | SIGIL                   | TNT: Evilution          |
 | Counterfeit Eden        | SIGIL II                | The Plutonia Experiment |
 | TNT: Evilution          | The Vulcan Abyss        | The Vulcan Abyss        |
 | The Plutonia Experiment | Counterfeit Eden        | Counterfeit Eden        |
 
 > [!TIP]
-> Whether or not the Master Levels are included in a Full Run can also be toggled from the WadFusion options menu.
+> Whether or not the Master Levels and Kick Attack are included in a Full Run can also be toggled from the WadFusion options menu.
 
 ## Absolute Beginner's Guide
 
