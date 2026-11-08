@@ -201,6 +201,86 @@ intermission MasterLevels_Title
 	}
 }
 
+intermission KickDM1_Title
+{
+	Image
+	{
+		Background = "TITLEK1"
+		Music = "NULL"
+	}
+}
+
+intermission KickDM1_Title_Intro
+{
+	Image
+	{
+		Background = "TITLEK1"
+		Music = "NULL"
+	}
+	Wiper {}
+	Link = KickDM1_Intro
+}
+
+intermission KickDM1_Intro
+{
+	TextScreen
+	{
+		Text = "$KICKDMINTRO1"
+		Background = "FLOOR7_2", 1
+		Music = "$MUSIC_VICTOR"
+	}
+	
+	TextScreen
+	{
+		Text = "$KICKDMINTRO2"
+	}
+	
+	TextScreen
+	{
+		Text = "$KICKDMINTRO3"
+	}
+}
+
+intermission KickDM2_Title
+{
+	Image
+	{
+		Background = "TITLEK2"
+		Music = "NULL"
+	}
+}
+
+intermission KickDM2_Title_Intro
+{
+	Image
+	{
+		Background = "TITLEK2"
+		Music = "NULL"
+	}
+	Wiper {}
+	Link = KickDM2_Intro
+}
+
+intermission KickDM2_Intro
+{
+	TextScreen
+	{
+		Text = "$KICKDMINTRO1"
+		Background = "GRNROCK", 1
+		Music = "$MUSIC_READ_M"
+	}
+	
+	TextScreen
+	{
+		Text = "$KICKDMINTRO2"
+	}
+	
+	TextScreen
+	{
+		Text = "$KICKDMINTRO3"
+	}
+}
+
 intermission Nerve_Title
 {
 	Image

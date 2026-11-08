@@ -37,6 +37,19 @@ extend class WadFusionStaticHandler
 		if ( mapName.Left(10) == "wf_newgame" )
 		{
 			nextMap = mapName.Mid(11);
+			let sigilMusic = CVar.FindCVar("wf_mus_sigilmp3").GetBool();
+			let sigil2Music = CVar.FindCVar("wf_mus_sigil2mp3").GetBool();
+			let kickDM1CVar = CVar.FindCVar("wf_map_kickdm1").GetBool();
+			bool kickDM1 = false;
+			
+			if ( ( kickDM1CVar && Wads.CheckNumForFullName("maps/ka_e1m1.wad") != -1 ) ||
+				 Wads.CheckNumForFullName("maps/ka_map01.wad") == -1 )
+			{
+				kickDM1 = true;
+			}
+			
+			if ( nextMap == "kickdm" )
+				nextMap = kickDM1 ? "ka_e1m1" : "ka_map01";
 			
 			string newGameEpisodes[] =
 			{
@@ -48,6 +61,7 @@ extend class WadFusionStaticHandler
 				"e6m1",
 				"map01",
 				"ml_map01",
+				kickDM1 ? "ka_e1m1" : "ka_map01",
 				"nv_map01",
 				"lr_map01",
 				"lr_map08",
@@ -61,10 +75,11 @@ extend class WadFusionStaticHandler
 				"d_intro",
 				"d_intro",
 				"d_intro",
-				GetSigilIntroMusic(),
-				GetSigil2IntroMusic(),
+				sigilMusic ? "s_introa" : "s_intro",
+				sigil2Music ? "s2_intra" : "s2_intro",
 				"d_dm2ttl",
 				"d_dm2ttl",
+				kickDM1 ? "d_intro" : "d_dm2ttl",
 				"d_dm2ttl",
 				"x_dm2ttl",
 				"x_dm2ttl",
@@ -82,6 +97,7 @@ extend class WadFusionStaticHandler
 				"Sigil2_Title",
 				"Doom2_Title",
 				"MasterLevels_Title",
+				kickDM1 ? "KickDM1_Title" : "KickDM2_Title",
 				"Nerve_Title",
 				"Id1_Title",
 				"Id1_Title",
@@ -99,6 +115,7 @@ extend class WadFusionStaticHandler
 				"Sigil2_Title_Intro",
 				"Doom2_Title_Intro",
 				"MasterLevels_Title",
+				kickDM1 ? "KickDM1_Title_Intro" : "KickDM2_Title_Intro",
 				"Nerve_Title_Intro",
 				"Id1_Title_Intro",
 				"Id1_Title",
@@ -172,21 +189,5 @@ extend class WadFusionStaticHandler
 			Level.StartIntermission(intermission, FSTATE_INLEVELNOWIPE);
 		else if ( Level.MapTime == 0 )
 			EventHandler.SendNetworkEvent("IntermissionStoryEvent");
-	}
-	
-	string GetSigilIntroMusic()
-	{
-		if ( CVar.FindCVar("wf_mus_sigilmp3").GetBool() )
-			return "s_introa";
-		else
-			return "s_intro";
-	}
-	
-	string GetSigil2IntroMusic()
-	{
-		if ( CVar.FindCVar("wf_mus_sigil2mp3").GetBool() )
-			return "s2_intra";
-		else
-			return "s2_intro";
 	}
 }

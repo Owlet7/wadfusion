@@ -29,6 +29,7 @@ extend class WadFusionStaticHandler
 		CVar.FindCVar("wf_map_e1m4b").ResetToDefault();
 		CVar.FindCVar("wf_map_mlr").ResetToDefault();
 		CVar.FindCVar("wf_map_mlr_story").ResetToDefault();
+		CVar.FindCVar("wf_map_kickdm1").ResetToDefault();
 		CVar.FindCVar("wf_intros").ResetToDefault();
 		CVar.FindCVar("wf_fullrun").ResetToDefault();
 		CVar.FindCVar("wf_fullrun_ml").ResetToDefault();

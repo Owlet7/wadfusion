@@ -1056,6 +1056,8 @@ def add_newgame():
         RES_FILES += ['maps/WF_NEWGAME_MAP01.wad']
     if masterlevels_is_complete() or (get_wad_filename('masterlevels') and get_wad_filename('doom2')):
         RES_FILES += ['maps/WF_NEWGAME_ML_MAP01.wad']
+    if (get_wad_filename('kickdm') and (doom_is_registered() or doomu_is_retail())) or (get_wad_filename('kickdm2') and get_wad_filename('doom2')):
+        RES_FILES += ['maps/WF_NEWGAME_KICKDM.wad']
     if get_wad_filename('nerve'):
         RES_FILES += ['maps/WF_NEWGAME_NV_MAP01.wad']
     if get_wad_filename('tnt'):
