@@ -35,7 +35,10 @@ class WadFusionHandler : EventHandler
 		if ( CVar.FindCVar("wf_compat_texswap_ml").GetBool() && texSwapAll <= 0 )
 			DoMasterLevelsTextureReplacements();
 		if ( CVar.FindCVar("wf_compat_texswap_kickdm").GetBool() && texSwapAll <= 0 )
-			DoKickDMTextureReplacements();
+		{
+			if ( CVar.FindCVar("wf_map_kickdm_sbt").GetBool() ) // "sbt" stands for "sounds, billboards, and textures"
+				DoKickDmTextureReplacements();
+		}
 		
 		// temporary fix for the exit sector sky in the kex version of map20
 		// should be removed when gzdoom adds support for skydefs

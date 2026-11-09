@@ -241,6 +241,15 @@ intermission KickDM1_Intro
 	}
 }
 
+intermission KickDM1_Title_Vanilla
+{
+	Image
+	{
+		Background = "TITLED1"
+		Music = "NULL"
+	}
+}
+
 intermission KickDM2_Title
 {
 	Image
@@ -278,6 +287,15 @@ intermission KickDM2_Intro
 	TextScreen
 	{
 		Text = "$KICKDMINTRO3"
+	}
+}
+
+intermission KickDM2_Title_Vanilla
+{
+	Image
+	{
+		Background = "TITLED2"
+		Music = "NULL"
 	}
 }
 

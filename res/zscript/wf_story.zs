@@ -39,17 +39,22 @@ extend class WadFusionStaticHandler
 			nextMap = mapName.Mid(11);
 			let sigilMusic = CVar.FindCVar("wf_mus_sigilmp3").GetBool();
 			let sigil2Music = CVar.FindCVar("wf_mus_sigil2mp3").GetBool();
-			let kickDM1CVar = CVar.FindCVar("wf_map_kickdm1").GetBool();
-			bool kickDM1 = false;
+			let kickDm1CVar = CVar.FindCVar("wf_map_kickdm1").GetBool();
+			bool kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
+			bool kickDm1 = false;
 			
-			if ( ( kickDM1CVar && Wads.CheckNumForFullName("maps/ka_e1m1.wad") != -1 ) ||
+			if ( ( kickDm1CVar && Wads.CheckNumForFullName("maps/ka_e1m1.wad") != -1 ) ||
 				 Wads.CheckNumForFullName("maps/ka_map01.wad") == -1 )
 			{
-				kickDM1 = true;
+				kickDm1 = true;
 			}
 			
+			let kickDmTitle = kickDm1 ? "KickDM1_Title_Vanilla" : "KickDM2_Title_Vanilla";
+			let kickDmSbtTitle = kickDm1 ? "KickDM1_Title" : "KickDM2_Title";
+			let kickDmSbtTitleIntro = kickDm1 ? "KickDM1_Title_Intro" : "KickDM2_Title_Intro";
+			
 			if ( nextMap == "kickdm" )
-				nextMap = kickDM1 ? "ka_e1m1" : "ka_map01";
+				nextMap = kickDm1 ? "ka_e1m1" : "ka_map01";
 			
 			string newGameEpisodes[] =
 			{
@@ -61,7 +66,7 @@ extend class WadFusionStaticHandler
 				"e6m1",
 				"map01",
 				"ml_map01",
-				kickDM1 ? "ka_e1m1" : "ka_map01",
+				kickDm1 ? "ka_e1m1" : "ka_map01",
 				"nv_map01",
 				"lr_map01",
 				"lr_map08",
@@ -79,7 +84,7 @@ extend class WadFusionStaticHandler
 				sigil2Music ? "s2_intra" : "s2_intro",
 				"d_dm2ttl",
 				"d_dm2ttl",
-				kickDM1 ? "d_intro" : "d_dm2ttl",
+				kickDm1 ? "d_intro" : "d_dm2ttl",
 				"d_dm2ttl",
 				"x_dm2ttl",
 				"x_dm2ttl",
@@ -97,7 +102,7 @@ extend class WadFusionStaticHandler
 				"Sigil2_Title",
 				"Doom2_Title",
 				"MasterLevels_Title",
-				kickDM1 ? "KickDM1_Title" : "KickDM2_Title",
+				kickDmSbt ? (kickDmSbtTitle) : (kickDmTitle),
 				"Nerve_Title",
 				"Id1_Title",
 				"Id1_Title",
@@ -115,7 +120,7 @@ extend class WadFusionStaticHandler
 				"Sigil2_Title_Intro",
 				"Doom2_Title_Intro",
 				"MasterLevels_Title",
-				kickDM1 ? "KickDM1_Title_Intro" : "KickDM2_Title_Intro",
+				kickDmSbt ? (kickDmSbtTitleIntro) : (kickDmTitle),
 				"Nerve_Title_Intro",
 				"Id1_Title_Intro",
 				"Id1_Title",

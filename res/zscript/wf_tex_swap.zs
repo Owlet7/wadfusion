@@ -230,7 +230,7 @@ extend class WadFusionHandler
 		}
 	}
 	
-	void DoKickDMTextureReplacements()
+	void DoKickDmTextureReplacements()
 	{
 		// detect kickdm (kick attack) style map name
 		string mapName = Level.MapName.MakeLower();
