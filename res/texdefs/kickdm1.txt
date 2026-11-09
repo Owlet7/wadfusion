@@ -1,0 +1,62 @@
+
+// uses modified WALL02_2 patch renamed to KAWAL022
+// renamed from LITE2 to avoid Doom1 conflict
+Texture "LITE2K", 64, 128
+{
+	Patch "KAWAL022", 0, 56
+	Patch "KAWAL022", 0, 0
+	Patch "FLAMP", 5, 0
+	Patch "FLAMP", 35, 0
+}
+
+// uses modified WALL02_2 patch renamed to KAWAL022
+// renamed from SW1BRN1 to avoid Doom2 conflict (also in Doom1) (also in kickdm2)
+Texture "SW1BR1K1", 64, 128
+{
+	Patch "KAWAL022", 0, 56
+	Patch "KAWAL022", 0, 0
+	Patch "SW3S0", 16, 75
+}
+
+// uses modified SW1S0 patch renamed to KASW1S0
+// renamed from SW1STONE to avoid Doom2 conflict (also in Doom1) (also in kickdm2)
+Texture "SW1STNK1", 64, 128
+{
+	Patch "WALL01_1", 0, 0
+	Patch "WALL01_2", 16, 0
+	Patch "WALL01_3", 32, 0
+	Patch "WALL01_4", 48, 0
+	Patch "WALL01_1", 0, 72
+	Patch "WALL01_2", 16, 72
+	Patch "WALL01_3", 32, 72
+	Patch "WALL01_4", 48, 72
+	Patch "W33_8", 0, 64
+	Patch "W33_8", 0, 120
+	Patch "KASW1S0", 16, 72
+}
+
+// uses modified WALL02_2 patch renamed to KAWAL022
+// renamed from SW2BRN1 to avoid Doom2 conflict (also in Doom1) (also in kickdm2)
+Texture "SW2BR1K1", 64, 128
+{
+	Patch "KAWAL022", 0, 56
+	Patch "KAWAL022", 0, 0
+	Patch "SW3S1", 16, 75
+}
+
+// uses modified SW1S1 patch renamed to KASW1S1
+// renamed from SW2STONE to avoid Doom2 conflict (also in Doom1) (also in kickdm2)
+Texture "SW2STNK1", 64, 128
+{
+	Patch "WALL01_1", 0, 0
+	Patch "WALL01_2", 16, 0
+	Patch "WALL01_3", 32, 0
+	Patch "WALL01_4", 48, 0
+	Patch "WALL01_1", 0, 72
+	Patch "WALL01_2", 16, 72
+	Patch "WALL01_3", 32, 72
+	Patch "WALL01_4", 48, 72
+	Patch "W33_8", 0, 64
+	Patch "W33_8", 0, 120
+	Patch "KASW1S1", 16, 72
+}

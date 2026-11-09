@@ -26,7 +26,7 @@ extend class WadFusionHandler
 	{
 		// detect doom1 style map name
 		string mapName = Level.MapName.MakeLower();
-		if ( mapName.Left(1) == "e" && mapName.Mid(2, 1) == "m" )
+		if ( ( mapName.Left(1) == "e" && mapName.Mid(2, 1) == "m" ) || mapName == "ka_e1m1" )
 		{
 			// replace doom1 textures that are different from doom2
 			Level.ReplaceTextures("BIGDOOR7", "BIGDOR7A", TexMan.NOT_FLAT);
@@ -227,6 +227,83 @@ extend class WadFusionHandler
 			
 			if ( TexMan.GetName(Level.SkyTexture1) == "SKY4" )
 				Level.ChangeSky(TexMan.CheckForTexture("MSKY7"), Level.SkyTexture2);
+		}
+	}
+	
+	void DoKickDMTextureReplacements()
+	{
+		// detect kickdm (kick attack) style map name
+		string mapName = Level.MapName.MakeLower();
+		string mapPrefix = mapName.Left(3);
+		if ( mapPrefix == "ka_" )
+		{
+			// replace kickdm textures that are different from common textures
+			Level.ReplaceTextures("BROVINE" , "BROVINEK", TexMan.NOT_FLAT); // different from doom1
+			Level.ReplaceTextures("BROWN1"  , "BROWN1K" , TexMan.NOT_FLAT);
+			Level.ReplaceTextures("CRATE1"  , "CRATE1K" , TexMan.NOT_FLAT);
+			Level.ReplaceTextures("CRATE2"  , "CRATE2K" , TexMan.NOT_FLAT);
+			Level.ReplaceTextures("CRATE3"  , "CRATE3K" , TexMan.NOT_FLAT); // different from doom2
+			Level.ReplaceTextures("CRATELIT", "CRATELIK", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("CRATWIDE", "CRATWIDK", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("DOOR3"   , "DOOR3K"  , TexMan.NOT_FLAT);
+			Level.ReplaceTextures("METAL"   , "METALK"  , TexMan.NOT_FLAT);
+			Level.ReplaceTextures("STARGR2" , "STARGR2K", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("STARTAN2", "STARTN2K", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW1BRCOM", "SW1BRCMK", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW1BRN2" , "SW1BRN2K", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW1BRNGN", "SW1BRNGK", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW1COMM" , "SW1COMMK", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW1DIRT" , "SW1DIRTK", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW1GRAY1", "SW1GRA1K", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW1METAL", "SW1METLK", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW1STON1", "SW1STN1K", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW1STRTN", "SW1STRTK", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW1VINE" , "SW1VINEK", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW2BRCOM", "SW2BRCMK", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW2BRN2" , "SW2BRN2K", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW2BRNGN", "SW2BRNGK", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW2COMM" , "SW2COMMK", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW2DIRT" , "SW2DIRTK", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW2GRAY1", "SW2GRA1K", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW2METAL", "SW2METLK", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW2STON1", "SW2STN1K", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW2STRTN", "SW2STRTK", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW2VINE" , "SW2VINEK", TexMan.NOT_FLAT);
+		}
+		if ( mapName == "ka_e1m1" )
+		{
+			// replace kickdm textures that are different from doom1
+			Level.ReplaceTextures("LITE2"   , "LITE2K"  , TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW1BRN1" , "SW1BR1K1", TexMan.NOT_FLAT); // also in kickdm2
+			Level.ReplaceTextures("SW1STONE", "SW1STNK1", TexMan.NOT_FLAT); // also in kickdm2
+			Level.ReplaceTextures("SW2BRN1" , "SW2BR1K1", TexMan.NOT_FLAT); // also in kickdm2
+			Level.ReplaceTextures("SW2STONE", "SW2STNK1", TexMan.NOT_FLAT); // also in kickdm2
+		}
+		else if ( mapName == "ka_map01" )
+		{
+			// replace kickdm textures that are different from doom2
+			Level.ReplaceTextures("BRONZE1" , "BRONZE1K", TexMan.NOT_FLAT); // uses kickdm2 patches
+			Level.ReplaceTextures("METAL2"  , "METAL2K" , TexMan.NOT_FLAT); // uses kickdm2 patches
+			Level.ReplaceTextures("TEKGREN1", "TEKGRN1K", TexMan.NOT_FLAT); // uses kickdm2 patches
+			Level.ReplaceTextures("TEKGREN2", "TEKGRN2K", TexMan.NOT_FLAT); // uses kickdm2 patches
+			Level.ReplaceTextures("TEKGREN3", "TEKGRN3K", TexMan.NOT_FLAT); // uses kickdm2 patches
+			Level.ReplaceTextures("TEKLITE" , "TEKLITEK", TexMan.NOT_FLAT); // uses kickdm2 patches
+			Level.ReplaceTextures("SW1BRIK" , "SW1BRIKK", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW1BRN1" , "SW1BR1K2", TexMan.NOT_FLAT); // also in kickdm1 and doom1
+			Level.ReplaceTextures("SW1MET2" , "SW1MET2K", TexMan.NOT_FLAT); // uses kickdm2 patches
+			Level.ReplaceTextures("SW1MOD1" , "SW1MOD1K", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW1STARG", "SW1STARK", TexMan.NOT_FLAT); // also in doom1
+			Level.ReplaceTextures("SW1STON2", "SW1STN2K", TexMan.NOT_FLAT); // also in doom1
+			Level.ReplaceTextures("SW1STONE", "SW1STNK2", TexMan.NOT_FLAT); // also in kickdm1 and doom1
+			Level.ReplaceTextures("SW1TEK"  , "SW1TEKK" , TexMan.NOT_FLAT); // uses kickdm2 patches
+			Level.ReplaceTextures("SW2BRIK" , "SW2BRIKK", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW2BRN1" , "SW2BR1K2", TexMan.NOT_FLAT); // also in kickdm1 and doom1
+			Level.ReplaceTextures("SW2MET2" , "SW2MET2K", TexMan.NOT_FLAT); // uses kickdm2 patches
+			Level.ReplaceTextures("SW2MOD1" , "SW2MOD1K", TexMan.NOT_FLAT);
+			Level.ReplaceTextures("SW2STARG", "SW2STARK", TexMan.NOT_FLAT); // also in doom1
+			Level.ReplaceTextures("SW2STON2", "SW2STN2K", TexMan.NOT_FLAT); // also in doom1
+			Level.ReplaceTextures("SW2STONE", "SW2STNK2", TexMan.NOT_FLAT); // also in kickdm1 and doom1
+			Level.ReplaceTextures("SW2TEK"  , "SW2TEKK" , TexMan.NOT_FLAT); // uses kickdm2 patches
 		}
 	}
 }

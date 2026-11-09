@@ -1088,6 +1088,12 @@ def add_textures():
         texfile.write('#include "texdefs/masterlevels.txt"\n')
     if masterlevelsrejects_is_complete():
         texfile.write('#include "texdefs/masterlevelsrejects.txt"\n')
+    if ((doom_is_registered() or doomu_is_retail()) and get_wad_filename('kickdm')) or (get_wad_filename('doom2') and get_wad_filename('kickdm2')):
+        texfile.write('#include "texdefs/kickdm.txt"\n')
+    if (doom_is_registered() or doomu_is_retail()) and get_wad_filename('kickdm'):
+        texfile.write('#include "texdefs/kickdm1.txt"\n')
+    if get_wad_filename('doom2') and get_wad_filename('kickdm2'):
+        texfile.write('#include "texdefs/kickdm2.txt"\n')
 
 def map_exists(map_name):
     map_name += '.wad'
@@ -1135,6 +1141,12 @@ def add_textures_patch():
         texfile.write('#include "texdefs/masterlevels.txt"\n')
     if map_exists('ml_map22'):
         texfile.write('#include "texdefs/masterlevelsrejects.txt"\n')
+    if map_exists('ka_e1m1') or map_exists('ka_map01'):
+        texfile.write('#include "texdefs/kickdm.txt"\n')
+    if map_exists('ka_e1m1'):
+        texfile.write('#include "texdefs/kickdm1.txt"\n')
+    if map_exists('ka_map01'):
+        texfile.write('#include "texdefs/kickdm2.txt"\n')
 
 def copy_resources():
     for src_file in RES_FILES:

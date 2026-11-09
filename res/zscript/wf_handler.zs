@@ -34,6 +34,8 @@ class WadFusionHandler : EventHandler
 			DoId1TextureReplacements();
 		if ( CVar.FindCVar("wf_compat_texswap_ml").GetBool() && texSwapAll <= 0 )
 			DoMasterLevelsTextureReplacements();
+		if ( CVar.FindCVar("wf_compat_texswap_kickdm").GetBool() && texSwapAll <= 0 )
+			DoKickDMTextureReplacements();
 		
 		// temporary fix for the exit sector sky in the kex version of map20
 		// should be removed when gzdoom adds support for skydefs
@@ -63,6 +65,8 @@ class WadFusionHandler : EventHandler
 			case 10: DoTextureReplacementsAllMlrFarside(); break;
 			case 11: DoTextureReplacementsAllMlrTrouble(); break;
 			case 12: DoTextureReplacementsAllMlrUdtwid();  break;
+			case 13: DoTextureReplacementsAllKickDM1();    break;
+			case 14: DoTextureReplacementsAllKickDM2();    break;
 		}
 		
 		if ( CVar.FindCVar("wf_compat_changemusic").GetBool() )

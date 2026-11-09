@@ -267,4 +267,76 @@ extend class WadFusionHandler
 				Level.ChangeSky(TexMan.CheckForTexture("MSKY7"), Level.SkyTexture2);
 		}
 	}
+	
+	void DoTextureReplacementsAllKickDM()
+	{
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_00").GetBool() ) Level.ReplaceTextures("BROVINE" , "BROVINEK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_01").GetBool() ) Level.ReplaceTextures("BROWN1"  , "BROWN1K" , TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_02").GetBool() ) Level.ReplaceTextures("CRATE1"  , "CRATE1K" , TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_03").GetBool() ) Level.ReplaceTextures("CRATE2"  , "CRATE2K" , TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_04").GetBool() ) Level.ReplaceTextures("CRATE3"  , "CRATE3K" , TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_05").GetBool() ) Level.ReplaceTextures("CRATELIT", "CRATELIK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_06").GetBool() ) Level.ReplaceTextures("CRATWIDE", "CRATWIDK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_07").GetBool() ) Level.ReplaceTextures("DOOR3"   , "DOOR3K"  , TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_08").GetBool() ) Level.ReplaceTextures("METAL"   , "METALK"  , TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_09").GetBool() ) Level.ReplaceTextures("STARGR2" , "STARGR2K", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_10").GetBool() ) Level.ReplaceTextures("STARTAN2", "STARTN2K", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_11").GetBool() ) Level.ReplaceTextures("SW1BRCOM", "SW1BRCMK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_12").GetBool() ) Level.ReplaceTextures("SW1BRN2" , "SW1BRN2K", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_13").GetBool() ) Level.ReplaceTextures("SW1BRNGN", "SW1BRNGK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_14").GetBool() ) Level.ReplaceTextures("SW1COMM" , "SW1COMMK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_15").GetBool() ) Level.ReplaceTextures("SW1DIRT" , "SW1DIRTK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_16").GetBool() ) Level.ReplaceTextures("SW1GRAY1", "SW1GRA1K", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_17").GetBool() ) Level.ReplaceTextures("SW1METAL", "SW1METLK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_18").GetBool() ) Level.ReplaceTextures("SW1STON1", "SW1STN1K", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_19").GetBool() ) Level.ReplaceTextures("SW1STRTN", "SW1STRTK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_20").GetBool() ) Level.ReplaceTextures("SW1VINE" , "SW1VINEK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_21").GetBool() ) Level.ReplaceTextures("SW2BRCOM", "SW2BRCMK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_22").GetBool() ) Level.ReplaceTextures("SW2BRN2" , "SW2BRN2K", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_23").GetBool() ) Level.ReplaceTextures("SW2BRNGN", "SW2BRNGK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_24").GetBool() ) Level.ReplaceTextures("SW2COMM" , "SW2COMMK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_25").GetBool() ) Level.ReplaceTextures("SW2DIRT" , "SW2DIRTK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_26").GetBool() ) Level.ReplaceTextures("SW2GRAY1", "SW2GRA1K", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_27").GetBool() ) Level.ReplaceTextures("SW2METAL", "SW2METLK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_28").GetBool() ) Level.ReplaceTextures("SW2STON1", "SW2STN1K", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_29").GetBool() ) Level.ReplaceTextures("SW2STRTN", "SW2STRTK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_30").GetBool() ) Level.ReplaceTextures("SW2VINE" , "SW2VINEK", TexMan.NOT_FLAT);
+	}
+	
+	void DoTextureReplacementsAllKickDM1()
+	{
+		DoTextureReplacementsAllKickDM();
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_31").GetBool() ) Level.ReplaceTextures("LITE2"   , "LITE2K"  , TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_32").GetBool() ) Level.ReplaceTextures("SW1BRN1" , "SW1BR1K1", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_33").GetBool() ) Level.ReplaceTextures("SW1STONE", "SW1STNK1", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_34").GetBool() ) Level.ReplaceTextures("SW2BRN1" , "SW2BR1K1", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_35").GetBool() ) Level.ReplaceTextures("SW2STONE", "SW2STNK1", TexMan.NOT_FLAT);
+	}
+	
+	void DoTextureReplacementsAllKickDM2()
+	{
+		DoTextureReplacementsAllKickDM();
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_36").GetBool() ) Level.ReplaceTextures("BRONZE1" , "BRONZE1K", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_37").GetBool() ) Level.ReplaceTextures("METAL2"  , "METAL2K" , TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_38").GetBool() ) Level.ReplaceTextures("TEKGREN1", "TEKGRN1K", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_39").GetBool() ) Level.ReplaceTextures("TEKGREN2", "TEKGRN2K", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_40").GetBool() ) Level.ReplaceTextures("TEKGREN3", "TEKGRN3K", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_41").GetBool() ) Level.ReplaceTextures("TEKLITE" , "TEKLITEK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_42").GetBool() ) Level.ReplaceTextures("SW1BRIK" , "SW1BRIKK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_43").GetBool() ) Level.ReplaceTextures("SW1BRN1" , "SW1BR1K2", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_44").GetBool() ) Level.ReplaceTextures("SW1MET2" , "SW1MET2K", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_45").GetBool() ) Level.ReplaceTextures("SW1MOD1" , "SW1MOD1K", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_46").GetBool() ) Level.ReplaceTextures("SW1STARG", "SW1STARK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_47").GetBool() ) Level.ReplaceTextures("SW1STON2", "SW1STN2K", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_48").GetBool() ) Level.ReplaceTextures("SW1STONE", "SW1STNK2", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_49").GetBool() ) Level.ReplaceTextures("SW1TEK"  , "SW1TEKK" , TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_50").GetBool() ) Level.ReplaceTextures("SW2BRIK" , "SW2BRIKK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_51").GetBool() ) Level.ReplaceTextures("SW2BRN1" , "SW2BR1K2", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_52").GetBool() ) Level.ReplaceTextures("SW2MET2" , "SW2MET2K", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_53").GetBool() ) Level.ReplaceTextures("SW2MOD1" , "SW2MOD1K", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_54").GetBool() ) Level.ReplaceTextures("SW2STARG", "SW2STARK", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_55").GetBool() ) Level.ReplaceTextures("SW2STON2", "SW2STN2K", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_56").GetBool() ) Level.ReplaceTextures("SW2STONE", "SW2STNK2", TexMan.NOT_FLAT);
+		if ( CVar.FindCVar("wf_compat_texswap_all_kickdm_57").GetBool() ) Level.ReplaceTextures("SW2TEK"  , "SW2TEKK" , TexMan.NOT_FLAT);
+	}
 }

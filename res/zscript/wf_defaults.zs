@@ -53,6 +53,7 @@ extend class WadFusionStaticHandler
 		CVar.FindCVar("wf_compat_texswap_fd").ResetToDefault();
 		CVar.FindCVar("wf_compat_texswap_id1").ResetToDefault();
 		CVar.FindCVar("wf_compat_texswap_ml").ResetToDefault();
+		CVar.FindCVar("wf_compat_texswap_kickdm").ResetToDefault();
 		
 		CVar.FindCVar("wf_compat_texswap_all").ResetToDefault();
 		CVar.FindCVar("wf_compat_texswap_all_d1_00").ResetToDefault();

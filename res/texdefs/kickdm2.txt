@@ -1,0 +1,174 @@
+
+// uses modified RW10_1 patch renamed to KARW10_1 (from kickdm2)
+// renamed from BRONZE1 to avoid Doom2 conflict
+Texture "BRONZE1K", 64, 128
+{
+	Patch "KARW10_1", 0, 0
+}
+
+// uses modified RW33_1 patch renamed to KARW33_1 (from kickdm2)
+// renamed from METAL2 to avoid Doom2 conflict
+Texture "METAL2K", 64, 128
+{
+	Patch "KARW33_1", 0, 0
+}
+
+// uses modified RW37_1 patch renamed to KARW37_1 (from kickdm2)
+// renamed from TEKGREN1 to avoid Doom2 conflict
+Texture "TEKGRN1K", 64, 128
+{
+	Patch "KARW37_1", 0, 0
+}
+
+// uses modified RW37_2 patch renamed to KARW37_2 (from kickdm2)
+// renamed from TEKGREN2 to avoid Doom2 conflict
+Texture "TEKGRN2K", 64, 128
+{
+	Patch "KARW37_2", 0, 0
+}
+
+// uses modified RW37_3 patch renamed to KARW37_3 (from kickdm2)
+// renamed from TEKGREN3 to avoid Doom2 conflict
+Texture "TEKGRN3K", 64, 128
+{
+	Patch "KARW37_3", 0, 0
+}
+
+// uses modified RW43_3 patch renamed to KARW43_3 (from kickdm2)
+// renamed from TEKLITE to avoid Doom2 conflict
+Texture "TEKLITEK", 64, 128
+{
+	Patch "KARW43_3", 0, 0
+}
+
+// uses modified SW1S0 patch renamed to KASW1S0
+// uses modified RW33_1 patch renamed to KARW33_1 (from kickdm2)
+// renamed from SW1MET2 to avoid Doom2 conflict
+Texture "SW1MET2K", 64, 128
+{
+	Patch "KARW33_1", 0, 0
+	Patch "KASW1S0", 16, 20
+}
+
+// uses modified SW4S0 patch renamed to KASW4S0
+// uses modified RW37_2 patch renamed to KARW37_2 (from kickdm2)
+// renamed from SW1TEK to avoid Doom2 conflict
+Texture "SW1TEKK", 64, 128
+{
+	Patch "KARW37_2", 0, 0
+	Patch "KASW4S0", 20, 79
+}
+
+// uses modified SW1S1 patch renamed to KASW1S1
+// uses modified RW33_1 patch renamed to KARW33_1 (from kickdm2)
+// renamed from SW2MET2 to avoid Doom2 conflict
+Texture "SW2MET2K", 64, 128
+{
+	Patch "KARW33_1", 0, 0
+	Patch "KASW1S1", 16, 20
+}
+
+// uses modified SW4S1 patch renamed to KASW4S1
+// uses modified RW37_2 patch renamed to KARW37_2 (from kickdm2)
+// renamed from SW2TEK to avoid Doom2 conflict
+Texture "SW2TEKK", 64, 128
+{
+	Patch "KARW37_2", 0, 0
+	Patch "KASW4S1", 20, 79
+}
+
+// uses modified SW1S0 patch renamed to KASW1S0
+// renamed from SW1BRIK to avoid Doom2 conflict
+Texture "SW1BRIKK", 64, 128
+{
+	Patch "RW23_4", 0, 0
+	Patch "KASW1S0", 16, 72
+}
+
+// uses modified SW4S0 patch renamed to KASW4S0
+// renamed from SW1MOD1 to avoid Doom2 conflict
+Texture "SW1MOD1K", 64, 128
+{
+	Patch "RW31_1", 0, 0
+	Patch "KASW4S0", 20, 80
+}
+
+// uses modified SW1S1 patch renamed to KASW1S1
+// renamed from SW2BRIK to avoid Doom2 conflict
+Texture "SW2BRIKK", 64, 128
+{
+	Patch "RW23_4", 0, 0
+	Patch "KASW1S1", 16, 72
+}
+
+// uses modified SW4S1 patch renamed to KASW4S1
+// renamed from SW2MOD1 to avoid Doom2 conflict
+Texture "SW2MOD1K", 64, 128
+{
+	Patch "RW31_1", 0, 0
+	Patch "KASW4S1", 20, 80
+}
+
+// uses modified SW1S0 patch renamed to KASW1S0
+// renamed from SW1STARG to avoid Doom2 conflict (also in Doom1)
+Texture "SW1STARK", 128, 128
+{
+	Patch "WALL62_1", 0, 0
+	Patch "KASW1S0", 48, 72
+}
+
+// uses modified SW1S0 patch renamed to KASW1S0
+// renamed from SW1STON2 to avoid Doom2 conflict (also in Doom1)
+Texture "SW1STN2K", 128, 128
+{
+	Patch "WALL62_1", 0, 0
+	Patch "KASW1S0", 48, 72
+}
+
+// uses modified SW1S1 patch renamed to KASW1S1
+// renamed from SW2STARG to avoid Doom2 conflict (also in Doom1)
+Texture "SW2STARK", 128, 128
+{
+	Patch "WALL62_1", 0, 0
+	Patch "KASW1S1", 48, 72
+}
+
+// uses modified SW1S1 patch renamed to KASW1S1
+// renamed from SW2STON2 to avoid Doom2 conflict (also in Doom1)
+Texture "SW2STN2K", 128, 128
+{
+	Patch "WALL62_1", 0, 0
+	Patch "KASW1S1", 48, 72
+}
+
+// uses modified SW1S0 patch renamed to KASW1S0
+// renamed from SW1BRN1 to avoid Doom2 conflict (also in Doom1) (also in kickdm1)
+Texture "SW1BR1K2", 128, 128
+{
+	Patch "WALL62_1", 0, 0
+	Patch "KASW1S0", 48, 72
+}
+
+// uses modified SW1S0 patch renamed to KASW1S0
+// renamed from SW1STONE to avoid Doom2 conflict (also in Doom1) (also in kickdm1)
+Texture "SW1STNK2", 128, 128
+{
+	Patch "WALL62_1", 0, 0
+	Patch "KASW1S0", 48, 72
+}
+
+// uses modified SW1S1 patch renamed to KASW1S1
+// renamed from SW2BRN1 to avoid Doom2 conflict (also in Doom1) (also in kickdm1)
+Texture "SW2BR1K2", 128, 128
+{
+	Patch "WALL62_1", 0, 0
+	Patch "KASW1S1", 48, 72
+}
+
+// uses modified SW1S1 patch renamed to KASW1S1
+// renamed from SW2STONE to avoid Doom2 conflict (also in Doom1) (also in kickdm1)
+Texture "SW2STNK2", 128, 128
+{
+	Patch "WALL62_1", 0, 0
+	Patch "KASW1S1", 48, 72
+}

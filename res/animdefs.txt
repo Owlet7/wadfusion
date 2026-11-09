@@ -9,6 +9,31 @@ switch doom 3 SW1GSTNT on pic SW2GSTNT tics 0
 switch doom 3 SW1SKULP on pic SW2SKULP tics 0
 switch doom 3 SW1SKULT on pic SW2SKULT tics 0
 
+// kick attack switch texture replacements
+// kickdm
+switch doom 1 SW1BRCMK on pic SW2BRCMK tics 0
+switch doom 1 SW1BRN2K on pic SW2BRN2K tics 0
+switch doom 1 SW1BRNGK on pic SW2BRNGK tics 0
+switch doom 1 SW1COMMK on pic SW2COMMK tics 0
+switch doom 1 SW1DIRTK on pic SW2DIRTK tics 0
+switch doom 1 SW1GRA1K on pic SW2GRA1K tics 0
+switch doom 1 SW1METLK on pic SW2METLK tics 0
+switch doom 1 SW1STN1K on pic SW2STN1K tics 0
+switch doom 1 SW1STRTK on pic SW2STRTK tics 0
+switch doom 2 SW1VINEK on pic SW2VINEK tics 0
+// kickdm1
+switch doom 1 SW1BR1K1 on pic SW2BR1K1 tics 0
+switch doom 1 SW1STNK1 on pic SW2STNK1 tics 0
+// kickdm2
+switch doom 1 SW1BR1K2 on pic SW2BR1K2 tics 0
+switch doom 3 SW1BRIKK on pic SW2BRIKK tics 0
+switch doom 3 SW1MET2K on pic SW2MET2K tics 0
+switch doom 3 SW1MOD1K on pic SW2MOD1K tics 0
+switch doom 1 SW1STARK on pic SW2STARK tics 0
+switch doom 1 SW1STN2K on pic SW2STN2K tics 0
+switch doom 1 SW1STNK2 on pic SW2STNK2 tics 0
+switch doom 3 SW1TEKK on pic SW2TEKK tics 0
+
 // legacy of rust switch textures
 switch doom 1 SW1BLK24 on pic SW2BLK24 tics 0
 switch doom 1 SW1BLOCK on pic SW2BLOCK tics 0

@@ -1,0 +1,323 @@
+
+// uses modified WALL02_1 patch renamed to KAWAL021
+// uses modified WALL02_2 patch renamed to KAWAL022
+// uses modified WALL02_3 patch renamed to KAWAL023
+// renamed from BROVINE to avoid Doom1 conflict
+Texture "BROVINEK", 256, 128
+{
+	Patch "KAWAL022", 0, 56
+	Patch "KAWAL022", 0, 0
+	Patch "KAWAL021", 88, 56
+	Patch "KAWAL021", 88, 0
+	Patch "KAWAL023", 64, 56
+	Patch "KAWAL023", 64, 0
+	Patch "KAWAL023", 152, 56
+	Patch "KAWAL023", 152, 0
+	Patch "KAWAL023", 232, 56
+	Patch "KAWAL022", 176, 56
+	Patch "KAWAL023", 232, 0
+	Patch "KAWAL022", 176, 0
+	Patch "W107_1", 0, 0
+}
+
+// uses modified WALL02_1 patch renamed to KAWAL021
+// uses modified WALL02_2 patch renamed to KAWAL022
+// uses modified WALL02_3 patch renamed to KAWAL023
+// renamed from BROWN1 to avoid conflict with common textures
+Texture "BROWN1K", 128, 128
+{
+	Patch "KAWAL022", 0, 56
+	Patch "KAWAL022", 0, 0
+	Patch "KAWAL023", 64, 56
+	Patch "KAWAL021", 88, 56
+	Patch "KAWAL023", 64, 0
+	Patch "KAWAL021", 88, 0
+}
+
+// uses modified BCRATEL1 patch renamed to KABCRATE
+// renamed from CRATE1 to avoid conflict with common textures
+Texture "CRATE1K", 64, 128
+{
+	Patch "KABCRATE", 0, 0
+	Patch "BCRATER1", 32, 0
+	Patch "KABCRATE", 0, 64
+	Patch "BCRATER1", 32, 64
+}
+
+// uses modified GCRATEL1 patch renamed to KAGCRATE
+// renamed from CRATE2 to avoid conflict with common textures
+Texture "CRATE2K", 64, 128
+{
+	Patch "KAGCRATE", 0, 0
+	Patch "GCRATER1", 32, 0
+	Patch "KAGCRATE", 0, 64
+	Patch "GCRATER1", 32, 64
+}
+
+// uses modified BCRATEL1 patch renamed to KABCRATE
+// uses modified GCRATEL1 patch renamed to KAGCRATE
+// renamed from CRATE3 to avoid Doom2 conflict
+Texture "CRATE3K", 64, 128
+{
+	Patch "KAGCRATE", 0, 0
+	Patch "GCRATER1", 32, 0
+	Patch "KABCRATE", 0, 64
+	Patch "BCRATER1", 32, 64
+}
+
+// uses modified BCRATEL1 patch renamed to KABCRATE
+// renamed from CRATELIT to avoid conflict with common textures
+Texture "CRATELIK", 64, 128
+{
+	Patch "SGCRATE2", 0, 0
+	Patch "SGCRATE2", 32, 0
+	Patch "KABCRATE", 0, 64
+	Patch "BCRATER1", 32, 64
+}
+
+// uses modified BCRATEL1 patch renamed to KABCRATE
+// uses modified GCRATEL1 patch renamed to KAGCRATE
+// renamed from CRATWIDE to avoid conflict with common textures
+Texture "CRATWIDK", 128, 128
+{
+	Patch "KABCRATE", 0, 64
+	Patch "BCRATEM1", 40, 64
+	Patch "BCRATEM1", 32, 64
+	Patch "BCRATEM1", 48, 64
+	Patch "BCRATEM1", 56, 64
+	Patch "BCRATER1", 96, 64
+	Patch "BCRATEM1", 88, 64
+	Patch "BCRATEM1", 80, 64
+	Patch "BCRATEM1", 72, 64
+	Patch "BCRATEM1", 64, 64
+	Patch "KAGCRATE", 0, 0
+	Patch "GCRATER1", 96, 0
+	Patch "GCRATEM1", 48, 0
+	Patch "GCRATEM1", 40, 0
+	Patch "GCRATEM1", 32, 0
+	Patch "GCRATEM1", 72, 0
+	Patch "GCRATEM1", 64, 0
+	Patch "GCRATEM1", 56, 0
+	Patch "GCRATEM1", 80, 0
+	Patch "GCRATEM1", 88, 0
+}
+
+// uses modified DOOR2_5 patch renamed to KADOOR25
+// renamed from DOOR3 to avoid conflict with common textures
+Texture "DOOR3K", 64, 72
+{
+	Patch "KADOOR25", 0, 0
+}
+
+// uses modified WALL47_1 patch renamed to KAWAL471
+// renamed from METAL to avoid conflict with common textures
+Texture "METALK", 64, 128
+{
+	Patch "KAWAL471", 0, 0
+}
+
+// uses modified SW15_1 patch renamed to KASW15_1
+// uses modified SW15_3 patch renamed to KASW15_3
+// uses modified SW16_1 patch renamed to KASW16_1
+// uses modified SW16_2 patch renamed to KASW16_2
+// renamed from STARGR2 to avoid conflict with common textures
+Texture "STARGR2K", 128, 128
+{
+	Patch "KASW15_1", 0, 0
+	Patch "KASW15_3", 64, 0
+	Patch "KASW16_1", 96, 0
+	Patch "KASW16_2", 32, 0
+}
+
+// uses modified SW17_4 patch renamed to KASW17_4
+// uses modified SW17_5 patch renamed to KASW17_5
+// uses modified SW17_6 patch renamed to KASW17_6
+// uses modified SW18_7 patch renamed to KASW18_7
+// renamed from STARTAN2 to avoid conflict with common textures
+Texture "STARTN2K", 128, 128
+{
+	Patch "KASW17_4", 0, 0
+	Patch "KASW17_5", 32, 0
+	Patch "KASW17_6", 64, 0
+	Patch "KASW18_7", 96, 0
+}
+
+// uses modified SW1S0 patch renamed to KASW1S0
+// renamed from SW1BRCOM to avoid conflict with common textures
+Texture "SW1BRCMK", 128, 128
+{
+	Patch "WALL62_1", 0, 0
+	Patch "KASW1S0", 48, 72
+}
+
+// uses modified SW4S0 patch renamed to KASW4S0
+// uses modified WALL02_2 patch renamed to KAWAL022
+// renamed from SW1BRN2 to avoid conflict with common textures
+Texture "SW1BRN2K", 64, 128
+{
+	Patch "KAWAL022", 0, 56
+	Patch "KAWAL022", 0, 0
+	Patch "KASW4S0", 20, 79
+}
+
+// uses modified SW4S0 patch renamed to KASW4S0
+// renamed from SW1BRNGN to avoid conflict with common textures
+Texture "SW1BRNGK", 64, 128
+{
+	Patch "WALL62_2", 0, 0
+	Patch "KASW4S0", 20, 80
+}
+
+// uses modified SW1S0 patch renamed to KASW1S0
+// renamed from SW1COMM to avoid conflict with common textures
+Texture "SW1COMMK", 64, 72
+{
+	Patch "W13_1", 0, 0
+	Patch "KASW1S0", 15, 18
+}
+
+// uses modified SW1S0 patch renamed to KASW1S0
+// renamed from SW1DIRT to avoid conflict with common textures
+Texture "SW1DIRTK", 64, 128
+{
+	Patch "WALL00_8", 48, 0
+	Patch "WALL00_7", 32, 0
+	Patch "WALL00_6", 16, 0
+	Patch "WALL00_5", 0, -1
+	Patch "KASW1S0", 16, 20
+}
+
+// uses modified SW4S0 patch renamed to KASW4S0
+// renamed from SW1GRAY1 to avoid conflict with common textures
+Texture "SW1GRA1K", 64, 128
+{
+	Patch "W31_1", 0, 64
+	Patch "W31_1", 0, 0
+	Patch "KASW4S0", 19, 79
+}
+
+// uses modified SW4S0 patch renamed to KASW4S0
+// renamed from SW1METAL to avoid conflict with common textures
+Texture "SW1METLK", 64, 128
+{
+	Patch "WALL03_7", 0, 0
+	Patch "WALL03_7", 0, 64
+	Patch "KASW4S0", 20, 68
+}
+
+// uses modified SW1S0 patch renamed to KASW1S0
+// renamed from SW1STON1 to avoid conflict with common textures
+Texture "SW1STN1K", 64, 128
+{
+	Patch "W28_8", 0, 64
+	Patch "W28_8", 0, 0
+	Patch "KASW1S0", 16, 78
+}
+
+// uses modified SW1S0 patch renamed to KASW1S0
+// renamed from SW1STRTN to avoid conflict with common textures
+Texture "SW1STRTK", 64, 128
+{
+	Patch "SW12_4", 0, 0
+	Patch "SW12_5", 32, 0
+	Patch "KASW1S0", 16, 72
+}
+
+// uses modified SW4S0 patch renamed to KASW4S0
+// renamed from SW1VINE to avoid conflict with common textures
+Texture "SW1VINEK", 64, 128
+{
+	Patch "WALL00_1", 0, -16
+	Patch "W106_1", 0, 0
+	Patch "KASW4S0", 20, 84
+}
+
+// uses modified SW1S1 patch renamed to KASW1S1
+// renamed from SW2BRCOM to avoid conflict with common textures
+Texture "SW2BRCMK", 128, 128
+{
+	Patch "WALL62_1", 0, 0
+	Patch "KASW1S1", 48, 72
+}
+
+// uses modified SW4S1 patch renamed to KASW4S1
+// uses modified WALL02_2 patch renamed to KAWAL022
+// renamed from SW2BRN2 to avoid conflict with common textures
+Texture "SW2BRN2K", 64, 128
+{
+	Patch "KAWAL022", 0, 56
+	Patch "KAWAL022", 0, 0
+	Patch "KASW4S1", 20, 79
+}
+
+// uses modified SW4S1 patch renamed to KASW4S1
+// renamed from SW2BRNGN to avoid conflict with common textures
+Texture "SW2BRNGK", 64, 128
+{
+	Patch "WALL62_2", 0, 0
+	Patch "KASW4S1", 20, 80
+}
+
+// uses modified SW1S1 patch renamed to KASW1S1
+// renamed from SW2COMM to avoid conflict with common textures
+Texture "SW2COMMK", 64, 72
+{
+	Patch "W13_1", 0, 0
+	Patch "KASW1S1", 15, 18
+}
+
+// uses modified SW1S1 patch renamed to KASW1S1
+// renamed from SW2DIRT to avoid conflict with common textures
+Texture "SW2DIRTK", 64, 128
+{
+	Patch "WALL00_8", 48, 0
+	Patch "WALL00_7", 32, 0
+	Patch "WALL00_6", 16, 0
+	Patch "WALL00_5", 0, -1
+	Patch "KASW1S1", 16, 20
+}
+
+// uses modified SW4S1 patch renamed to KASW4S1
+// renamed from SW2GRAY1 to avoid conflict with common textures
+Texture "SW2GRA1K", 64, 128
+{
+	Patch "W31_1", 0, 64
+	Patch "W31_1", 0, 0
+	Patch "KASW4S1", 19, 79
+}
+
+// uses modified SW4S1 patch renamed to KASW4S1
+// renamed from SW2METAL to avoid conflict with common textures
+Texture "SW2METLK", 64, 128
+{
+	Patch "WALL03_7", 0, 0
+	Patch "WALL03_7", 0, 64
+	Patch "KASW4S1", 20, 68
+}
+
+// uses modified SW1S1 patch renamed to KASW1S1
+// renamed from SW2STON1 to avoid conflict with common textures
+Texture "SW2STN1K", 64, 128
+{
+	Patch "W28_8", 0, 64
+	Patch "W28_8", 0, 0
+	Patch "KASW1S1", 16, 78
+}
+
+// uses modified SW1S1 patch renamed to KASW1S1
+// renamed from SW2STRTN to avoid conflict with common textures
+Texture "SW2STRTK", 64, 128
+{
+	Patch "SW12_4", 0, 0
+	Patch "SW12_5", 32, 0
+	Patch "KASW1S1", 16, 72
+}
+
+// uses modified SW4S1 patch renamed to KASW4S1
+// renamed from SW2VINE to avoid conflict with common textures
+Texture "SW2VINEK", 64, 128
+{
+	Patch "WALL00_1", 0, -16
+	Patch "W106_1", 0, 0
+	Patch "KASW4S1", 20, 84
+}
