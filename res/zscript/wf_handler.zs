@@ -34,9 +34,9 @@ class WadFusionHandler : EventHandler
 			DoId1TextureReplacements();
 		if ( CVar.FindCVar("wf_compat_texswap_ml").GetBool() && texSwapAll <= 0 )
 			DoMasterLevelsTextureReplacements();
-		if ( CVar.FindCVar("wf_compat_texswap_kickdm").GetBool() && texSwapAll <= 0 )
+		if ( CVar.FindCVar("wf_map_kickdm_sbt").GetBool() ) // "sbt" stands for "sounds, billboards, and textures"
 		{
-			if ( CVar.FindCVar("wf_map_kickdm_sbt").GetBool() ) // "sbt" stands for "sounds, billboards, and textures"
+			if ( CVar.FindCVar("wf_compat_texswap_kickdm").GetBool() && texSwapAll <= 0 )
 				DoKickDmTextureReplacements();
 		}
 		
@@ -130,6 +130,14 @@ class WadFusionHandler : EventHandler
 		if ( CVar.FindCVar("wf_id24trans").GetBool() )
 			DoId24ActorTransparency(e);
 		
+		// replace actor sounds and sprites with kickdm versions
+		string mapPrefix = Level.MapName.Left(3).MakeLower();
+		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
+		let kickDmActors = CVar.FindCVar("wf_compat_kickdm_actors").GetInt();
+		
+		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmActors == 1 ) || kickDmActors >= 2 )
+			DoKickDmActorModifications(e);
+		
 		// don't count spawned enemies e.g. icon of sin summons
 		if ( CVar.FindCVar("wf_compat_killcountfix").GetBool() )
 		{
@@ -143,6 +151,21 @@ class WadFusionHandler : EventHandler
 		// don't count revived enemies
 		if ( CVar.FindCVar("wf_compat_killcountfix").GetBool() )
 			RevertKillCounter(e);
+	}
+	
+	void DoKickDmActorModifications(WorldEvent e)
+	{
+		// replace player death sound
+		if ( DoomPlayer(e.Thing) != null )
+		{
+			DoomPlayer(e.Thing).DeathSound = "kickdm/player/death";
+		}
+		
+		// replace bfg explosion sound
+		if ( BFGBall(e.Thing) != null )
+		{
+			BFGBall(e.Thing).DeathSound = "kickdm/weapons/bfgx";
+		}
 	}
 	
 	void DoId24ActorTransparency(WorldEvent e)

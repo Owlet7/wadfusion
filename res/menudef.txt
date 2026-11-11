@@ -54,6 +54,8 @@ OptionMenu "WadFusionCompatibilityOptions"
 	Title "$WF_MENU_COMPAT_TITLE"
 	StaticText "$WF_MENU_COMPAT_RESTART_WARNING", "White"
 	StaticText " "
+	Option "$WF_MENU_COMPAT_KICKDM_ACTORS",    "wf_compat_kickdm_actors",    "WF_COMPAT_KICKDM_ACTORS"
+	Option "$WF_MENU_COMPAT_KICKDM_HUD",       "wf_compat_kickdm_hud",       "WF_COMPAT_KICKDM_HUD"
 	Option "$WF_MENU_COMPAT_SIGIL2SPIDERBOSS", "wf_compat_sigil2spiderboss", "WF_COMPAT_SIGIL2SPIDERBOSS"
 	Option "$WF_MENU_COMPAT_ID24_WEAPONS",     "wf_compat_id24_weapons",     "WF_COMPAT_ID24_WEAPONS"
 	Option "$WF_MENU_COMPAT_ID24_HUD",         "wf_compat_id24_hud",         "OnOff"
@@ -71,18 +73,32 @@ OptionMenu "WadFusionCompatibilityOptions"
 	Submenu "$WF_MENU_COMPAT_READTHIS",        "WadFusionCompatibilityReadThis"
 }
 
+OptionValue "WF_COMPAT_KICKDM_ACTORS"
+{
+    0, "$OPTVAL_OFF"
+    1, "$WF_MENU_COMPAT_KICKDM_ACTORS_OPTVAL1"
+    2, "$WF_MENU_OPTVAL_ON_EVERYWHERE"
+}
+
+OptionValue "WF_COMPAT_KICKDM_HUD"
+{
+    0, "$OPTVAL_OFF"
+    1, "$WF_MENU_COMPAT_KICKDM_ACTORS_OPTVAL1"
+    2, "$WF_MENU_OPTVAL_ON_EVERYWHERE"
+}
+
 OptionValue "WF_COMPAT_SIGIL2SPIDERBOSS"
 {
     0, "$OPTVAL_OFF"
     1, "$WF_MENU_COMPAT_SIGIL2SPIDERBOSS_OPTVAL1"
-    2, "$OPTVAL_ON"
+    2, "$WF_MENU_OPTVAL_ON_EVERYWHERE"
 }
 
 OptionValue "WF_COMPAT_ID24_WEAPONS"
 {
     0, "$OPTVAL_OFF"
     1, "$WF_MENU_COMPAT_ID24_WEAPONS_OPTVAL1"
-    2, "$OPTVAL_ON"
+    2, "$WF_MENU_OPTVAL_ON_EVERYWHERE"
 }
 
 OptionMenu "WadFusionCompatibilityTexSwap"
