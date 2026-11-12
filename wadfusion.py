@@ -274,6 +274,26 @@ def declare_data():
         'zscript/wf_story.zs',
         'zscript/wf_map_fixes.zs',
         'zscript/wf_defaults.zs',
+        'zscript/actors/sigil2spidermaster.zs',
+        'zscript/actors/kickdm/ammo.zs',
+        'zscript/actors/kickdm/armor.zs',
+        'zscript/actors/kickdm/artifacts.zs',
+        'zscript/actors/kickdm/decorations.zs',
+        'zscript/actors/kickdm/demon.zs',
+        'zscript/actors/kickdm/health.zs',
+        'zscript/actors/kickdm/imp.zs',
+        'zscript/actors/kickdm/keys.zs',
+        'zscript/actors/kickdm/lostsoul.zs',
+        'zscript/actors/kickdm/misc.zs',
+        'zscript/actors/kickdm/possessed.zs',
+        'zscript/actors/kickdm/spidermaster.zs',
+        'zscript/actors/kickdm/weaponchaingun.zs',
+        'zscript/actors/kickdm/weaponfist.zs',
+        'zscript/actors/kickdm/weaponpistol.zs',
+        'zscript/actors/kickdm/weaponplasma.zs',
+        'zscript/actors/kickdm/weaponrlaunch.zs',
+        'zscript/actors/kickdm/weaponshotgun.zs',
+        'sndinfo.kickdm.txt',
         'endoom.bin', 'wadfused.txt'
     ]
     
@@ -1047,54 +1067,6 @@ def make_dirs():
         if not path.exists(DEST_DIR + dirname):
             os.mkdir(DEST_DIR + dirname)
 
-def add_newgame():
-    global RES_FILES
-    if doom_is_registered() or doom_is_retail() or doomu_is_retail():
-        RES_FILES += ['maps/WF_NEWGAME_E1M1.wad', 'maps/WF_NEWGAME_E2M1.wad', 'maps/WF_NEWGAME_E3M1.wad']
-    if doom_is_retail() or doomu_is_retail():
-        RES_FILES += ['maps/WF_NEWGAME_E4M1.wad']
-    if get_wad_filename(SIGIL_WAD):
-        RES_FILES += ['maps/WF_NEWGAME_E5M1.wad']
-    if get_wad_filename(SIGIL2_WAD):
-        RES_FILES += ['maps/WF_NEWGAME_E6M1.wad']
-    if get_wad_filename('doom2'):
-        RES_FILES += ['maps/WF_NEWGAME_MAP01.wad']
-    if masterlevels_is_complete() or (get_wad_filename('masterlevels') and get_wad_filename('doom2')):
-        RES_FILES += ['maps/WF_NEWGAME_ML_MAP01.wad']
-    if (get_wad_filename('kickdm') and (doom_is_registered() or doomu_is_retail())) or (get_wad_filename('kickdm2') and get_wad_filename('doom2')):
-        RES_FILES += ['maps/WF_NEWGAME_KICKDM.wad']
-    if get_wad_filename('nerve'):
-        RES_FILES += ['maps/WF_NEWGAME_NV_MAP01.wad']
-    if get_wad_filename('tnt'):
-        RES_FILES += ['maps/WF_NEWGAME_TN_MAP01.wad']
-    if get_wad_filename('plutonia'):
-        RES_FILES += ['maps/WF_NEWGAME_PL_MAP01.wad']
-    if get_wad_filename('id1'):
-        RES_FILES += ['maps/WF_NEWGAME_LR_MAP01.wad', 'maps/WF_NEWGAME_LR_MAP08.wad']
-
-def add_textures():
-    texfile = open(DEST_DIR + 'textures.txt', 'a')
-    if doom_is_registered() or doom_is_retail() or doomu_is_retail() or ((get_wad_filename('id1') or get_wad_filename('iddm1')) and get_wad_filename('doom 2')):
-        texfile.write('#include "texdefs/doom1.txt"\n')
-    if get_wad_filename('doom2') or get_wad_filename('tnt') or get_wad_filename('plutonia'):
-        texfile.write('#include "texdefs/doom2.txt"\n')
-    if get_wad_filename('tnt'):
-        texfile.write('#include "texdefs/tnt.txt"\n')
-    if get_wad_filename('plutonia'):
-        texfile.write('#include "texdefs/plutonia.txt"\n')
-    if (get_wad_filename('id1') or get_wad_filename('iddm1')) and get_wad_filename('doom2'):
-        texfile.write('#include "texdefs/id1.txt"\n')
-    if masterlevels_is_complete() or (get_wad_filename('masterlevels') and get_wad_filename('doom2')):
-        texfile.write('#include "texdefs/masterlevels.txt"\n')
-    if masterlevelsrejects_is_complete():
-        texfile.write('#include "texdefs/masterlevelsrejects.txt"\n')
-    if ((doom_is_registered() or doomu_is_retail()) and get_wad_filename('kickdm')) or (get_wad_filename('doom2') and get_wad_filename('kickdm2')):
-        texfile.write('#include "texdefs/kickdm.txt"\n')
-    if (doom_is_registered() or doomu_is_retail()) and get_wad_filename('kickdm'):
-        texfile.write('#include "texdefs/kickdm1.txt"\n')
-    if get_wad_filename('doom2') and get_wad_filename('kickdm2'):
-        texfile.write('#include "texdefs/kickdm2.txt"\n')
-
 def map_exists(map_name):
     map_name += '.wad'
     for filename in os.listdir(DEST_DIR + 'maps/'):
@@ -1102,7 +1074,7 @@ def map_exists(map_name):
             return True
     return False
 
-def add_newgame_patch():
+def add_newgame():
     global RES_FILES
     if map_exists('e1m1'):
         RES_FILES += ['maps/WF_NEWGAME_E1M1.wad', 'maps/WF_NEWGAME_E2M1.wad', 'maps/WF_NEWGAME_E3M1.wad']
@@ -1125,7 +1097,7 @@ def add_newgame_patch():
     if map_exists('lr_map01'):
         RES_FILES += ['maps/WF_NEWGAME_LR_MAP01.wad', 'maps/WF_NEWGAME_LR_MAP08.wad']
 
-def add_textures_patch():
+def add_textures():
     texfile = open(DEST_DIR + 'textures.txt', 'a')
     if map_exists('e1m1') or map_exists('lr_map01') or map_exists('dm_map01'):
         texfile.write('#include "texdefs/doom1.txt"\n')
@@ -1148,15 +1120,21 @@ def add_textures_patch():
     if map_exists('ka_map01'):
         texfile.write('#include "texdefs/kickdm2.txt"\n')
 
+def add_sndinfo():
+    texfile = open(DEST_DIR + 'sndinfo.txt', 'a')
+    if map_exists('ka_e1m1') or map_exists('ka_map01'):
+        texfile.write('$include "sndinfo.kickdm.txt"\n')
+
 def copy_resources():
     for src_file in RES_FILES:
         logs('Copying %s' % src_file)
         copyfile(RES_DIR + src_file, DEST_DIR + src_file)
+    # add newgame maps only for present wads
+    add_newgame()
     # add texture definition includes only for present wads
-    if not should_patch():
-        add_textures()
-    else:
-        add_textures_patch()
+    add_textures()
+    # add sound definition includes only for present wads
+    add_sndinfo()
 
 def copy_id1_doom1_skies():
     logs('Duplicating doom1 sky patches to suppress errors with id1...')
@@ -1190,6 +1168,9 @@ def extract():
         logs('Copying textures.txt')
         copyfile(RES_DIR + 'textures.txt', DEST_DIR + 'textures.txt')
         add_textures()
+        logs('Copying sndinfo.txt')
+        copyfile(RES_DIR + 'sndinfo.txt', DEST_DIR + 'sndinfo.txt')
+        add_sndinfo()
     # duplicate doom1 sky patches to suppress errors with id1
     if get_wad_filename('id1') and get_wad_filename('doom2'):
         if not doom_is_registered():
@@ -1345,7 +1326,6 @@ def pk3_patch():
     pk3.extractall(DEST_DIR)
     pk3.close()
     make_dirs()
-    add_newgame_patch()
     copy_resources()
     pk3_compress()
     elapsed_time = time.time() - start_time
@@ -1386,8 +1366,6 @@ def main():
     if should_patch():
         pk3_patch()
         return
-    # add newgame maps only for present wads
-    add_newgame()
     found = get_report_found()
     # bail if no wads in SRC_WAD_DIR
     if len(found) == 0:

@@ -1,0 +1,45 @@
+// Kick Attack actors
+
+$random kickdm/shotguy/sight	{ kickdm/shotguy/sight1  kickdm/shotguy/sight2  kickdm/shotguy/sight3 }
+$random kickdm/shotguy/death	{ kickdm/shotguy/death1  kickdm/shotguy/death2  kickdm/shotguy/death3 }
+kickdm/shotguy/sight1			ksposit1
+kickdm/shotguy/sight2			ksposit2
+kickdm/shotguy/sight3			ksposit3
+kickdm/shotguy/active			ksposact
+kickdm/shotguy/pain				kspopain
+kickdm/shotguy/death1			kspodth1
+kickdm/shotguy/death2			kspodth2
+kickdm/shotguy/death3			kspodth3
+
+$random kickdm/imp/sight		{ kickdm/imp/sight1  kickdm/imp/sight2 }
+$random kickdm/imp/death		{ kickdm/imp/death1  kickdm/imp/death2 }
+kickdm/imp/sight1				ksbgsit1
+kickdm/imp/sight2				ksbgsit2
+kickdm/imp/active				ksbgact
+kickdm/imp/pain					kspopain
+kickdm/imp/melee				ksclaw
+kickdm/imp/death1				ksbgdth1
+kickdm/imp/death2				ksbgdth2
+kickdm/imp/attack				ksfirsht
+kickdm/imp/shotx				ksfirxpl
+$limit kickdm/imp/active 6
+
+kickdm/demon/sight				kssgtsit
+kickdm/demon/active				ksdmact
+kickdm/demon/pain				ksdmpain
+kickdm/demon/melee				kssgtatk
+kickdm/demon/death				kssgtdth
+$limit kickdm/demon/melee 4
+
+kickdm/skull/active				ksdmact
+kickdm/skull/pain				ksdmpain
+kickdm/skull/death				ksfirxpl
+
+kickdm/spider/active			ksdmact
+kickdm/spider/pain				ksdmpain
+
+kickdm/weapons/rocklf			ksrlaunc
+kickdm/weapons/plasmax			ksfirxpl
+kickdm/weapons/bfgx				ksrxplod
+
+kickdm/player/death				kspldeth

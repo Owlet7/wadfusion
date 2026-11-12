@@ -93,6 +93,13 @@ class WadFusionStaticHandler : StaticEventHandler
 				}
 			}
 		}
+		
+		// replace kick attack fist and pistol with regular versions
+		string mapPrefix = Level.MapName.Left(3).MakeLower();
+		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
+		let kickDmActors = CVar.FindCVar("wf_compat_kickdm_actors").GetInt();
+		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmActors == 1 ) || kickDmActors >= 2 )
+			KickDmTakeDefaultInventory();
 	}
 	
 	override void WorldLinePreActivated(WorldEvent e)
@@ -112,12 +119,18 @@ class WadFusionStaticHandler : StaticEventHandler
 		// wf_story.zs
 		NewGameIntro();
 		MasterLevelsStory();
+		
+		// replace fist and pistol with kick attack versions
+		string mapPrefix = Level.MapName.Left(3).MakeLower();
+		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
+		let kickDmActors = CVar.FindCVar("wf_compat_kickdm_actors").GetInt();
+		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmActors == 1 ) || kickDmActors >= 2 )
+			KickDmGiveDefaultInventory();
 	}
 	
 	override void RenderOverlay(RenderEvent e)
 	{
-		// wf_story.zs
-		HackMapsOverlay();
+		HackMapsOverlay(); // wf_story.zs
 	}
 	
 	void ForcePistolStart()
@@ -135,6 +148,116 @@ class WadFusionStaticHandler : StaticEventHandler
 				pPawn.Health = pPawn.Default.Health;
 				pPawn.ClearInventory();
 				pPawn.GiveDefaultInventory();
+			}
+		}
+	}
+	
+	void KickDmGiveDefaultInventory()
+	{
+		for ( int i; i < MAXPLAYERS; i++ )
+		{
+			if ( !playerInGame[i] || !players[i].mo )
+				continue;
+			
+			PlayerPawn pPawn = PlayerPawn(players[i].mo);
+			
+			if ( pPawn.Health > 0 )
+			{
+				if ( pPawn.FindInventory("PlasmaRifle") )
+				{
+					pPawn.TakeInventory("PlasmaRifle", 1);
+					pPawn.TakeInventory("Cell", 40);
+					pPawn.GiveInventory("KickDmPlasmaRifle", 1);
+				}
+				
+				if ( pPawn.FindInventory("RocketLauncher") )
+				{
+					pPawn.TakeInventory("RocketLauncher", 1);
+					pPawn.TakeInventory("RocketAmmo", 2);
+					pPawn.GiveInventory("KickDmRocketLauncher", 1);
+				}
+				
+				if ( pPawn.FindInventory("Chaingun") )
+				{
+					pPawn.TakeInventory("Chaingun", 1);
+					pPawn.TakeInventory("Clip", 20);
+					pPawn.GiveInventory("KickDmChaingun", 1);
+				}
+				
+				if ( pPawn.FindInventory("Shotgun") )
+				{
+					pPawn.TakeInventory("Shotgun", 1);
+					pPawn.TakeInventory("Shell", 8);
+					pPawn.GiveInventory("KickDmShotgun", 1);
+				}
+				
+				if ( pPawn.FindInventory("Pistol") )
+				{
+					pPawn.TakeInventory("Pistol", 1);
+					pPawn.TakeInventory("Clip", 20);
+					pPawn.GiveInventory("KickDmPistol", 1);
+				}
+				
+				if ( pPawn.FindInventory("Fist") )
+				{
+					pPawn.TakeInventory("Fist", 1);
+					pPawn.GiveInventory("KickDmFist", 1);
+				}
+			}
+		}
+	}
+	
+	void KickDmTakeDefaultInventory()
+	{
+		for ( int i; i < MAXPLAYERS; i++ )
+		{
+			if ( !playerInGame[i] || !players[i].mo )
+				continue;
+			
+			PlayerPawn pPawn = PlayerPawn(players[i].mo);
+			
+			if ( pPawn.Health > 0 )
+			{
+				if ( pPawn.FindInventory("KickDmPlasmaRifle") )
+				{
+					pPawn.TakeInventory("KickDmPlasmaRifle", 1);
+					pPawn.TakeInventory("Cell", 40);
+					pPawn.GiveInventory("PlasmaRifle", 1);
+				}
+				
+				if ( pPawn.FindInventory("KickDmRocketLauncher") )
+				{
+					pPawn.TakeInventory("KickDmRocketLauncher", 1);
+					pPawn.TakeInventory("RocketAmmo", 2);
+					pPawn.GiveInventory("RocketLauncher", 1);
+				}
+				
+				if ( pPawn.FindInventory("KickDmChaingun") )
+				{
+					pPawn.TakeInventory("KickDmChaingun", 1);
+					pPawn.TakeInventory("Clip", 20);
+					pPawn.GiveInventory("Chaingun", 1);
+				}
+				
+				if ( pPawn.FindInventory("KickDmShotgun") )
+				{
+					pPawn.TakeInventory("KickDmShotgun", 1);
+					pPawn.TakeInventory("Shell", 8);
+					pPawn.GiveInventory("Shotgun", 1);
+				}
+				
+				if ( pPawn.FindInventory("KickDmPistol") )
+				{
+					pPawn.TakeInventory("KickDmPistol", 1);
+					pPawn.TakeInventory("Clip", 20);
+					pPawn.GiveInventory("Pistol", 1);
+				}
+				
+				if ( pPawn.FindInventory("KickDmFist") )
+				{
+					pPawn.TakeInventory("KickDmFist", 1);
+					pPawn.GiveInventory("Fist", 1);
+				}
 			}
 		}
 	}

@@ -122,6 +122,12 @@ class WadFusionHandler : EventHandler
 		int id24WeapSwap = CVar.FindCVar("wf_compat_id24_weapons").GetInt();
 		if ( ( id24WeapSwap == 1 && mapPrefix == "lr_" ) || id24WeapSwap >= 2 )
 			DoId24WeaponReplacements(e);
+		
+		// replace actors with kickdm versions
+		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
+		let kickDmActors = CVar.FindCVar("wf_compat_kickdm_actors").GetInt();
+		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmActors == 1 ) || kickDmActors >= 2 )
+			DoKickDmActorReplacements(e);
 	}
 	
 	override void WorldThingSpawned(WorldEvent e)
@@ -130,11 +136,10 @@ class WadFusionHandler : EventHandler
 		if ( CVar.FindCVar("wf_id24trans").GetBool() )
 			DoId24ActorTransparency(e);
 		
-		// replace actor sounds and sprites with kickdm versions
+		// replace some actor sounds and inventory icons with kickdm versions
 		string mapPrefix = Level.MapName.Left(3).MakeLower();
 		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
 		let kickDmActors = CVar.FindCVar("wf_compat_kickdm_actors").GetInt();
-		
 		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmActors == 1 ) || kickDmActors >= 2 )
 			DoKickDmActorModifications(e);
 		
@@ -153,19 +158,91 @@ class WadFusionHandler : EventHandler
 			RevertKillCounter(e);
 	}
 	
+	void DoKickDmActorReplacements(ReplaceEvent e)
+	{
+		if ( e.Replacee is "BulletPuff" )
+			e.Replacement = "KickDmBulletPuff";
+		
+		string mapPrefix = Level.MapName.Left(3).MakeLower();
+		int sigil2SpiderBoss = CVar.FindCVar("wf_compat_sigil2spiderboss").GetInt();
+		bool doSigil2SpiderBossReplacement = ( sigil2SpiderBoss == 1 && mapPrefix == "e6m" ) || sigil2SpiderBoss >= 2;
+		
+		if ( Level.MapTime == 0 )
+		{
+			name actorsArray[] =
+			{
+				"TechLamp",
+				"Column",
+				"TechPillar",
+				
+				"ArmorBonus",
+				"HealthBonus",
+				"Stimpack",
+				"Medikit",
+				"Soulsphere",
+				"Berserk",
+				
+				"BlueCard",
+				"YellowCard",
+				"RedCard",
+				
+				"Clip",
+				"ClipBox",
+				"Shell",
+				"ShellBox",
+				"RocketAmmo",
+				"RocketBox",
+				"Cell",
+				"CellPack",
+				
+				"Pistol",
+				"Shotgun",
+				"Chaingun",
+				"RocketLauncher",
+				"PlasmaRifle",
+				
+				"ShotgunGuy",
+				"DoomImp",
+				"Demon",
+				"Spectre",
+				"LostSoul",
+				"BetaSkull",
+				doSigil2SpiderBossReplacement ? "SpiderMastermindSigil2" : "SpiderMastermind"
+			};
+			
+			for ( int i = 0; i < actorsArray.Size(); i++ )
+			{
+				if ( e.Replacee is actorsArray[i] )
+					e.Replacement = "KickDm"..actorsArray[i];
+			}
+		}
+	}
+	
 	void DoKickDmActorModifications(WorldEvent e)
 	{
-		// replace player death sound
-		if ( DoomPlayer(e.Thing) != null )
-		{
-			DoomPlayer(e.Thing).DeathSound = "kickdm/player/death";
-		}
-		
 		// replace bfg explosion sound
 		if ( BFGBall(e.Thing) != null )
-		{
 			BFGBall(e.Thing).DeathSound = "kickdm/weapons/bfgx";
-		}
+		
+		// replace player death sound
+		if ( DoomPlayer(e.Thing) != null )
+			DoomPlayer(e.Thing).DeathSound = "kickdm/player/death";
+		
+		// replace inventory icons
+		if ( ArmorBonus(e.Thing) != null )
+			ArmorBonus(e.Thing).Icon = TexMan.CheckForTexture("KAN2A0");
+		
+		if ( Clip(e.Thing) != null )
+			Clip(e.Thing).Icon = TexMan.CheckForTexture("KAIPA0");
+		
+		if ( Shell(e.Thing) != null )
+			Shell(e.Thing).Icon = TexMan.CheckForTexture("KAELA0");
+		
+		if ( RocketAmmo(e.Thing) != null )
+			RocketAmmo(e.Thing).Icon = TexMan.CheckForTexture("KACKA0");
+		
+		if ( Cell(e.Thing) != null )
+			Cell(e.Thing).Icon = TexMan.CheckForTexture("KALLA0");
 	}
 	
 	void DoId24ActorTransparency(WorldEvent e)
@@ -198,6 +275,9 @@ class WadFusionHandler : EventHandler
 		{
 			if ( e.Replacee is "SpiderMastermind" )
 				e.Replacement = "SpiderMastermindSigil2";
+			
+			if ( e.Replacee is "KickDmSpiderMastermind" )
+				e.Replacement = "KickDmSpiderMastermindSigil2";
 		}
 	}
 	
@@ -207,10 +287,13 @@ class WadFusionHandler : EventHandler
 		{
 			if ( e.Replacee is "PlasmaRifle" )
 				e.Replacement = "ID24Incinerator";
+			
 			if ( e.Replacee is "BFG9000" )
 				e.Replacement = "ID24CalamityBlade";
+			
 			if ( e.Replacee is "Cell" )
 				e.Replacement = "ID24Fuel";
+			
 			if ( e.Replacee is "CellPack" )
 				e.Replacement = "ID24FuelTank";
 		}
@@ -239,13 +322,5 @@ class WadFusionHandler : EventHandler
 	{
 		if ( e.Thing && e.Thing.bCountKill )
 			e.Thing.ClearCounters();
-	}
-}
-
-class SpiderMastermindSigil2 : SpiderMastermind
-{
-	Default
-	{
-		Health 9000;
 	}
 }
