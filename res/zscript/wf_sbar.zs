@@ -35,7 +35,7 @@ class WadFusionStatusBar : BaseStatusBar
 	{
 		Super.Init();
 		SetSize(32, 320, 200);
-
+		
 		// Create the font used for the fullscreen HUD
 		Font fnt = "HUDFONT_DOOM";
 		mHUDFont = HUDFont.Create(fnt, fnt.GetCharWidth("0"), Mono_CellLeft, 1, 1);
@@ -55,7 +55,7 @@ class WadFusionStatusBar : BaseStatusBar
 	override void Draw (int state, double TicFrac)
 	{
 		Super.Draw (state, TicFrac);
-
+		
 		if (state == HUD_StatusBar)
 		{
 			BeginStatusBar();
@@ -87,7 +87,7 @@ class WadFusionStatusBar : BaseStatusBar
 		if (a1 != null) DrawString(mHUDFont, FormatNumber(a1.Amount, 3), (44, 171), DI_TEXT_ALIGN_RIGHT|DI_NOSHADOW);
 		DrawString(mHUDFont, FormatNumber(CPlayer.health, 3), (90, 171), DI_TEXT_ALIGN_RIGHT|DI_NOSHADOW);
 		DrawString(mHUDFont, FormatNumber(GetArmorAmount(), 3), (221, 171), DI_TEXT_ALIGN_RIGHT|DI_NOSHADOW);
-
+		
 		DrawBarKeys();
 		DrawBarAmmo();
 		
@@ -121,7 +121,6 @@ class WadFusionStatusBar : BaseStatusBar
 		{
 			DrawInventoryBar(diparms, (48, 169), 7, DI_ITEM_LEFT_TOP);
 		}
-		
 	}
 	
 	protected virtual void DrawBarKeys()
@@ -231,7 +230,7 @@ class WadFusionStatusBar : BaseStatusBar
 		DrawImage(CPlayer.HasWeaponsInSlot(6)? "STYSNUM6" : "STGNUM6", (123, 182), DI_ITEM_OFFSETS);
 		DrawImage(CPlayer.HasWeaponsInSlot(7)? "STYSNUM7" : "STGNUM7", (135, 182), DI_ITEM_OFFSETS);
 	}
-
+	
 	protected void DrawFullScreenStuff ()
 	{
 		let altFusionHUD = CVar.FindCVar("wf_hud_alt").GetFloat();
@@ -241,59 +240,61 @@ class WadFusionStatusBar : BaseStatusBar
 		if ( CVar.FindCVar("wf_hud_ultrawide_fullscreen").GetBool() && !CVar.FindCVar("vid_fullscreen").GetBool() )
 			ultraWide = 0;
 		
-		// Draw original fullscreen HUD
-		if ( !altFusionHUD )
+		if ( altFusionHUD )
 		{
-			Vector2 iconbox = (40, 20);
-			// Draw health
-			int hudHealthYOffset = 0;
-			if ( hudSwapHealthArmor )
-					hudHealthYOffset = 20;
-			
-			let berserk = CPlayer.mo.FindInventory("PowerStrength");
-			DrawImage(berserk? "PSTRA0" : "MEDIA0", (20 + ultraWide, -2 - hudHealthYOffset));
-			DrawString(mHUDFont, FormatNumber(CPlayer.health, 3), (44 + ultraWide, -20 - hudHealthYOffset));
-			
-			// Draw armor
-			let armor = CPlayer.mo.FindInventory("BasicArmor");
-			if (armor != null && armor.Amount > 0)
-			{
-				DrawInventoryIcon(armor, (20 + ultraWide, -22 + hudHealthYOffset));
-				DrawString(mHUDFont, FormatNumber(armor.Amount, 3), (44 + ultraWide, -40 + hudHealthYOffset));
-			}
-			
-			// Draw inventory
-			Inventory ammotype1, ammotype2;
-			[ammotype1, ammotype2] = GetCurrentAmmo();
-			int invY = -20;
-			if (ammotype1 != null)
-			{
-				DrawInventoryIcon(ammotype1, (-14 - ultraWide, -4));
-				DrawString(mHUDFont, FormatNumber(ammotype1.Amount, 3), (-30 - ultraWide, -20), DI_TEXT_ALIGN_RIGHT);
-				invY -= 20;
-			}
-			if (ammotype2 != null && ammotype2 != ammotype1)
-			{
-				DrawInventoryIcon(ammotype2, (-14 - ultraWide, invY + 17));
-				DrawString(mHUDFont, FormatNumber(ammotype2.Amount, 3), (-30 - ultraWide, invY), DI_TEXT_ALIGN_RIGHT);
-				invY -= 20;
-			}
-			if (!isInventoryBarVisible() && !Level.NoInventoryBar && CPlayer.mo.InvSel != null)
-			{
-				DrawInventoryIcon(CPlayer.mo.InvSel, (-14 - ultraWide, invY + 17), DI_DIMDEPLETED);
-				DrawString(mHUDFont, FormatNumber(CPlayer.mo.InvSel.Amount, 3), (-30 - ultraWide, invY), DI_TEXT_ALIGN_RIGHT);
-			}
-			
-			if (deathmatch)
-				DrawString(mHUDFont, FormatNumber(CPlayer.FragCount, 3), (-3 - ultraWide, 1), DI_TEXT_ALIGN_RIGHT, Font.CR_GOLD);
-			else
-				DrawFullscreenKeys();
-			
-			if (isInventoryBarVisible())
-				DrawInventoryBar(diparms, (0, 0), 7, DI_SCREEN_CENTER_BOTTOM, HX_SHADOW);
-		}
-		else
 			WadFusionAlternateHUD(); // wf_sbar_alt.zs
+			return;
+		}
+		
+		// Draw original fullscreen HUD
+		
+		Vector2 iconbox = (40, 20);
+		// Draw health
+		int hudHealthYOffset = 0;
+		if ( hudSwapHealthArmor )
+				hudHealthYOffset = 20;
+		
+		let berserk = CPlayer.mo.FindInventory("PowerStrength");
+		DrawImage(berserk? "PSTRA0" : "MEDIA0", (20 + ultraWide, -2 - hudHealthYOffset));
+		DrawString(mHUDFont, FormatNumber(CPlayer.health, 3), (44 + ultraWide, -20 - hudHealthYOffset));
+		
+		// Draw armor
+		let armor = CPlayer.mo.FindInventory("BasicArmor");
+		if (armor != null && armor.Amount > 0)
+		{
+			DrawInventoryIcon(armor, (20 + ultraWide, -22 + hudHealthYOffset));
+			DrawString(mHUDFont, FormatNumber(armor.Amount, 3), (44 + ultraWide, -40 + hudHealthYOffset));
+		}
+		
+		// Draw inventory
+		Inventory ammotype1, ammotype2;
+		[ammotype1, ammotype2] = GetCurrentAmmo();
+		int invY = -20;
+		if (ammotype1 != null)
+		{
+			DrawInventoryIcon(ammotype1, (-14 - ultraWide, -4));
+			DrawString(mHUDFont, FormatNumber(ammotype1.Amount, 3), (-30 - ultraWide, -20), DI_TEXT_ALIGN_RIGHT);
+			invY -= 20;
+		}
+		if (ammotype2 != null && ammotype2 != ammotype1)
+		{
+			DrawInventoryIcon(ammotype2, (-14 - ultraWide, invY + 17));
+			DrawString(mHUDFont, FormatNumber(ammotype2.Amount, 3), (-30 - ultraWide, invY), DI_TEXT_ALIGN_RIGHT);
+			invY -= 20;
+		}
+		if (!isInventoryBarVisible() && !Level.NoInventoryBar && CPlayer.mo.InvSel != null)
+		{
+			DrawInventoryIcon(CPlayer.mo.InvSel, (-14 - ultraWide, invY + 17), DI_DIMDEPLETED);
+			DrawString(mHUDFont, FormatNumber(CPlayer.mo.InvSel.Amount, 3), (-30 - ultraWide, invY), DI_TEXT_ALIGN_RIGHT);
+		}
+		
+		if (deathmatch)
+			DrawString(mHUDFont, FormatNumber(CPlayer.FragCount, 3), (-3 - ultraWide, 1), DI_TEXT_ALIGN_RIGHT, Font.CR_GOLD);
+		else
+			DrawFullscreenKeys();
+		
+		if (isInventoryBarVisible())
+			DrawInventoryBar(diparms, (0, 0), 7, DI_SCREEN_CENTER_BOTTOM, HX_SHADOW);
 	}
 	
 	protected virtual void DrawFullscreenKeys()

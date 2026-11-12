@@ -105,6 +105,11 @@ pic DBRAIN7 tics 8
 pic DBRAIN8 tics 8
 pic MBRAIN4 tics 8
 
+// kick attack menu cursor
+texture optional M_KICK1
+pic M_KICK1 tics 8
+pic M_KICK2 tics 8
+
 // TNT animated textures
 
 texture optional BLODGRT1

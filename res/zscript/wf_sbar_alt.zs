@@ -22,15 +22,22 @@ extend class WadFusionStatusBar
 {
 	protected void WadFusionAlternateHUD()
 	{
+		int ultraWide = CVar.FindCVar("wf_hud_ultrawide").GetInt();
+		if ( CVar.FindCVar("wf_hud_ultrawide_fullscreen").GetBool() && !CVar.FindCVar("vid_fullscreen").GetBool() )
+			ultraWide = 0;
+		
 		let id1WeapSwap        = CVar.FindCVar("wf_compat_id24_weapons").GetInt() == 1;
 		let id1WeapSwapAlways  = CVar.FindCVar("wf_compat_id24_weapons").GetInt() >= 2;
 		
 		let hudId24            = CVar.FindCVar("wf_hud_id24").GetBool();
 		let hudSwapHealthArmor = CVar.FindCVar("wf_hud_swaphealtharmor").GetBool();
 		
-		int ultraWide = CVar.FindCVar("wf_hud_ultrawide").GetInt();
-		if ( CVar.FindCVar("wf_hud_ultrawide_fullscreen").GetBool() && !CVar.FindCVar("vid_fullscreen").GetBool() )
-			ultraWide = 0;
+		bool kickDm = false;
+		string mapPrefix = Level.MapName.Left(3).MakeLower();
+		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
+		let kickDmActors = CVar.FindCVar("wf_compat_kickdm_actors").GetInt();
+		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmActors == 1 ) || kickDmActors >= 2 )
+			kickDm = true;
 		
 		let altHUDMugshot         = CVar.FindCVar("wf_hud_alt_mugshot").GetInt() >= 2;
 		let altHUDMugshotReplace  = CVar.FindCVar("wf_hud_alt_mugshot").GetInt() == 1;
@@ -175,9 +182,12 @@ extend class WadFusionStatusBar
 					let replacedBfg9000      = Actor.GetReplacement("BFG9000")           != "BFG9000";
 					
 					let weapReady        = CPlayer.ReadyWeapon;
+					let weapPending      = CPlayer.PendingWeapon;
 					let weapInvReady     = weapReady != null && getWeaponSlot == weapReady.GetClassName();
+					let weapInvPending   = weapPending != null && getWeaponSlot == weapPending.GetClassName();
+					let weapInvHighlight = weapInvReady || weapInvPending;
 					let weapInvColor     = slotFistBerserk ? Font.CR_RED : ( weapInvReady ? Font.CR_GOLD : Font.CR_WHITE);
-					let weapInvAlphaType = weapInvReady ? weapInvAlpha : weapInvAlpha * 0.2;
+					let weapInvAlphaType = weapInvHighlight ? weapInvAlpha : weapInvAlpha * 0.4;
 					
 					let hasSuperShotgun = CPlayer.mo.FindInventory("SuperShotgun");
 					let isDoom1         = mapName.Left(1) == "e" && mapName.Mid(2, 1) == "m";
@@ -444,7 +454,7 @@ extend class WadFusionStatusBar
 		// Draw stats
 		if ( deathmatch && altHUDFrags )
 		{
-			DrawImage("M_SKULL2", (20 + ultraWide, -64), DI_SCREEN_LEFT_BOTTOM, fragsAlpha);
+			DrawImage(kickDm ? "M_KICK1" : "M_SKULL1", (20 + ultraWide, -64), DI_SCREEN_LEFT_BOTTOM, fragsAlpha);
 			DrawString(mHUDFont, FormatNumber(CPlayer.FragCount, 1), (40 + ultraWide, -79),
 					   DI_SCREEN_LEFT_BOTTOM|DI_NOSHADOW, Font.CR_WHITE, fragsAlpha);
 		}
@@ -508,7 +518,7 @@ extend class WadFusionStatusBar
 		if ( !altHUDInfoDontOffset )
 			infoOffset = ultraWide;
 		
-		Vector2 infoPos = (-4 - infoOffset, 0);
+		Vector2 infoPos = (-4 - infoOffset, 4);
 		int infoPosYIncrement = 9;
 		
 		if ( altHUDInfoTime )

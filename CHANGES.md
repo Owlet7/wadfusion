@@ -7,6 +7,7 @@
 - Rewrote how the title screens and episode endings are handled.
   - Time spent on title screens won't be added to the total time played.
   - Title screens won't create broken autosaves.
+  - Title screens won't force pistol starts.
   - The titlepic won't be shown for one tick when title screens are disabled.
   - Players will now disconnect from a server at the end of a Full Run.
 - Made all "forced" pistol starts optional.
@@ -15,6 +16,9 @@
     compatibility option and have a persistent inventory through all of the
     Master Levels, or through all of the 221 levels in Full Run.
 - Added "Show negative health" option for the alternate fullscreen HUD.
+- Made the weapon slots in the alternate fullscreen HUD show which weapon is
+  being switched to as the current weapon is lowered.
+- Made the deathmatch frags icon in the alternate fullscreen HUD animated.
 - Added support for "sigil_mp3" and "sigil2_shreds" filenames.
 - Added Italian localisation. (by STHX)
 - Added partial Dutch localisation. @BVH1999
