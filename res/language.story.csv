@@ -1,5 +1,5 @@
-Identifier,Remarks,Filter,default,eng enc ena enz eni ens enj enb enl ent enw,cs,da,de,el,eo,es,esm esn esg esc esa esd esv eso esr ess esf esl esy esz esb ese esh esi esu,fi,fr,hr,hu,it,jp,ko,nl,no nb,pl,pt,ptg,ro,ru,sr,sv,tr,zh_Hans,zh_Hant
-,Doom 1 intermissions - Full Run ver.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Identifier,Remarks,Filter,default,en_GB,bs,ca,cs,da,de,eo,es,es_MX,fi,fr,hr,hu,id,it,ja,ko,la,nb_NO,nl,pl,pt,pt_BR,ro,ru,sr,sv,ta,tr,zh_Hans,zh_Hant
+,Doom 1 intermissions - Full Run ver.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 E1TEXTB,"Doom Ep.1 ending, sans last paragraph",,"Once you beat the big badasses and
 clean out the moon base you're supposed
 to win, aren't you? Aren't you? Where's
@@ -10,7 +10,27 @@ end this way!
 It stinks like rotten meat, but looks
 like the lost Deimos base. Looks like
 you're stuck on The Shores of Hell.
-The only way out is through.",,"Porazil@[ao_cs] jsi velké padouchy, vyčistil@[ao_cs] jsi
+The only way out is through.","Once you beat the big badarses and
+clean out the moon base you're supposed
+to win, aren't you? Aren't you? Where's
+your fat reward and ticket home? What
+the hell is this? It's not supposed to
+end this way!
+
+It stinks like rotten meat, but looks
+like the lost Deimos base. Looks like
+you're stuck on The Shores of Hell.
+The only way out is through.",,"Un cop hagis derrotat els grans malvats i
+hagis netejat la base lunar, se suposa que
+has de guanyar, oi? Oi? On és
+la teva recompensa i el bitllet de tornada a casa? Què
+coi és això? No se suposa que ha d'acabar
+així!
+
+Fa pudor de carn podrida, però sembla
+la base perduda de Deimos. Sembla que
+estiguessis atrapat a Les Ribes de l'Infern.
+L'única sortida és a través d'això.","Porazil@[ao_cs] jsi velké padouchy, vyčistil@[ao_cs] jsi
 základnu na měsíci; měl@[ao_cs] bys být vítězem,
 nebo ne? Nebo ne? Kde je tvá tučná odměna a
 lístek domů? Co to sakra je? Takhle to
@@ -29,17 +49,17 @@ meningen, at det skal ende på denne måde!
 Den stinker som råddent kød, men ligner
 den forsvundne Deimos-base. Det ser ud
 til, at du sidder fast på Helvedes kyster.
-Den eneste vej ud er gennem.","Nachdem du die großen Schurken besiegt und in
-der Mondbasis aufgeräumt hast, hättest du
+Den eneste vej ud er gennem.","Nachdem du die Bösewichte besiegt und
+die Mondbasis leergeräumt hast, hättest du
 sicher erwartet, zu gewinnen, nicht wahr?
 Nicht wahr? Wo ist deine fette Belohnung und
-dein Ticket nach Hause? Was zur Hölle ist das?
-So sollte es nicht enden.
+dein Ticket nach Hause? Was soll der Mist?
+So kann es nicht enden.
 
-Es stinkt nach faulem Fleisch, sieht aber aus
-wie die vergessene Deimos-Basis. Sieht aus als
-ob du an den Ufern der Hölle festsitzt.
-Der einzige Weg hier raus ist durch.",,"Post kiam vi elpurigis la bazon
+Es stinkt nach vergammeltem Fleisch, sieht aber aus
+wie die vergessene Deimosbasis. Scheint, als
+ob du an den Ufern der Hölle festsitzt
+und es keinen weg zurück gibt.","Post kiam vi elpurigis la bazon
 en Fobo je tiuj maliculoj, vi logike
 venkus, ĉu? Ĉu!? Kie estas via granda
 rekompenco kaj bileto hejmen? Kio diable
@@ -79,15 +99,25 @@ Haisee mädältä lihalta mutta näyttää
 menetetyltä Deimoksen tukikohdalta. 
 Näyttää siltä, että olet juuttunut hornan 
 rannoille. Ainoa tie ulos on niiden kautta.","Après avoir vaincu les grosses brutes
-et nettoyé la base lunaire, vous êtes sensé
-avoir gagné, non? Où est votre belle
-récompense et votre billet retour?
-Qu'est-ce que ça veut dire?
+et purgé la base lunaire, vous êtes sensé
+avoir gagné, non ? Où est votre belle
+récompense et votre billet retour ?
+Qu'est-ce qui se passe ? Ce n'est pas
+sensé finir comme ça !
 
-Ca pue la viande pourrie, mais on
-dirait la base perdue de Déimos. Il semble
-que vous êtes bloqué aux portes de l'enfer.
-La seule sortie est de l'autre côté.",,"Most, hogy elbántál a rohadékokkal és
+Ca pue la viande pourrie, mais on dirait
+la base perdue de Déimos. Il semble que
+vous êtes bloqué aux portes de l'enfer.
+La seule sortie est de l'autre côté.","Kad pobijediš sve te opakce i očistiš
+bazu na Mjesecu,trebao bi pobijediti,
+zar ne? Zar ne? Gdje su tvoja debela
+nagrada i karta kući? Što je, dovraga,
+ovo? Ne bi se trebalo ovako završiti!
+
+Smrdi na trulo meso, ali izgleda kao
+izgubljena baza na Deimosu. Izgleda
+da si zaglavljen na Obalama pakla.
+Jedini izlaz je kroz.","Most, hogy elbántál a rohadékokkal és
 kitakarítottad a holdbázist, elvileg 
 győznöd kéne, nem? Nem? Hol van a 
 zsíros jutalmad meg a retúrjegyed? Mégis 
@@ -97,7 +127,17 @@ végződnie!
 Úgy bűzlik, mint a rothadt hús, de ez az 
 eltűnt Deimos bázisnak látszik. 
 Úgy tűnik, a pokol tornácán ragadtál. 
-Az egyetlen kiút előre vezet.","Una volta che hai eliminato i cattivi e
+Az egyetlen kiút előre vezet.","Setelah kamu mengalahkan para monster besar
+dan membersihkan pangkalan bulan, seharusnya
+kamu menang, bukan? Iya, kan? Mana
+hadiah besarmu dan tiket pulangmu? Apa
+ini sebenarnya? Seharusnya ini tidak
+berakhir seperti ini!
+
+Tempat ini berbau seperti daging busuk, tetapi tampak
+seperti pangkalan Deimos yang hilang. Sepertinya
+kamu terjebak di Tepian Neraka.
+Satu-satunya jalan keluar adalah terus maju.","Una volta che hai eliminato i cattivi e
 liberato la base lunare dovresti aver
 vinto, vero? Vero? Dove sono la tua
 ricca ricompensa e il biglietto per
@@ -115,13 +155,28 @@ L'unica uscita ci passa in mezzo.","火星基地から巨悪をこの手で一�
 
 どうやら地獄の泥沼に膝まで浸かってしまい、
 そのまま沈むしかないようだ。
-肉の腐敗臭がする、滅んだダイモス基地に。","당신이 악당 보스를 처치하고 달기지를 청소했다면, 당신은 이겨야 한다. 
+肉の腐敗臭がする、滅んだダイモス基地に。
+
+この運命を受け入れ、地獄の瀬戸際か
+或いは脅威なる インフェルノ へ立ち向かえ!","당신이 악당 보스를 처치하고 달기지를 청소했다면, 당신은 이겨야 한다. 
 안 그런가? 안 그런가? 그 잘난 보상금과 집으로 가는 티켓은 어딨단 말인가?
 이게 도대체 뭔가! 이런 식으로 끝날 순 없다!
 
 이곳은 썩은 고기같이 구린 곳이지만, 사라진 데이모스 기지에 온 것 같다.
 아무래도 당신이 지옥의 해변에 갇힌 것 같다.
-여기서 나가는 방법은 뚫고 지나는 것뿐이다.","Nadat je de grote schurken had verslagen en
+여기서 나가는 방법은 뚫고 지나는 것뿐이다.","Cum tu beat magnus badasses et
+basis lunae emundare te volo
+vincere non es? Nonne tu? Where's?
+tua pinguis merces ac tessera domum? Quid?
+infernum est? Suus 'non supponitur'
+finem hoc modo!
+
+Sicut caro putrida putescit, sed vultus
+tanquam turpia damnata Deimos. Similis
+tu adhæsit in Oris Orci.
+Solum exitum est per.","Når du slår de store tøffingene og renser månebasen, skal du vinne, ikke sant? Ikke sant? Hvor er den fete belønningen din og billetten hjem? Hva i helvete er dette? Det skulle ikke ende slik!
+
+Det stinker som råttent kjøtt, men ser ut som den tapte Deimos-basen. Ser ut som du sitter fast på Helvetes bredder. Den eneste veien ut er gjennom.","Nadat je de grote schurken had verslagen en
 op de maanbasis had opgeruimd, had je
 verwacht dat je zou winnen, nietwaar?
 Nietwaar?
@@ -132,16 +187,7 @@ Zo zou het niet moeten eindigen!
 Het stinkt naar rot vlees, maar lijkt
 op de vergeten Deimosbasis. Het lijkt erop
 dat je vastzit aan de Oevers van de Hel.
-De enige uitweg is erdoor.","Når du slår de store tøffingene og renser
-månebasen, skal du vinne, ikke sant? Ikke
-sant? Hvor er den fete belønningen din og
-billetten hjem? Hva i helvete er dette?
-Det skulle ikke ende slik!
-
-Det stinker som råttent kjøtt, men ser ut
-som den tapte Deimos-basen. Ser ut som du
-sitter fast på Helvetes bredder. Den
-eneste veien ut er gjennom.","Pokonałeś wielkich bydlaków
+De enige uitweg is erdoor.","Pokonałeś wielkich bydlaków
 i wyczyściłeś bazę na księżycu,
 więc powinieneś wygrać, prawda?
 Prawda? Gdzie twoja wielka
@@ -152,16 +198,7 @@ To nie miało się tak skończyć!
 Śmierdzi jak zgniłe mięso, ale przypomina
 opuszczoną bazę na Deimosie.
 Wygląda na to, że utknąłeś w
-Przedsionku Piekieł. Nie ma już odwrotu.","Após derrotar essas criaturas miseráveis e
-limpar a base lunar você deveria ter vencido,
-não é mesmo? Não é mesmo? Cadê a sua 
-grande recompensa e a passagem de volta 
-para casa? Não deveria acabar desse jeito!
-
-O cheiro é de carne podre, mas parece ser
-a base perdida de Deimos. Parece que você 
-está preso nas Margens do Abismo. 
-O único jeito de sair é através dela. ","Após derrotar as criaturas miseráveis e
+Przedsionku Piekieł. Nie ma już odwrotu.","Após derrotar as criaturas miseráveis e
 limpar a base lunar devias ter ganho,
 É, não é? Não é? Onde está a tua 
 grande recompensa e a passagem de volta 
@@ -170,14 +207,23 @@ para casa? Não deveria acabar assim!
 Cheira a carne podre, mas deve ser a base
 perdida de Deimos. Parece que estás
 preso nas Margens do Inferno. O único 
-maneira de sair é por aqui. ","Odată ce-i învingi pe ticăloși și cureți
+maneira de sair é por aqui.","Após derrotar essas criaturas miseráveis e
+limpar a base lunar você deveria ter vencido,
+não é mesmo? Não é mesmo? Cadê a sua 
+grande recompensa e a passagem de volta 
+para casa? Não deveria acabar desse jeito!
+
+O cheiro é de carne podre, mas parece ser
+a base perdida de Deimos. Parece que você 
+está preso nas Margens do Abismo. 
+O único jeito de sair é através dela.","Odată ce-i învingi pe ticăloși și cureți
 baza de pe Phobos, se presupune că
 ai câștigat, nu-i așa? Nu-i așa? Unde-ți sunt
-răsplata binemeritată și biletul de întoarcere?
+răsplata bine-meritată și biletul de întoarcere?
 Ce dracu-i asta? Nu așa ar trebui să se termine!
 
 Pute a hoit, dar se pare că ești pe Deimos, baza
-care se pierduse. Se pare că ești blocat
+pierdută. Se pare că ești blocat
 pe Țărmurile Iadului. Nu poți scăpa de aici decât 
 mergând tot înainte.","После победы над крутыми злодеями и
 зачистки фобосской базы на вашей улице
@@ -188,7 +234,7 @@ mergând tot înainte.","После победы над крутыми злод�
 Полная тухлятина, похоже на потерянную базу на
 Деймосе. Кажется, вы застряли на
 прибрежье преисподней. Путь только
-один — вперёд.","Једном када средите велике момке и
+один – вперёд.","Једном када средите велике момке и
 очистите базу месеца, требало би да
 победите, зар не? Зар не? Где је ваша
 грандиозна награда и карта кyћи? Шта
@@ -210,7 +256,17 @@ Det stinker som ruttet kött, men ser
 ut som den förlorade Deimosbasen.
 Det ser ut som om du är fast på
 helvetets stränder.
-Den enda vägen ut är genom.","Büyük belalıları yendikten ve ay
+Den enda vägen ut är genom.","ஒருமுறை நீங்கள் பெரிய கெட்டவர்களை வென்று 
+நீங்கள் நினைக்கும் நிலவின் அடித்தளத்தை தூய்மை செய்யுங்கள் 
+வெற்றி பெற, நீங்கள் இல்லையா? நீங்கள் இல்லையா? எங்கே 
+உங்கள் கொழுத்த வெகுமதி மற்றும் வீட்டிற்கு டிக்கெட்? என்ன 
+அளறு இதுதானா? அது கூடாது 
+இந்த வழியில் முடி! 
+
+இது அழுகிய இறைச்சி போல் துர்நாற்றம் வீசுகிறது, ஆனால் தோற்றமளிக்கிறது 
+இழந்த டீமோச் தளம் போல. போல் தெரிகிறது 
+நீங்கள் நரகத்தின் கரையில் சிக்கிக்கொண்டீர்கள். 
+ஒரே வழி.","Büyük belalıları yendikten ve ay
 üssünü temizledikten sonra
 Kazanmak için, değil mi? Değil
 misin? Nerede? büyük ödülün
@@ -244,7 +300,20 @@ You've never heard of anyone escaping
 from Hell, but you'll make the bastards
 sorry they ever heard of you! Quickly,
 you rappel down to the surface of
-Hell.",,"Dokázal@[ao_cs] jsi to! Ohavný kyberdémonický
+Hell.",,,"Ho has aconseguit! El terrible senyor ciber-
+dimoni que governava la base lunar perduda de Deimos
+ha estat assassinat i tu
+ets triomfant! Però... on ets?
+T'enfiles fins a la vora de la
+lluna i mires avall per veure la terrible
+veritat.
+
+Deimos sura per sobre del mateix Infern!
+No has sentit a parlar mai de ningú que s'escapi
+de l'Infern, però faràs que els bastards
+s'arrepenteixin haver sentit a parlar de tu! Ràpidament,
+baixes en ràpel fins a la superfície de
+l'Infern.","Dokázal@[ao_cs] jsi to! Ohavný kyberdémonický
 pán vládnoucí nad ztracenou Deimosskou
 základnou byl poražen a ty jsi vítězem!
 Ale... kde to vůbec jsi? Dobelhav@[tgs_past_cs] se
@@ -268,18 +337,19 @@ undsluppet fra Helvede, men du vil
 få de svin til at fortryde, at de
 nogensinde har hørt om dig! Hurtigt
 stiger du ned til Helvedes overflade.","Du hast es geschafft! Der fiese Cyber-
-dämonenlord, der die vergessene Deimos-Basis
-beherrschte, ist tot und du triumphierst.
-Aber ... wo bist du?
-Du kletterst zum Rand des Mondes und
-schaust nach unten, um die schreckliche
-Wahrheit zu erkennen:
+dämonenlord, der über die vergessene Deimosbasis
+herrschte, ist tot und du triumphierst.
+Aber... wo bist du eigentlich?
+Du kletterst zum Rand des Mondes,
+schaust nach unten und siehst
+die schreckliche Wahrheit:
 
 Deimos schwebt über der Hölle!
 Du hast noch nie von jemandem gehört,
-der aus der Hölle entkam, aber du wirst es 
-den Bastarden schon zeigen, dass sie
-wünschten, nie von dir gehört zu haben.",,"Vi sukcesis! La malbelega Ciberdemono,
+der aus der Hölle entkam. Du wirst
+den Bastarden aber schon zeigen, was eine Harke ist!
+Du seilst dich ab und landest auf
+der Oberfläche der Hölle.","Vi sukcesis! La malbelega Ciberdemono,
 kiu regis la perditan lunbazon en Dejmo,
 estis mortigita kaj vi triumfis!
 Sed... Kie vi estas? Vi grimpas al la
@@ -290,7 +360,7 @@ Dejmo ŝvebas super la Infero mem!
 Vi neniam sciiĝis pri eskapinto el la
 Infero, sed nun tiuj aĉuloj bedaŭros,
 ke ili ja sciiĝis pri vi! Vi surteriĝas
-per ŝnuro sur la surfacon de la Infero.","¡Enhorabuena! ¡El horrendo Ciberdemonio
+per ŝnuro sur la supraĵon de la Infero.","¡Enhorabuena! ¡El horrendo Ciber-demonio
 que regía la base lunar perdida de Deimos
 ha sido aniquilado y has triunfado!
 Pero... ¿Y dónde estás?
@@ -302,19 +372,17 @@ Nunca has escuchado de alguien escapar del
 Infierno, ¡pero harás que esos malnacidos
 se lamenten de sí haber oído sobre ti!
 Rápidamente desciendes a rapel
-hacia la superficie del Infierno.","¡Lo lograste! ¡El horrendo Ciberdemonio
-que regía la base lunar perdida de Deimos
-fue aniquilado y saliste triunfando!
-Pero... ¿Y dónde estás?
-Trepas hasta el borde de la luna y
-miras abajo para ver la horrorosa verdad:
+hacia la superficie del Infierno.","¡Lo lograste! El horrendo señor ciberdemonio
+que gobernaba la base lunar perdida de Deimos
+ha sido derrotado, ¡y eres el vencedor! Pero...
+¿Dónde estás? Trepas hasta el borde de la luna
+y miras hacia abajo para descubrir la terrible verdad.
 
 ¡Deimos flota sobre el mismísimo Infierno!
-Nunca has escuchado de alguien escapar del
-Infierno, ¡pero harás que esos malnacidos
-se lamenten de sí haber oído sobre ti!
-Rápidamente desciendes a rapel
-hacia la superficie del Infierno.","Teit sen! Menetettyä Deimoksen kuutukikohtaa 
+Nunca has oído hablar de nadie que haya escapado
+del Infierno, ¡pero harás que esos bastardos se arrepientan
+de haber oído hablar de ti! Rápidamente, desciendes en rápel
+hasta la superficie del Infierno.","Teit sen! Menetettyä Deimoksen kuutukikohtaa 
 hallinnut kauhistuttava kyberdemoni on 
 surmattu ja olet voittoisa! Mutta... 
 missä olet? Kapuat kuun kielekkeelle ja 
@@ -324,19 +392,30 @@ Deimos leijuu itse helvetin yllä! Et ole
 ikinä kuullut kenenkään paenneen helvetistä, 
 mutta aiot panna ne paskiaiset katumaan, 
 että ovat ikinä kuulleetkaan sinusta! 
-Laskeudut pian alas helvetin kamaralle.","Vous avez réussi! L'hideux cyber-démon
+Laskeudut pian alas helvetin kamaralle.","Vous avez réussi ! L'hideux cyber-démon
 qui régnait sur la base lunaire de Déimos
-est enfin mort et vous êtes triomphant!
-Mais.. Où êtes vous? Vous vous penchez
+est enfin mort et vous êtes triomphant !
+Mais... Où êtes vous ? Vous vous penchez
 au dessus de la bordure de la lune et
 découvrez l'atroce vérité.
 
-Déimos flotte au dessus des enfers!
-Vous n'avez jamais entendu parler que
-quelqu'un s'en soit sorti, mais vous
+Déimos flotte au dessus des enfers !
+Vous n'avez jamais entendu parler de
+quelqu'un qui en soit sorti, mais vous
 allez faire payer ces fumiers pour
-le foutoir qu'ils ont causé! Rapidement,
-vous descendez en rappel aux enfers.",,"Megcsináltad! Győzedelmeskedtél az
+le foutoir qu'ils ont causé ! Rapidement,
+vous descendez en rappel aux enfers.","Uspio si! Odvratni kibernetički
+demonski gospodar koji je vladao 
+zgubljenom bazom na Mjesecu
+Deimos pobijen je i ti si trijumfirao!
+Ali... gdje si? Penješ se na rub Mjeseca
+i gledaš dolje da vidiš strašnu istinu.
+
+Deimos lebdi iznad samog Pakla!
+Nikad nisi čuo da je itko pobjegao iz
+Pakla, ali natjerat ćeš te gadove da požale
+što su ikad čuli za tebe! Brzo se spuštaš
+užetom na površinu Pakla.","Megcsináltad! Győzedelmeskedtél az
 elveszett Deimosz bázist uraló förtelmes
 Kiberdémon felett! De... hol is vagy most?
 Felkapaszkodsz a Hold szélére, és lenézel,
@@ -348,7 +427,20 @@ megszökött volna a pokolból, de te
 úgy meg fogod leckéztetni a rohadékokat,
 hogy még azt is megbánják, hogy hallottak
 rólad! Gyorsan leereszkedsz a pokol
-felszínére.","Ce l'hai fatta! Il malvagio cyber-
+felszínére.","Kamu berhasil! Cyberdemon penguasa
+yang mengerikan yang memerintah pangkalan bulan
+Deimos yang hilang telah dibunuh dan kamu
+menang! Tetapi ... di mana
+kamu? Kamu merayap ke tepi bulan
+dan melihat ke bawah untuk menyaksikan
+kebenaran yang mengerikan.
+
+Deimos melayang di atas Neraka itu sendiri!
+Kamu belum pernah mendengar ada orang yang lolos
+dari Neraka, tetapi kamu akan membuat para bajingan itu
+menyesal pernah mendengar namamu! Dengan cepat,
+kamu menuruni tali ke permukaan
+Neraka.","Ce l'hai fatta! Il malvagio cyber-
 demonio che governava la dispersa
 base di Deimos è stato ucciso e tu
 sei trionfante! Ma... dove ti trovi?
@@ -367,26 +459,31 @@ dell'Inferno.","よくやった! 滅んだダイモス基地を支配してい�
 外壁の縁をよじ登りその鉄屑にも劣る現実に直面にした。
 
 ダイモスの大地が地獄に浮いている!
-しかもその眼下では奴等がまだ蠢いてやがる。","당신이 해냈다! 데이모스 기지를 통치하던 마왕, 사이버데몬이 파괴되었고
+しかもその眼下では奴等がまだ蠢いてやがる。
+
+誰の手も借りず地獄から逃げ出せた人間の話を
+聞いたことも無いが、誰がここへ来たか奴等に思い知らせ、
+後悔させる為にも今すぐ インフェルノ へ降り立て!","당신이 해냈다! 데이모스 기지를 통치하던 마왕, 사이버데몬이 파괴되었고
 당신이 이겼다! 하지만... 지금 당신은 어디 있는가? 당신은 데이모스의
 가장자리로 갔고 거기서 무서운 사실을 내려다보게 된다.
 
 데이모스가 지옥 위에 떠 있는 지옥 그 자체였던 것이다! 당신은 지옥에서 
 빠져나갈 수 있는 사람은 없다고 들었다. 하지만 당신은 그 사실을 완전히
 바꿔 놓을 수 있다! 재빠르게 당신은 데이모스에서 내려와 지옥의 표면으로
-내려왔다.","Het is je gelukt! Het afschuwelijke cyberdemoon
-dat de heerste over de verloren maanbasis van
-Deimos is dood en jij triomfeert. Maar ... waar ben je?
-Je klautert naar de rand van de maan en
-kijkt naar beneden om de vreselijke
-waarheid te zien.
+내려왔다.","Feci! Deformis cyber-
+daemon dominus qui amissa Deimo regnabat
+basis lunae occisus est et
+triumphant! Sed ... ubi sunt
+es? Tu juveris in ore Dei
+lunam et despiciat videre awful
+veritatem.
 
-Deimos zweeft boven de hel zelf! Je hebt
-nog nooit gehoord van iemand die uit de hel is
-ontsnapt, maar de klootzakken zullen er
-spijt van krijgen dat ze ooit van je gehoord
-hebben! Snel stap je naar beneden, naar de
-oppervlakte van de hel.","Du har klart det! Den avskyelige
+Deimos superne fluitat Orco!
+Numquam audistis ab aliquo
+ab inferis, at nothos fies
+contristati sunt umquam de te! ocius,
+tu rappel usque ad superficies
+Orcus.","Du har klart det! Den avskyelige
 cyberdemonherren som styrte
 den tapte månebasen Deimos
 har blitt drept, og du har triumfert!
@@ -399,7 +496,19 @@ Du har aldri hørt om noen som
 har rømt fra helvete, men du skal
 få de jævlene til å angre på at de
 noen gang har hørt om deg! Fort,
-rappeller ned til helvetes overflate.","Udało się! Zabiłeś paskudnego cyberdemona,
+rappeller ned til helvetes overflate.","Het is je gelukt! Het afschuwelijke cyberdemoon
+dat de heerste over de verloren maanbasis van
+Deimos is dood en jij triomfeert. Maar ... waar ben je?
+Je klautert naar de rand van de maan en
+kijkt naar beneden om de vreselijke
+waarheid te zien.
+
+Deimos zweeft boven de hel zelf! Je hebt
+nog nooit gehoord van iemand die uit de hel is
+ontsnapt, maar de klootzakken zullen er
+spijt van krijgen dat ze ooit van je gehoord
+hebben! Snel stap je naar beneden, naar de
+oppervlakte van de hel.","Udało się! Zabiłeś paskudnego cyberdemona,
 który rządził opuszczoną bazą na
 Deimosie!
 Ale... gdzie jesteś? Wspinasz się na
@@ -410,20 +519,7 @@ Deimos unosi się nad samym Piekłem!
 Jeszcze nigdy nie słyszałeś o kimś,
 kto by uciekł z Piekła. Te sukinsyny zapłacą za to,
 że kiedykolwiek usłyszały o tobie!
-Prędko schodzisz na powierzchnię Piekła.","Você conseguiu! O hediondo líder
-ciberdemônio que comandava a base
-lunar de Deimos foi morto e você triunfou! 
-Mas... onde você está?
-Você sobe até a borda da lua e
-olha para baixo para descobrir uma 
-verdade terrível.
-
-Deimos está flutuando sobre o Inferno!
-Você nunca ouviu falar de alguém que
-escapou de lá, mas você fará os malditos
-se arrependerem de terem ouvido falar
-de você. Sem perder tempo, você desce
-de rapel até a superfície do Inferno.","Conseguiste! O hediondo líder
+Prędko schodzisz na powierzchnię Piekła.","Conseguiste! O hediondo líder
 ciberdemônio que comandava a base
 lunar de Deimos foi morto e saiste
 triunfante! Mas... onde é que estás?
@@ -436,26 +532,40 @@ nunca ouviste falar de alguém que
 tenha escapado, mas tu farás os malditos
 se arrependerem de terem ouvido falar
 de ti. Sem perder tempo, você desce
+de rapel até a superfície do Inferno.","Você conseguiu! O hediondo líder
+ciberdemônio que comandava a base
+lunar de Deimos foi morto e você triunfou! 
+Mas... onde você está?
+Você sobe até a borda da lua e
+olha para baixo para descobrir uma 
+verdade terrível.
+
+Deimos está flutuando sobre o Inferno!
+Você nunca ouviu falar de alguém que
+escapou de lá, mas você fará os malditos
+se arrependerem de terem ouvido falar
+de você. Sem perder tempo, você desce
 de rapel até a superfície do Inferno.","Ai reușit! Odiosul stăpân ciberdemon care a
-condus baza pierdută de pe Deimos a fost ucis,
+condus baza pierdută a fost ucis,
 iar tu ești biruitor! Însă... unde ești? Te cațeri
 până la marginea satelitului ca să vezi ce e jos și
 afli crudul adevăr.
 
 Deimos plutește deasupra Infernului însuși! N-ai mai 
-auzit de nimeni să scape din infern, dar tu o să-i faci 
+auzit de nimeni care să scape din infern, dar tu o să-i faci 
 pe ticăloși să regrete că te-au cunoscut! Faci rapel 
-până jos pe suprafața iadului.","Получилось! Ужасающий владыка-кибердемон,
-повелевавший потерянной базой на Деймосе,
-пал от вашей руки с триумфом! Но... где вы?
-Подобравшись к краю луны вы смотрите вниз,
-только чтобы узреть страшную правду.
+până jos pe suprafața iadului.","Вы сделали это! Ужасающий владыка-кибердемон,
+правивший потерянной лунной базой на Деймосе,
+повержен, и вы празднуете победу! Но... где вы?
+Вы подбираетесь к краю луны и смотрите вниз,
+чтобы узреть страшную правду.
 
-Деймос парит над самим Адом! Вы не слыхали
-о том, чтобы кто-то сбегал из пекла, но
-эти сволочи ещё пожалеют, что связались
-с вами! Недолго думая, вы спускаетесь
-по верёвке к поверхности преисподней.","Успели сте! Грозни сајбер-демонски
+Деймос парит над самым Адом! Вы никогда
+не слышали, чтобы кому-то удавалось сбежать
+из Ада, но эти ублюдки ещё пожалеют, что
+услышали о вас! Быстро спустившись по верёвке
+на поверхность Ада, вы готовитесь к новым
+испытаниям.","Успели сте! Грозни сајбер-демонски
 владар који је владао изгубљеном базом
 Деимосовог месеца је убијен и ви
 сте победили! Али ... где сте?
@@ -481,7 +591,20 @@ Du har aldrig hört talas om någon
 som har lyckats fly från helvetet, men
 du kommer att få de jävlarna att ångra
 att de någonsin hört talas om dig!
-Snabbt stiger du ner till helvetets yta.","Başardınız! İğrenç siber Kayıp
+Snabbt stiger du ner till helvetets yta.","நீங்கள் செய்துவிட்டீர்கள்! அருவருப்பான சைபர்- 
+இழந்த டீமோசை ஆண்ட அரக்கன் வளமான் 
+சந்திரன் அடித்தளம் கொல்லப்பட்டது மற்றும் நீங்கள் 
+வெற்றி பெறுகின்றன! ஆனால்... எங்கே 
+நீ? நீங்கள் விளிம்பில் ஏறுங்கள் 
+நிலவு மற்றும் மோசமான பார்க்க கீழே பாருங்கள் 
+உண்மை. 
+
+டீமோச் நரகத்திற்கு மேலே மிதக்கிறது! 
+யாரும் தப்பித்ததாக நீங்கள் கேள்விப்பட்டதில்லை 
+நரகத்திலிருந்து, ஆனால் நீங்கள் பாச்டர்ட்களை உருவாக்குவீர்கள் 
+மன்னிக்கவும், அவர்கள் உங்களைப் பற்றி எப்போதாவது கேள்விப்பட்டிருக்கிறார்கள்! சீக்கிரம், 
+நீங்கள் மேற்பரப்பில் கீழே rappel 
+அளறு.","Başardınız! İğrenç siber Kayıp
 Deimos'u yöneten iblis lordu ay
 üssü öldürüldü ve sen muzafferdir!
 Ama ... nerede Sen mi? Kenarına
@@ -496,7 +619,7 @@ ama piçleri yapacaksın Seni
 duydukları için üzgünler! Çabuk
 ol, yüzeye iniyorsun Cehennem.","你成功了！统治着失落的火卫二卫星
 基地的丑恶机械巨魔领主已被消灭了，
-你取得了胜利！但是......你在哪里？
+你取得了胜利！但是……你在哪里？
 你爬到卫星边缘向下望去，
 看到了可怕的真相。
 
@@ -504,7 +627,7 @@ ol, yüzeye iniyorsun Cehennem.","你成功了！统治着失落的火卫二卫�
 你从未听说过有人能从地狱逃脱，
 但你会让那些混蛋后悔认识你！
 你迅速用绳索滑降到地狱表面。",
-,Master Levels,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,Master Levels,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 MLEND,"Master Levels victory text
 from PSX doom
 
@@ -519,7 +642,7 @@ smashed your way through the Master Levels
 is mute tribute to your prowess.
 
 You have earned the title of
-""Master of Destruction"".",,,,"Du hast die übelsten Reiche angegriffen,
+""Master of Destruction"".",,,,,,"Du hast die übelsten Reiche angegriffen,
 die den irren Hirnen unserer Designer
 entsprungen sind. Und triumphiert.
 
@@ -528,7 +651,7 @@ durch die Master Levels hinterlassen hast,
 ist eine stumme Hommage an dein Talent.
 
 Du hast dir den Titel
-Champion der Zerstörung verdient.",,,"Has asaltado los reinos más despiadados
+Champion der Zerstörung verdient.",,"Has asaltado los reinos más despiadados
 que diseñaron las mentes dementes
 de nuestros diseñadores y has triunfado.
 
@@ -555,7 +678,7 @@ vous en dévastant les niveaux Maître est un
 hommage silencieux à vos exploits.
 
 Vous avez mérité le titre de
-Maître de la Destruction.",,,"Hai assaltato i regni più feroci
+Maître de la Destruction.",,,,"Hai assaltato i regni più feroci
 che le menti perverse dei nostri progettisti
 potessero concepire e hai trionfato.
 
@@ -581,11 +704,11 @@ Maestro della Distruzione.","デザイナーのクレイジー
 당신의 실력에 보내는 묵언의 찬사입니다.
 
 파괴의 마스터 칭호를
-획득하셨습니다.","Je hebt aangevallen en over de engste en venijdigste werelden gezegenvierd die de zieke geesten van onze ontwerpers konden verzinnen.
+획득하셨습니다.",,,"Je hebt aangevallen en over de engste en venijdigste werelden gezegenvierd die de zieke geesten van onze ontwerpers konden verzinnen.
 
 De ravage die jij hebt achter gelaten terwijl je door de Master Levels bent gestampt is een stille eerbetoon aan jou vaardigheden.
 
-Jij hebt de titel verdient van ""Meester van Vernieling"".",,"Udało ci się zwycięsko zaatakować
+Jij hebt de titel verdient van ""Meester van Vernieling"".","Udało ci się zwycięsko zaatakować
 najpodlejsze światy zrodzone przez
 oszalałe umysły naszych projektantów.
 
@@ -594,7 +717,7 @@ po przedarciu się przez poziomy
 eksperckie to milczący hołd
 dla twojego talentu.
 
-Zdobywasz Mistrzostwo Destrukcji.","Você atacou e triunfou sobre as
+Zdobywasz Mistrzostwo Destrukcji.",,"Você atacou e triunfou sobre as
 dimensões mais cruéis que as mentes doentias
 de nossos designers poderiam imaginar.
 
@@ -603,7 +726,7 @@ passava pelas Fases
 Mestres é um tributo silencioso à sua proeza.
 
 Você ganhou o título de
-Mestre da Destruição.",,,"Ты бросился в бой и победил, преодолев
+Mestre da Destruição.",,"Ты бросился в бой и победил, преодолев
 испытания самых жестоких миров, созданных
 нашими сумасшедшими авторами.
 
@@ -612,7 +735,7 @@ Mestre da Destruição.",,,"Ты бросился в бой и победил, �
 наградой твоим умениям.
 
 Ты заслужил свой титул,
-повелитель разрушения.",,,,"你已经攻克并征服了我们的设计师绞
+повелитель разрушения.",,,,,"你已经攻克并征服了我们的设计师绞
 尽脑汁构想出来的最凶残的领域。
 
 你在通过大师关卡时留下的残垣断壁
@@ -630,44 +753,47 @@ Mestre da Destruição.",,,"Ты бросился в бой и победил, �
 破壞大師稱號。"
 MLSECRET,"teeth.wad secret level
 based on GZDoom's localisation of MAP32",,"Congratulations, you've found the
-super secret level!",,"Gratulujeme, objevil@[ao_cs] jsi supertajný level!","Tillykke, du har fundet det
-superhemmelige niveau!","Herzlichen Glückwunsch, du hast den
-Super-Geheimlevel gefunden.",,"Gratulon! Vi trovis la super-sekretan
+super secret level!",,,"Enhorabona, has trobat el
+nivell súper secret!","Gratulujeme, objevil@[ao_cs] jsi supertajný level!","Tillykke, du har fundet det
+superhemmelige niveau!","Herzlichen Glückwunsch, du hast das
+Super-Geheimlevel gefunden.","Gratulon! Vi trovis la super-sekretan
 nivelon!","¡Enorabuena, has encontrado el nivel
 súper secreto!","¡Felicitaciones, has encontrado el nivel
 súper secreto!","Onneksi olkoon; olet löytänyt
 supersalaisen tason!","Félicitations, vous avez trouvé le 
-niveau super secret!",,"Gratulálunk, megtaláltad a szupertitkos pályát!","Congratulazioni, hai trovato il
-livello super segreto!",おめでとう、君はスーパー隠しステージを発見した!,축하한다. 당신은 특급 비밀 레벨을 찾아냈다!,"Gefeliciteerd, je hebt het super geheime
-niveau gevonden!","Gratulerer, du har funnet det
-superhemmelige nivået!","Gratulacje, znalazłeś super sekretny
-poziom!",Parabéns! Você achou a fase super secreta!,Parabéns! Achaste o nível super secreta!,"Felicitări, ai găsit nivelul super secret!","Поздравляем, вы нашли сверхсекретный
+niveau super secret !","Čestitamo, pronašli ste super tajnu razinu!","Gratulálunk, megtaláltad a szupertitkos pályát!","Selamat, kamu telah menemukan
+level super rahasia!","Congratulazioni, hai trovato il
+livello super segreto!",おめでとう、君はスーパー隠しステージを発見した!,축하한다. 당신은 특급 비밀 레벨을 찾아냈다!,"Gratulor, invenisti
+auper arcanum gradus!","Gratulerer, du har funnet det
+superhemmelige nivået!","Gefeliciteerd, je hebt het super geheime
+niveau gevonden!","Gratulacje, znalazłeś super sekretny
+poziom!",Parabéns! Achaste o nível super secreta!,Parabéns! Você achou a fase super secreta!,"Felicitări, ai găsit nivelul super secret!","Поздравляем, вы нашли сверхсекретный
 уровень!","Честитамо, пронашли сте
 супер скривени ниво!","Grattis, du har hittat den superhemliga
-nivån!","Tebrikler, süper gizli seviyeyi
+nivån!","வாழ்த்துக்கள், நீங்கள் கண்டுபிடித்துவிட்டீர்கள் 
+சூப்பர் ரகசிய நிலை!","Tebrikler, süper gizli seviyeyi
 buldunuz!",祝贺你，你找到了超级秘密关卡！,
-,No Rest for the Living,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,No Rest for the Living,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 NVINTRO,"No Rest for the Living opening story
 taken from Official Xbox Magazine",,"THE STORY CONTINUES...
 
 Back on Earth, after Hell's forces have
-(seemingly) been vanquished...",,,,"DIE GESCHICHTE GEHT WEITER...
+(seemingly) been vanquished...",,,,,,"DIE GESCHICHTE GEHT WEITER...
 
 Zurück auf der Erde, nachdem die Mächte
 der Hölle (scheinbar) besiegt wurden...",,,,,,,,,"LA STORIA CONTINUA...
 
 Di ritorno sulla Terra, dopo (l'apparente)
-sconfitta delle forze infernali...",,,"HET VERHAAL GAAT VERDER...
+sconfitta delle forze infernali...",,,,,"HET VERHAAL GAAT VERDER...
 
-Terug op aarde, waar de krachten van de hel (schijnbaar) zijn overwonnen...
-",,,"A HISTÓRIA CONTINUA...
+Terug op aarde, waar de krachten van de hel (schijnbaar) zijn overwonnen...",,,"A HISTÓRIA CONTINUA...
 
 De volta à Terra, após as forcas do Inferno
-terem sido (aparentemente) eliminadas...",,,"ИСТОРИЯ ПРОДОЛЖАЕТСЯ...
+terem sido (aparentemente) eliminadas...",,"ИСТОРИЯ ПРОДОЛЖАЕТСЯ...
 
 Обратно на Земле, после того как силы
-Ада (по-видимому) были побеждены...",,,,,
-,Blackroom warmpup maps,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Ада (по-видимому) были побеждены...",,,,,,
+,Blackroom warmpup maps,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 E1M4BTEXT,"E1M4B enter text
 taken from its readme file",,"With the Toxin Refinery in the rear-view,
 you make your way to Phobos Mission
@@ -683,7 +809,7 @@ the environment around you would change.
 
 You need to keep your eyes alert to all
 movement - this place is not what it
-seems...",,,,"Mit der Toxin-Raffinerie hinter dir machst
+seems...",,,,,,"Mit der Toxin-Raffinerie hinter dir machst
 Du dich auf den Weg zur Phobos-Mission
 Control, wo sich die Computer befinden,
 welche die Daten der Phobos-Anomalie
@@ -713,12 +839,12 @@ cambierà l'ambiente circostante.
 
 Meglio tenere gli occhi aperti e fare
 attenzione ad ogni movimento - questo posto
-non è ciò che sembra...",,,"Met de gifstof fabriek achter je, maak je een weg naar het controle centrum op Phobos waar de computers staan die data aan het kraken zijn over de Phobos abnormaliteit.
+non è ciò che sembra...",,,,,"Met de gifstof fabriek achter je, maak je een weg naar het controle centrum op Phobos waar de computers staan die data aan het kraken zijn over de Phobos abnormaliteit.
 
 Die moet jij gebruiken om toegang te krijgen naar het Phobos lab,
 maar herinnert je opeens dat je had gehoord dat de computers allemaal aangesloten waren aan de omgeving van de instelling. Jij had nooit geweten dat het gebied om je heen zou veranderen.
 
-Je moet je ogen open houden naar alle bewegingen - deze plek is niet wat het lijkt.",,"Z Rafinerią Toksyn już za tobą, trafiasz do
+Je moet je ogen open houden naar alle bewegingen - deze plek is niet wat het lijkt.","Z Rafinerią Toksyn już za tobą, trafiasz do
 Centrum Kontroli Fobosa, gdzie znajdują
 się komputery analizujące dane z anomalii
 na Fobosie.
@@ -732,7 +858,7 @@ otoczenie wokół ciebie się zmieni.
 
 Musisz zwracać uwagę na jakikolwiek
 ruch - to miejsce nie jest takie, jak się
-wydaje...","Com a Refinaria de Toxinas no retrovisor,
+wydaje...",,"Com a Refinaria de Toxinas no retrovisor,
 você abre caminho até a Central de
 Controle de Fobos, onde os computadores
 processando os dados da Anomalia de Fobos
@@ -747,7 +873,7 @@ redor pode mudar.
 
 Você precisa manter seus olhos alertas a
 qualquer movimento – esse lugar não é o
-que parece...",,,"С Очистным заводом позади, ты
+que parece...",,"С Очистным заводом позади, ты
 направляешься к Центральному
 управлению Фобоса, где находятся
 компьютеры, обрабатывающие
@@ -763,7 +889,7 @@ que parece...",,,"С Очистным заводом позади, ты
 
 Ты должен следить за любым
 движением — это место не то,
-чем кажется...",,,,,
+чем кажется...",,,,,,
 E1M8BTEXT,"E1M8B enter text
 taken from its readme file",,"After exiting the Computer Station you
 knew the worst was up ahead. You still
@@ -805,7 +931,7 @@ a high-tech lab somewhere in this area, and
 the portal must be connected to it
 somehow.
 
-Time to lock and load.",,,"Nachdem Du die Computerstation verlassen
+Time to lock and load.",,,,,"Nachdem Du die Computerstation verlassen
 hast wusstest du dass das Schlimmste noch
 bevorstand. Du hast immer noch nicht den
 Ort erreicht von dem die Dämonen kommen.
@@ -846,7 +972,7 @@ laboratorio high-tech qui da qualche parte,
 e in qualche modo il portale deve essere
 collegato ad esso.
 
-È il momento di caricare i colpi in canna.",,,,,"Po wyjściu ze Stacji Komputerowej
+È il momento di caricare i colpi in canna.",,,,,,"Po wyjściu ze Stacji Komputerowej
 wiedziałeś że najgorsze przed tobą. Wciąż
 nie dotarłeś do miejsca z którego
 pochodzą demony.
@@ -866,7 +992,7 @@ laboratorium gdzieś w tych rejonach, więc
 portal musi być z nim w jakiś sposób
 powiązany.
 
-Czas załadować broń.","Ao sair da Central de Computadores você
+Czas załadować broń.",,"Ao sair da Central de Computadores você
 sabia que o pior ainda estava por vir. Você
 ainda não havia alcançado o lugar do qual
 todos os demônios estavam saindo.
@@ -887,7 +1013,7 @@ tecnologia em algum lugar nessa área, e
 que o portal deve estar conectado a ele
 de alguma maneira.
 
-É hora de botar pra quebrar.",,,"После выхода из Вычислительного
+É hora de botar pra quebrar.",,"После выхода из Вычислительного
 центра, ты знал что худшее впереди.
 Ты еще не достиг места из которого
 приходили демоны.
@@ -907,8 +1033,8 @@ de alguma maneira.
 лаборатории где-то тут, и что портал
 должен быть с этим как-то связан.
 
-Оружие к бою.",,,,,
-,Sigil,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Оружие к бою.",,,,,,
+,Sigil,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 E5INTRO,"Sigil story
 taken from its readme file
 removed reference to E4M8",,"Baphomet was only doing Satan's bidding by
@@ -922,7 +1048,7 @@ arsenal, get out of Hell, and back to
 Earth to face the more advanced demons
 that were sent ahead.
 
-Lock and load. Rip and tear.",,,,"Baphomet hat einzig und allein auf Satans
+Lock and load. Rip and tear.",,,,,,"Baphomet hat einzig und allein auf Satans
 Befehl hin ein mächtiges Siegel auf den
 Teleporter gelegt der dich zurück in die
 Hölle brachte. Aus irgendeinem Grund war
@@ -947,7 +1073,7 @@ con il tuo arsenale, per poi tornare sulla
 Terra per affrontare i demoni più avanzati
 che sono già stati inviati in avanscoperta.
 
-Metti il colpo in canna e falli a pezzi.",,,"Baphomet deed alleen het werk van Satan door een krachtige rune in de teleporter te stoppen en jou terug te brengen naar de hel.
+Metti il colpo in canna e falli a pezzi.",,,,,"Baphomet deed alleen het werk van Satan door een krachtige rune in de teleporter te stoppen en jou terug te brengen naar de hel.
 Ze hadden niet door dat jij de reden was dat zij hadden verloren.
 
 Het is tijd een bende te maken met jou arsenaal, de hel uit te gaan, en terug naar de aarde te gaan om de geavanceerde demoonen onder ogen te zien.
@@ -965,7 +1091,7 @@ a Terra para encarar os demônios mais
 avançados enviados a sua frente.
 
 Prepare-se para atirar. Despedace e
-estraçalhe.",,,"Поместив могущественный
+estraçalhe.",,"Поместив могущественный
 сигил в телепорт, чтобы доставить
 тебя обратно в Ад, Бафомет лишь
 исполнял волю Сатаны. Но почему-то
@@ -977,7 +1103,7 @@ estraçalhe.",,,"Поместив могущественный
 чтобы встретиться с более продвинутыми
 демонами, которых отправили вперёд.
 
-Оружие к бою. Рви всех в клочья.",,,,,
+Оружие к бою. Рви всех в клочья.",,,,,,
 E5TEXT,"Sigil ending
 
 de, es, esm, fr, it, jp, ko, pl, pt, ru, zh, zht
@@ -991,7 +1117,7 @@ After mopping up the place with your
 arsenal, you're ready to face the more
 advanced demons that were sent to Earth.
 
-Lock and load. Rip and tear.",,,,"Baphomet hat dich einzig und allein auf
+Lock and load. Rip and tear.",,,,,,"Baphomet hat dich einzig und allein auf
 Satans Befehl zurück in die Hölle gezerrt.
 Aus irgendeinem Grund war ihnen nicht klar,
 dass du bereits zuvor der Grund für ihre
@@ -1003,7 +1129,7 @@ die höheren Dämonen vorzuknöpfen, die zur
 Erde geschickt wurden.
 
 Geladen und gesichert.
-Jetzt heißt's reißen und zerfetzen.",,,"Bafomet solo cumplía órdenes de Satán
+Jetzt heißt's reißen und zerfetzen.",,"Bafomet solo cumplía órdenes de Satán
 trayéndote de vuelta al infierno. Parece
 que no entendieron que tú eras la razón
 por la que fracasaron en primer lugar.
@@ -1032,7 +1158,7 @@ arsenal, vous êtes prêt à affronter les
 démons plus avancés qui ont été envoyés
 sur Terre.
 
-Sortez vos flingues. C'est l'heure du carnage.",,,"Baphomet stava solo eseguendo gli ordini di Satana
+Sortez vos flingues. C'est l'heure du carnage.",,,,"Baphomet stava solo eseguendo gli ordini di Satana
 nel riportarti all'Inferno.
 In qualche modo non hanno capito che tu sei
 il motivo per cui avevano già fallito.
@@ -1058,7 +1184,7 @@ Metti il colpo in canna e falli a pezzi.","バフォメットは自分を地獄�
 이제 준비가 되었습니다.
 지구로 보내진 더욱 진화한 악마들을 상대할 준비가요.
 
-장전하세요. 그리고 찢어발기세요.",,,"Przywołując cię z powrotem do Piekła,
+장전하세요. 그리고 찢어발기세요.",,,,"Przywołując cię z powrotem do Piekła,
 Bafomet wykonywał jedynie wolę Szatana.
 Nie rozumiał, że to ty jesteś
 przyczyną jego pierwotnej porażki.
@@ -1067,7 +1193,7 @@ Po wysprzątaniu okolicy przy pomocy swego arsenału
 możesz zmierzyć się z bardziej zaawansowanymi
 demonami posłanymi na Ziemię.
 
-Przeładuj i wyceluj. Walcz i zabijaj.","Bafomé estava apenas cumprindo as ordens de Satanás
+Przeładuj i wyceluj. Walcz i zabijaj.",,"Bafomé estava apenas cumprindo as ordens de Satanás
 ao levar você de volta para o Inferno. De alguma forma, eles
 não entendiam que você era o motivo
 do fracasso que tiveram.
@@ -1076,7 +1202,7 @@ Agora que você matou todo mundo com seu
 arsenal, está pronto para enfrentar os demônios mais
 fortes que foram enviados para a Terra.
 
-Preparar e apontar. Estripar e lacerar.",,,"Доставляя тебя в ад, Бафомет лишь
+Preparar e apontar. Estripar e lacerar.",,"Доставляя тебя в ад, Бафомет лишь
 исполнял волю Сатаны. Но почему-то
 они не догадались, что ты и есть причина
 провала их планов.
@@ -1085,7 +1211,7 @@ Preparar e apontar. Estripar e lacerar.",,,"Доставляя тебя в ад,
 с более продвинутыми демонами,
 которых отправили на Землю.
 
-Оружие к бою. Рви всех в клочья.",,,,"巴风特只是奉撒旦之命把你带回地狱。
+Оружие к бою. Рви всех в клочья.",,,,,"巴风特只是奉撒旦之命把你带回地狱。
 不知为何他们没有意识到，你才是他
 们任务失败的根源。
 
@@ -1112,7 +1238,7 @@ caught in Baphomet's cunning snare,
 catapulted into a new, grotesque domain
 of relentless torment, unending demon
 hordes, and an onslaught of heavy metal
-mayhem!",,,,"Nachdem du das Pentagramm der
+mayhem!",,,,,,"Nachdem du das Pentagramm der
 Unverwundbarkeit durchbrochen hast,
 findest du dich nicht auf einer siegreichen
 Reise zurück um die Erde zu retten,
@@ -1127,20 +1253,20 @@ caduto nell'astuta trappola di Baphomet
 sei stato catapultato in un nuovo, grottesco
 regno di tormenti incessanti, orde senza
 fine di demoni, e un'ondata di caos heavy
-metal!",,,,,,"Ao violar o pentagrama, removendo sua
+metal!",,,,,,,,"Ao violar o pentagrama, removendo sua
 invulnerabilidade, você não se viu de volta
 a uma jornada vitoriosa para salva a
 Terra, mas sim preso na astuta armadilha
 de Baphomet, lançado a um novo e grotesco
 domínio de implacáveis tormentos, infinitas
 hordas demoníacas e um violento caos de
-heavy metal!",,,"Преодолев пентаграмму неуязвимости, ты
+heavy metal!",,"Преодолев пентаграмму неуязвимости, ты
 оказался не в победоносном путешествии
 к спаснию Землю, а попал в хитроумную
 ловушку Бафомета и оказался в новом,
 гротескном царстве безжалостных
 мучений, нескончаемых орд демонов и
-натиска хеви-метал хаоса!",,,,,
+натиска хеви-метал хаоса!",,,,,,
 E6TEXT,"Sigil II ending
 
 de, es, esm, fr, it, jp, ko, pl, pt, ru, zh, zht
@@ -1152,7 +1278,7 @@ has lost every single time. His only
 option is to flood Earth with demons
 and hope you go down fighting.
 
-Prepare for HELLION!",,,,"Satan hat den fatalen Fehler begangen,
+Prepare for HELLION!",,,,,,"Satan hat den fatalen Fehler begangen,
 dich in die dunkelsten Tiefen der Hölle
 zu verstoßen. So oft hat er schon
 versucht, dich zu vernichten – jedes
@@ -1161,7 +1287,7 @@ einen Ausweg: Die Erde mit Dämonen zu
 überfluten und zu hoffen, dass du im
 letzten Gemetzel dein Ende findest.
 
-Mach dich bereit für HELLION!",,,"Satán cometió un error al arrojarte a
+Mach dich bereit für HELLION!",,"Satán cometió un error al arrojarte a
 las profundidades del infierno.
 Su plan fracasó. Ha intentado destruirte
 durante mucho tiempo y ha fracasado todas
@@ -1185,7 +1311,7 @@ seule option est d'inonder la Terre de
 démons en espérant que vous trouviez
 la mort au combat.
 
-Préparez-vous pour HELLION !",,,"Satana ha sbagliato a gettarti nelle
+Préparez-vous pour HELLION !",,,,"Satana ha sbagliato a gettarti nelle
 profondità più oscure dell'Inferno.
 Il suo piano è fallito. Ha cercato a lungo
 di distruggerti e ha perso ogni volta.
@@ -1206,28 +1332,28 @@ Preparati per HELLION!","サタンがあなたを地獄の深淵へ突き落と�
 이제 사탄에게 남은 선택지는 지구에 악마를 쏟아붓고
 당신이 싸우다 쓰러지길 바라는 것뿐입니다.
 
-헬리온에 대비하세요!",,,"Szatan popełnił błąd, rzucając was
+헬리온에 대비하세요!",,,,"Szatan popełnił błąd, rzucając was
 w mroczniejsze głębiny piekieł. Jego
 plan się nie powiódł. Od tak dawna
 próbował was zniszczyć i zawsze przegrywał.
 Jego ostatnią szansą jest zalanie Ziemi
 demonami i nadzieja, że zginiecie, walcząc.
 
-Przygotujcie się na HELLION!","Satanás errou ao mandar você para as
+Przygotujcie się na HELLION!",,"Satanás errou ao mandar você para as
 profundezas do inferno. O plano dele
 falhou. Ele passou muito tempo tentando
 destruir você e perdeu a cada tentativa.
 Só lhe resta encher a Terra de demônios
 e torcer para você morrer na luta.
 
-Prepare-se para HELLION!",,,"Сатана просчитался, отправив вас
+Prepare-se para HELLION!",,"Сатана просчитался, отправив вас
 в тёмные глубины ада. Его план обернулся
 крахом. Он давно пытается прикончить
 вас, но каждый раз терпит неудачу.
 Его последняя надежда — наводнить Землю
 демонами, чтобы вы погибли в бою.
 
-Впереди ждёт орда исчадий, или Hellion!",,,,"撒旦的错在于将你投入地狱的至暗深渊。
+Впереди ждёт орда исчадий, или Hellion!",,,,,"撒旦的错在于将你投入地狱的至暗深渊。
 他的计划已经失败。他千方百计想要毁灭
 你，却一次次铩羽而归。现在，他唯一的
 赌注，就是让恶魔肆虐人间，妄图将你拖
@@ -1241,7 +1367,7 @@ Prepare-se para HELLION!",,,"Сатана просчитался, отправи
 地球，希望你會死在激戰中。
 
 準備好面對〈極惡罪人〉吧！"
-,Legacy of Rust,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,Legacy of Rust,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ID1INTRO1,"Legacy of Rust opening story
 taken from DOOM + DOOM II's main menu
 
@@ -1265,7 +1391,7 @@ hubris and excess, learned the hard way
 that even the demons feared something
 greater, something deeper. When the Ones
 Beneath awoke, the UAC's crown jewel was
-swallowed in a cascade of blood and fire.",,,,"Der Name ""Vassago's Rest"", wie der Ort in
+swallowed in a cascade of blood and fire.",,,,,,"Der Name ""Vassago's Rest"", wie der Ort in
 den uralten Inschriften genannt wurde,
 ging im Staub der Zeit verloren, doch es
 dauerte nicht lange, bis die Eindringlinge
@@ -1284,7 +1410,7 @@ harte Tour erfahren, dass selbst Dämonen
 Angst vor einer größeren Macht haben
 konnten. Als die ""Wesen von unten""
 erwachten, versank das Kronjuwel der UAC
-in einer Kaskade aus Feuer und Blut.",,,"El ""Reposo de Vassago"", como lo llamaban
+in einer Kaskade aus Feuer und Blut.",,"El ""Reposo de Vassago"", como lo llamaban
 las antiguas inscripciones. Tras perderse
 el significado de su nombre con el tiempo,
 los intrusos no tardaron en ponerle otro
@@ -1342,7 +1468,7 @@ les démons craignaient quelque chose de
 plus grand, de plus profond. Lorsque Ceux
 d'en dessous se réveillèrent, le joyau de
 l'UAC fut noyé dans une cascade de feu et
-de sang.",,,"Il riposo di Vassago, lo chiamavano le
+de sang.",,,,"Il riposo di Vassago, lo chiamavano le
 antiche iscrizioni. Il significato di questo
 nome è andato perduto nel tempo, e non c'è
 voluto molto prima che gli intrusi
@@ -1389,7 +1515,7 @@ UACの最大の収入源が血と炎に飲み込まれてしまったのです�
 항공우주산업연합(UAC)은 악마조차도 더 크고 심오한
 존재를 두려워한다는 사실을 뼈저리게 깨달았습니다.
 심연의 존재가 깨어나자 UAC에서 가장 가치 있는
-자산은 피와 불의 폭포 속에 삼켜지고 말았습니다.",,,"Starożytne inskrypcje nazywały ją
+자산은 피와 불의 폭포 속에 삼켜지고 말았습니다.",,,,"Starożytne inskrypcje nazywały ją
 ""Przystanią Vassago"". Nie wiadomo, skąd
 wzięła się ta nazwa, ale już wkrótce
 intruzi będą nazywać tę krainę w inny
@@ -1406,7 +1532,7 @@ przekonała się na własnej skórze, czego
 tak naprawdę boją się tu demony – czegoś
 większego, głębszego. Kiedy przebudziły się
 Istoty z Dołu, klejnot koronny UAC został
-pochłonięty w kaskadzie krwi i ognia.","As antigas inscrições o chamavam de
+pochłonięty w kaskadzie krwi i ognia.",,"As antigas inscrições o chamavam de
 ""Repouso do Vassago"". Com o significado do
 nome perdido com o tempo, não demorou
 para que os intrusos começassem a
@@ -1426,7 +1552,7 @@ jeito difícil que até os demônios temem
 algo maior, algo mais profundo. Quando os
 Seres Abaixo despertaram, a menina dos
 olhos da UAC foi engolida em uma cascata
-de fogo e sangue.",,,"«Последний приют Вассаго» — так
+de fogo e sangue.",,"«Последний приют Вассаго» — так
 называли это место, согласно древним
 надписям. Со временем смысл названия
 был забыт, и незваные гости стали
@@ -1446,7 +1572,7 @@ de fogo e sangue.",,,"«Последний приют Вассаго» — та�
 недрах этих мест. Когда обитающие в
 глубинах пробудились, передовой
 комплекс ОАК утонул в потоках крови и
-реках огня.",,,,"古代铭文中提到一处地点，名为“瓦沙克之息”。
+реках огня.",,,,,"古代铭文中提到一处地点，名为“瓦沙克之息”。
 这个名字是何含义已不可考，但在不久之后，
 闯入者开始称之为“新伊甸”。
 正如旧时代的伊甸园一样，
@@ -1484,7 +1610,7 @@ weigh the risks before accepting the job.
 Your orders are clear: reclaim the lost
 base, and preserve the UAC's Legacy.
 
-Or die trying.",,,,"Es dauerte nur drei Stunden, bis New Eden
+Or die trying.",,,,,,"Es dauerte nur drei Stunden, bis New Eden
 in ein Meer aus geschmolzenem Glas
 verwandelt wurde.
 
@@ -1500,7 +1626,7 @@ Deine Befehle sind eindeutig: Erobere die
 verlorene Basis zurück und sichere das
 Vermächtnis der UAC.
 
-Oder stirb beim Versuch.",,,"En solo tres horas, Nuevo Edén se redujo a
+Oder stirb beim Versuch.",,"En solo tres horas, Nuevo Edén se redujo a
 un mar de cristal fundido.
 
 En tres minutos, la cúpula de la UAC jugó
@@ -1527,7 +1653,7 @@ d'accepter cette mission.
 Vos ordres sont clairs : reprendre la base
 perdue et préserver l'héritage de l'UAC.
 
-Ou mourir en essayant.",,,"Tre ore: è quanto bastò per ridurre New
+Ou mourir en essayant.",,,,"Tre ore: è quanto bastò per ridurre New
 Eden a un mare di vetro fuso.
 
 Tre minuti: è quanto bastò prima che i
@@ -1565,7 +1691,7 @@ UACの遺産を確保すること。
 당신에게 내려진 명령은 명확합니다. 빼앗진 기지를
 되찾고, UAC의 유산을 지켜 내는 것입니다.
 
-아니면 그 과정에서 장렬히 전사하거나...",,,"Trzy godziny – tylko tyle wystarczyło,
+아니면 그 과정에서 장렬히 전사하거나...",,,,"Trzy godziny – tylko tyle wystarczyło,
 aby zredukować Nowy Eden do morza
 stopionego szkła.
 
@@ -1578,7 +1704,7 @@ abyś rozważył ryzyko i przyjął zlecenie.
 Twoje rozkazy są jasne: odzyskać utraconą
 bazę i ocalić dziedzictwo UAC.
 
-Albo zginąć, próbując.","Três horas, foi o que demorou para que
+Albo zginąć, próbując.",,"Três horas, foi o que demorou para que
 Novo Éden não passasse de um mar de vidro
 derretido.
 
@@ -1593,7 +1719,7 @@ trabalho.
 As ordens são claras: recupere a base
 perdida e preserve o Legado da UAC.
 
-Ou morra tentando.",,,"Три часа — и Новый Эдем стал
+Ou morra tentando.",,"Три часа — и Новый Эдем стал
 морем расплавленного стекла.
 
 Три минуты — и руководство
@@ -1606,7 +1732,7 @@ Ou morra tentando.",,,"Три часа — и Новый Эдем стал
 отвоевать захваченную базу
 и сохранить наследие ОАК.
 
-Даже ценой собственной жизни.",,,,"仅仅用了三个小时，新伊甸就变成了一
+Даже ценой собственной жизни.",,,,,"仅仅用了三个小时，新伊甸就变成了一
 片熔融玻璃的海洋。
 
 仅仅用了三分钟，
@@ -1650,7 +1776,7 @@ they hiding on this barren, bleeding rock?
 As they toss your half-conscious form into
 a rusty iron cage, you vow to find answers.
 
-Time to carve a legacy of your own.",,,,"Mist.
+Time to carve a legacy of your own.",,,,,,"Mist.
 
 Die älteste Falle der Geschichte und
 du bist direkt hineingetappt. Aber kann
@@ -1670,7 +1796,7 @@ Als sie deinen halb ohnmächtigen Körper
 in einen rostigen Eisenkäfig werfen,
 schwörst du, der Sache auf den Grund zu
 gehen. Es wird Zeit, eine Kerbe mit deinem
-Namen drauf in die Geschichte zu schlagen.",,,"Joder.
+Namen drauf in die Geschichte zu schlagen.",,"Joder.
 
 La trampa más obvia del mundo y caes de
 lleno. Hasta los mejores cometen errores.
@@ -1719,7 +1845,7 @@ Alors que votre corps à moitié inconscient
 est jeté dans une cage rouillée, vous vous
 jurez de trouver la réponse à ces questions.
 
-Il est temps de forger votre propre héritage.",,,"Accidenti.
+Il est temps de forger votre propre héritage.",,,,"Accidenti.
 
 Il trucco più vecchio del mondo, e ci sei cascato
 con tutte le scarpe. Anche i migliori sbagliano.
@@ -1764,7 +1890,7 @@ UACはそのことを知っていた。
 정신이 혼미한 당신을 놈들이 녹슨 철창에 집어넣을 때
 당신은 질문에 대한 답을 찾으리라 다짐합니다.
 
-당신만의 유산을 새겨넣을 시간입니다.",,,"Cholera.
+당신만의 유산을 새겨넣을 시간입니다.",,,,"Cholera.
 
 Złapali cię w najprostszą możliwą pułapkę.
 Nawet najlepsi popełniają błędy.
@@ -1779,7 +1905,7 @@ na tej bezludnej, krwawiącej skale?
 Gdy wrzucają twoje półświadome ciało do zardzewiałej,
 żelaznej klatki, przysięgasz znaleźć odpowiedzi.
 
-Czas zostać kowalem własnego losu.","Droga.
+Czas zostać kowalem własnego losu.",,"Droga.
 
 Essa armadilha é clássica, e você
 caiu direitinho. Até os melhores cometem erros.
@@ -1794,7 +1920,7 @@ eles estão escondendo nesta rocha sem vida e devastada
 Enquanto eles jogam seu corpo semiconsciente em
 uma jaula enferrujada, você se compromete a descobrir a verdade.
 
-É hora de criar o próprio legado.",,,"Чёрт.
+É hora de criar o próprio legado.",,"Чёрт.
 
 Этому трюку уже сто лет, и всё же тебя
 одурачили. Лучшие тоже ошибаются.
@@ -1809,7 +1935,7 @@ uma jaula enferrujada, você se compromete a descobrir a verdade.
 Твоё едва живое тело бросают в ржавую
 клетку. Но ты клянёшься узнать истину.
 
-Пора оставить собственное наследие.",,,,"见鬼。
+Пора оставить собственное наследие.",,,,,"见鬼。
 
 不过是最老套的陷阱，你竟然一头栽
 了进去。看来最优秀的人也有失手的
@@ -1861,7 +1987,7 @@ Zero.
 
 It's done. You've rid the world of two evils
 in a single violent stroke... and survived.
-Legacy can wait. You ain't finished yet.",,,,"Tick, tack, tick, tack.
+Legacy can wait. You ain't finished yet.",,,,,,"Tick, tack, tick, tack.
 
 Der Geruch von Blut und Ironie liegt
 in der Luft. Du hast den letzten Schachzug
@@ -1880,7 +2006,7 @@ Es ist vollbracht. Du hast die Welt mit
 einem einzigen brutalen Streich von gleich
 zwei Übeln befreit ... und überlebt.
 Dein Vermächtnis kann warten.
-Du bist hier noch nicht fertig.",,,"Tic, tac. Tic, tac.
+Du bist hier noch nicht fertig.",,"Tic, tac. Tic, tac.
 
 El ambiente está cargado de sangre e ironía.
 Has puesto en contra de la UAC su propio
@@ -1929,7 +2055,7 @@ Zéro.
 C'est fait. D'un seul coup violent, vous
 avez débarrassé le monde de deux maux...
 et avez survécu.
-L'héritage attendra. Ce n'est pas encore terminé.",,,"Tic tac. Tic tac.
+L'héritage attendra. Ce n'est pas encore terminé.",,,,"Tic tac. Tic tac.
 
 L'aria è densa di sangue e ironia.
 Hai ribaltato la mossa finale della UAC
@@ -1977,7 +2103,7 @@ UAC가 던진 최후의 도박을 수포로 만들었습니다.
 
 끝났습니다. 단 한 번의 무시무시한 공격으로
 두 악마의 세계를 지워버리고... 살아남기까지 했습니다.
-유산은 잠깐 뒤로 미뤄둬야죠. 당신은 아직 끝나지 않았습니다.",,,"Tik. Tak. Tik. Tak.
+유산은 잠깐 뒤로 미뤄둬야죠. 당신은 아직 끝나지 않았습니다.",,,,"Tik. Tak. Tik. Tak.
 
 Powietrze jest gęste od krwi i ironii.
 Udało ci się odwrócić ostateczny podstęp UAC
@@ -1993,7 +2119,7 @@ Zero.
 
 To koniec. Udało ci się oczyścić świat z dwóch zagrożeń
 jednym, agresywnym ciosem... i przeżyć.
-Los zaczeka. Masz jeszcze coś do zrobienia.","Tique-taque. Tique-taque.
+Los zaczeka. Masz jeszcze coś do zrobienia.",,"Tique-taque. Tique-taque.
 
 O ar está cheio de sangue e ironia.
 Você usou a última cartada da UAC contra
@@ -2009,7 +2135,7 @@ Zero.
 
 Está feito. Você livrou o mundo de dois males
 com um único e poderoso golpe... e sobreviveu.
-O legado pode esperar. Você ainda não terminou.",,,"Тик-так, тик-так.
+O legado pode esperar. Você ainda não terminou.",,"Тик-так, тик-так.
 
 Кровь и ирония — твой коктейль на сегодня.
 Ты обернул авантюру ОАК против неё самой.
@@ -2025,7 +2151,7 @@ O legado pode esperar. Você ainda não terminou.",,,"Тик-так, тик-та
 
 Всё. Ты избавил мир от двух источников
 зла одной мощной атакой... и выжил сам.
-Наследие подождёт: у тебя остались дела.",,,,"滴答。滴答。滴答。滴答。
+Наследие подождёт: у тебя остались дела.",,,,,"滴答。滴答。滴答。滴答。
 
 空气中弥漫着血液和铁锈的味道。你
 用UAC的最后一招反制了他们，但
@@ -2059,7 +2185,7 @@ O legado pode esperar. Você ainda não terminou.",,,"Тик-так, тик-та
 完成了。你以一次猛擊
 驅除了世上的兩大邪惡......而且還活了下來。
 壯烈犧牲等之後再說吧。你還有事情沒做完。"
-,Master Levels Rejects,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,Master Levels Rejects,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ML4STORY1,"Jim Flynn's Titan level story
 taken from their readme files
 
@@ -2068,7 +2194,7 @@ Titan, a moon of Saturn, you must acquire
 three keys to find the exit hidden in the
 mining headquarters. Since the natives are
 definitely NOT friendly, an exit is a nice
-thing to find.",,,,"Mitten in einer Minenbasis auf dem
+thing to find.",,,,,,"Mitten in einer Minenbasis auf dem
 Saturnmond Titan abgeworfen, musst Du
 drei Schlüssel beschaffen um den Ausgang
 zu finden, der in der Minen-Zentrale
@@ -2079,12 +2205,12 @@ mineraria su Titano, una luna di Saturno,
 dovrai procurarti 3 chiavi per trovare l'uscita
 nascosta nel quartier generale della miniera.
 Dato che i nativi non sono affatto amichevoli,
-diciamo che sarebbe bello trovare l'uscita.",,,,,"Wyrzucony pośrodku bazy wydobywczej na
+diciamo che sarebbe bello trovare l'uscita.",,,,,,"Wyrzucony pośrodku bazy wydobywczej na
 Tytanie, księzycu Saturna, musisz zdobyć
 trzy klucze aby znaleźć wyjście ukryte w
 siedzibie górniczej. Jako że mieszkańcy z
 pewnością NIE SĄ przyjaźni, fajnie by było
-znaleźć jakieś wyjście.","Abandonado no meio de uma base de
+znaleźć jakieś wyjście.",,"Abandonado no meio de uma base de
 mineração em Titã, uma lua de Saturno,
 você deve adquirir três chaves para
 encontrar a saída escondida no quartel
@@ -2098,7 +2224,7 @@ base. A tight security lid was clamped on
 the find, referred to only vaguely as the
 Anomaly in reports. You've been assigned
 the job of breaking in and finding out
-what's going on.",,,,"Auf der Suche nach neuen Minen auf Titan
+what's going on.",,,,,,"Auf der Suche nach neuen Minen auf Titan
 (Jemand hat die alte gesprengt - Mist!),
 entdeckte die UAC die Überreste einer
 außerirdischen Basis. Der Fund, der in den
@@ -2113,14 +2239,14 @@ i resti di una base aliena. Questa scoperta
 è stata tenuta sotto stretto riserbo, e nei
 rapporti viene semplicemente indicata come
 Anomalia. La tua missione è entrare e
-scoprire cosa sta succedendo.",,,,,"Podczas szukania nowych kopalni na
+scoprire cosa sta succedendo.",,,,,,"Podczas szukania nowych kopalni na
 Tytanie (ktoś wysadził stare -- niech to!),
 UAC odkryło pozostałości z kosmicznej
 bazy. Pokrywa bezpieczeństwa była mocno
 przymocowana przy znalezisku, nazywana
 tylko niejasno jako Anomalia w raportach.
 Masz za zadanie włamać się i dowiedzieć co
-się stało.","Durante uma exploração em busca de novas
+się stało.",,"Durante uma exploração em busca de novas
 minas em Titã (alguém explodiu a antiga --
 droga!), a UAC descobriu as ruínas de uma
 base alienígena. Um rígido esquema de
@@ -2151,7 +2277,7 @@ the Security Headquarters (E), and the
 Guard Barracks to gain the keys that'll
 allow you access to the Anomaly Research
 Area (W), where, if you're lucky, you may
-just find an exit back home.",,,"Um die Anomalie herum wurde eine
+just find an exit back home.",,,,,"Um die Anomalie herum wurde eine
 UAC-Forschungsbasis und ein
 Sicherheitsbereich gebaut. Du wirst deine
 Reise im Sicherheitsbereich beginnen, wo
@@ -2176,7 +2302,7 @@ la Caserma delle Guardie per ottenere le
 chiavi che ti permetteranno di accedere
 all'Area Ricerca Anomalia (W) dove, se
 ti andrà bene, potresti trovare un modo
-per tornare a casa.",,,,,"Stacja badawcza i garnizon bezpieczeństwa
+per tornare a casa.",,,,,,"Stacja badawcza i garnizon bezpieczeństwa
 UAC zjawił się wokól anomalii, a ty
 rozpoczniesz swoją wizytę w strefie
 bezpieczeństwa, gdzie poproszą cię o
@@ -2188,7 +2314,7 @@ ochrony (E), oraz koszary strażników aby
 zyskać klucze które dadzą ci dostęp do
 Strefy Badania Anomalii (W), gdzie, przy
 odrobinie szczęścia, znajdziesz wyjście do
-domu.","Uma base de pesquisa da UAC e umaa
+domu.",,"Uma base de pesquisa da UAC e umaa
 guarnição de segurança foram
 estabelecidas em volta da Anomalia, e você
 vai iniciar sua visita na Sala de Espera do
@@ -2216,7 +2342,7 @@ foray into the Titan Farside Research
 Base. Oh well. Rumours have it that some
 prototypes of alien technology are being
 tested here. Please investigate and
-report.",,,"In Anbetracht deines Erfolges mit der
+report.",,,,,"In Anbetracht deines Erfolges mit der
 UAC-Minenbasis und der
 Anomalienuntersuchung war es
 unvermeidlich, dass du für den Ausflug in
@@ -2231,13 +2357,13 @@ Base di Ricerca del Lato Oscuro di Titano
 era una scelta ovvia. Oh beh. Da quello
 che si dice qui vengono testati alcuni
 prototipi di tecnologie aliene. Indaga e
-fai rapporto.",,,,,"Patrząc na twój sukces z bazą wydobywczą
+fai rapporto.",,,,,,"Patrząc na twój sukces z bazą wydobywczą
 i dochodzeniem w sprawie Anomalii, wybór
 ciebie do udania się na stację badawczą na
 niewidocznej stronie Tytana był oczywisty.
 No cóż. Według plotek jakieś prototypy
 technologii obcych są tam testowane.
-Proszę to zbadać i złożyć raport.","Devido ao seu sucesso com a base de
+Proszę to zbadać i złożyć raport.",,"Devido ao seu sucesso com a base de
 mineração da UAC e a investigação da
 Anomalia, era inevitável que você fosse
 escolhido para esta incursão à Base de
@@ -2262,7 +2388,7 @@ still holding out for their space psychosis
 theory. It's a compromise, you're being sent
 again, but as usual, you only get a pistol...
 Just in case there aren't any aliens after
-all.",,,,"Nun, du weißt wie es läuft. Die UAC schickt
+all.",,,,,,"Nun, du weißt wie es läuft. Die UAC schickt
 dich an verschiedene Orte auf Titan um
 verschiedene seltsame Vorkommnisse zu
 untersuchen. Du sagst ihnen immer wieder
@@ -2296,12 +2422,12 @@ continua a sostenere la teoria della psicosi
 spaziale. Come compromesso ecco che ti
 spediscono di nuovo via, e come al solito
 solo un una pistola...
-Sai, nel caso gli alieni non siano veri.",,,,,"No cóż, wiesz o co biega. UAC ciągle cię
+Sai, nel caso gli alieni non siano veri.",,,,,,"No cóż, wiesz o co biega. UAC ciągle cię
 wysyła do różnych miejsc na Tytanie by
 zbadać wszelakie dziwne zdarzenia. Ciągle
 im mówisz że na Tytanie grasują kosmici.
 Zgłosiłeś to po tym gdy prawie odebrali ci
-łeb  w kopalniach. Powtórzyłeś im to kiedy
+łeb w kopalniach. Powtórzyłeś im to kiedy
 stracili strefę z anomalią. Twoje
 dochodzenie w sprawie utraty komunikacji z
 bazą na niewidocznej stronie tego księżyca
@@ -2312,7 +2438,7 @@ wstrzymują ze swoją teorią psychozy
 kosmicznej. Jako kompromis zostajesz
 wysłany ponownie, lecz jak zazwyczaj,
 masz tylko pistolet... Na wypadek gdyby
-jednak nie było tam żadnych kosmitów.","Bom, você conhece a história. A UAC
+jednak nie było tam żadnych kosmitów.",,"Bom, você conhece a história. A UAC
 continua te enviando a diferentes lugares
 em Titã para investigar várias ocorrências
 estranhas. Você continua dizendo a eles
@@ -2337,7 +2463,7 @@ weapon technology. If you can survive the
 guards and solve the puzzles, the
 Federation will leapfrog in technology.
 It's all up to you. Oh and watch those
-windows!",,,,"Ein merkwürdiges und rätselhaftes
+windows!",,,,,,"Ein merkwürdiges und rätselhaftes
 Gebäude auf einem Saturnmond enthält die
 neueste Waffentechnologie der Aliens.
 Wenn du die Wachen überleben und die
@@ -2351,13 +2477,13 @@ sopravvivere alle guardie e a risolvere
 i suoi enigmi, la Federazione farà un balzo
 in avanti dal punto di vista tecnologico.
 Dipende tutto da te.
-E occhio a quelle finestre!",,,,,"Równie dziwny, co enigmatyczny budynek 
+E occhio a quelle finestre!",,,,,,"Równie dziwny, co enigmatyczny budynek 
 na księżycu Saturna zawiera najnowszą
 technologię obcych. Jeśli możesz przejść
 przez strażników i rozwiązać zagadki,
 federacja dokona ogromnego przeskoku
 w technologii. Wszystko zależy od ciebie.
-Przy okazji, pilnuj tych okien!","Uma estranha e enigmática construção em
+Przy okazji, pilnuj tych okien!",,"Uma estranha e enigmática construção em
 uma das luas de Saturno contém a mais
 avançada tecnologia armamentista
 alienígena. Se você puder sobreviver aos
@@ -2367,16 +2493,16 @@ responsabilidade é toda sua. Ah, e tome
 cuidado com aquelas janelas!",,,,,,,,
 ML4STORY6,Trapped on Titan,,"Every step you take may be your last.
 If it looks too easy, it probably isn't.
-Good luck -- you'll need it.",,,,"Jeder Schritt den du machst kann dein
+Good luck -- you'll need it.",,,,,,"Jeder Schritt den du machst kann dein
 letzter sein.
 Wenn es zu einfach aussieht,
 ist es das wahrscheinlich nicht.
 Viel Glück - du wirst es brauchen.",,,,,,,,,"Ogni tuo passo potrebbe essere l'ultimo.
 Se sembra troppo facile, probabilmente
 non lo è.
-Buona fortuna -- ne avrai bisogno.",,,,,"Każdy krok może być twoim ostatnim. Jak
+Buona fortuna -- ne avrai bisogno.",,,,,,"Każdy krok może być twoim ostatnim. Jak
 coś wygląda za łatwo, to zapewne pułapka.
-Powodzenia -- przyda ci się.","Cada passo que você dá pode ser seu último.
+Powodzenia -- przyda ci się.",,"Cada passo que você dá pode ser seu último.
 Se parece fácil demais, provalmente não é.
 Boa sorte -- você vai precisar.",,,,,,,,
 ML5STORY1,"John Anderson's INFERNO level story
@@ -2396,7 +2522,7 @@ Chances are she made it through -- but
 what's on the other side?
 
 Only one way to find out. You'll have to go
-through DANTE'S GATE.",,,,"Nach all dem Irrsinn auf der UAC-Basis hast
+through DANTE'S GATE.",,,,,,"Nach all dem Irrsinn auf der UAC-Basis hast
 du den Kontakt zu deiner Gefährtin
 BEATRICE verloren. Wie ihr beide euch aus
 den Augen verlieren konntet, ist
@@ -2426,7 +2552,7 @@ teletrasporto. È probabile ci sia entrata --
 ma cosa ci sarà dall'altra parte?
 
 C'è solo un modo per scoprirlo. Dovrai
-Attraversate i CANCELLI DI DANTE.",,,,,,"Depois de toda a excentricidade na base da
+Attraversate i CANCELLI DI DANTE.",,,,,,,,"Depois de toda a excentricidade na base da
 UAC, você se perdeu de sua amiga BEATRIZ.
 Como vocês dois se separaram não é nenhum
 grande mistério, com todos esses demônios
@@ -2454,7 +2580,7 @@ distance you hear the eerie purring of the
 Arch-Vile (just be sure not to stare at him
 for too long before you start running). As
 usual, you dispatch what fiends you may
-and begin the task at hand.",,,,"Nachdem du DANTES PFORTE durchquert und
+and begin the task at hand.",,,,,,"Nachdem du DANTES PFORTE durchquert und
 überlebt hast, findest du dich nun in einer
 Festung am Ufer des Flusses Acheron
 wieder. Dies ist die zweite Etappe deiner
@@ -2482,7 +2608,7 @@ senti il sinistro verso di un Arch-Vile
 (assicurati di non fissarlo troppo a lungo
 prima di iniziare a scappare). Come al
 solito, inizi ad eliminare tutti i demoni
-che puoi e prosegui nel tuo viaggio.",,,,,,"Tendo atravessado o PORTAL DE DANTE e
+che puoi e prosegui nel tuo viaggio.",,,,,,,,"Tendo atravessado o PORTAL DE DANTE e
 sobrevivido, você se encontra em um forte
 às margens do rio Aqueronte. Esta é a
 segunda etapa da sua jornada em busca de
@@ -2507,7 +2633,7 @@ to a safer haven beyond. If only you could
 hold her in your arms again, you know what
 you would say:
 
-""Gimme some sugar, Babe.""",,,,"Dein Ziel? So schnell wie möglich aus
+""Gimme some sugar, Babe.""",,,,,,"Dein Ziel? So schnell wie möglich aus
 diesem höllischen Ort zu entkommen – und
 Beatrice wiederzufinden. Du hoffst nur,
 dass sie diesen Albtraum bereits hinter
@@ -2525,7 +2651,7 @@ infernale e che abbia trovato un rifugio
 sicuro più avanti. Se solo potessi stringerla
 fra le tue braccia, sai bene cosa le diresti:
 
-""Dammi un po' di zucchero, baby.""",,,,,,"Seu objetivo? Sair desse lugar maldito o
+""Dammi un po' di zucchero, baby.""",,,,,,,,"Seu objetivo? Sair desse lugar maldito o
 mais rápido possível e encontrar sua amada
 Beatriz. Sua única esperança é que ela já
 tenha atravessado esse inferno maldito
@@ -2542,11 +2668,11 @@ through the current way-station (mostly
 because demons and undead sergeants are
 not much impressed with Virgil's way with
 words).
-  ""You can get a lot further with a kind
+ ""You can get a lot further with a kind
 word and a gun then you can a kind word.""
-  ""You belong to the NRA, don't you?"" Virgil
+ ""You belong to the NRA, don't you?"" Virgil
 asks.
-  ""No, I'm just a pessimistic pacifist.""",,,,"Auf deiner Suche nach Beatrice hast du
+ ""No, I'm just a pessimistic pacifist.""",,,,,,"Auf deiner Suche nach Beatrice hast du
 deinen Führer Virgil beim Überqueren des
 Acheron aus den Augen verloren. Doch nun
 hast du ihn wieder eingeholt, und er hat
@@ -2569,11 +2695,11 @@ verso l'attuale stazione di transito (anche
 perché i demoni e sergenti non morti non
 sono particolarmente colpiti dalla sua
 eloquenza).
-  ""Si arriva molto più lontano con una parola
+ ""Si arriva molto più lontano con una parola
 e una pistola che solo con una parola.""
-  ""Sei iscritto alla NRA, non è vero?"" Chiede
+ ""Sei iscritto alla NRA, non è vero?"" Chiede
 Virgilio.
-  ""No, sono solo un pacifista pessimista.""",,,,,,"Em sua busca por Beatriz, você perdeu seu
+ ""No, sono solo un pacifista pessimista.""",,,,,,,,"Em sua busca por Beatriz, você perdeu seu
 guia Virgílio (o poeta espacial hippie)
 enquanto cruzava o Aqueronte. Mas você o
 alcançou novamente, e ele concordou em
@@ -2592,10 +2718,10 @@ Virgil (the beatnik space-poet) has just
 successfully lead you through the First
 Circle of Hades -- only to bring you to the
 court of Minos, the Judge of Hell.
-  ""Well,"" you say, ""this is another fine mess
+ ""Well,"" you say, ""this is another fine mess
 you've gotten us into. Now what?""
-  Virgil, with his usual loquacity, replies:
-""Heh heh.""",,,,"Auf deiner Suche nach Beatrice hat dich
+ Virgil, with his usual loquacity, replies:
+""Heh heh.""",,,,,,"Auf deiner Suche nach Beatrice hat dich
 dein Führer Virgil soeben erfolgreich
 durch den Ersten Kreis des Hades geleitet.
 Doch nun stehst du ausgerechnet vor dem
@@ -2611,10 +2737,10 @@ appena condotto con successo attraverso
 il primo Cerchio dell'Ade -- solo per poi
 condurti alla corte di Minosse, il giudice
 dell'Inferno
-  ""Beh,"" dici, ""ci hai cacciato in un altro
+ ""Beh,"" dici, ""ci hai cacciato in un altro
 bel pasticcio. E ora che si fa?""
-  Virgilio, con la solita loquacità, risponde:
-""Eh eh.""",,,,,,"Em sua busca por Beatriz, seu guia, Virgílio
+ Virgilio, con la solita loquacità, risponde:
+""Eh eh.""",,,,,,,,"Em sua busca por Beatriz, seu guia, Virgílio
 (o porta espacial hippie) conseguiu te
 guiar através do Primeiro Círculo de
 Hades -- apenas para te trazer ao
@@ -2637,7 +2763,7 @@ throws a conniption fit. You grab Virgil and
 climb down some boulders to the foot of
 the cliff where Chiron, the chief Centaur,
 offers to have Nessus carry you across
-the river on his shoulders.",,,,"Minos hat beschlossen, Gnade walten zu
+the river on his shoulders.",,,,,,"Minos hat beschlossen, Gnade walten zu
 lassen und dich erst nächste Woche
 hinrichten zu lassen. In der Zwischenzeit,
 nach einem Schlenker zu Cerberus, dem
@@ -2670,7 +2796,7 @@ una scenata. Afferri Virgilio e vi calate lungo
 alcuni lastroni fino alla base della scogliera
 dove Chirone, il capo dei Centauri, si offre
 di farvi trasportare da Nesso, sulle sue spalle,
-attraverso il fiume.",,,,,,"Minos decidiu conceder leniência e não
+attraverso il fiume.",,,,,,,,"Minos decidiu conceder leniência e não
 matar você até semana que vem. No
 meio-tempo, tendo conseguido se esgueirar
 e desviar de Cérbero, o cão-chefe, você e
@@ -2685,29 +2811,29 @@ Virgílio e desce por algumas pedras até o
 pé do penhasco onde Quíron, o chefe
 Centauro, oferece que Nesso te
 transporte pelo rio em seus ombros.",,,,,,,,
-ML5STORY5_2,,,"  ""Why, that's mighty white of ya',""
+ML5STORY5_2,,,"""Why, that's mighty white of ya',""
 says Virgil.
-  ""No problem, sailor,"" says Nessus.
-""Hop on.""",,,," ""Das ist aber ausgesprochen nobel von
+ ""No problem, sailor,"" says Nessus.
+""Hop on.""",,,,,,"""Das ist aber ausgesprochen nobel von
 dir"" sagt Virgil.
  ""Kein Ding, Seemann"", erwidert Nessus.
-""Spring auf.""",,,,,,,,,"  ""Però, davvero gentile da parte tua',""
+""Spring auf.""",,,,,,,,,"""Però, davvero gentile da parte tua',""
 dice Virgilio.
-  ""Nessun problema, marinaio,"" dice Nesso.
-""Saltate su.""",,,,,," ""Ora, que grande gentileza a sua"", diz
+ ""Nessun problema, marinaio,"" dice Nesso.
+""Saltate su.""",,,,,,,,"""Ora, que grande gentileza a sua"", diz
 Virgílio.
  ""Sem problemas, marinheiro, diz Nesso.
 ""Monta aí"".",,,,,,,,
 ML5STORY6,Vesperas: 7th Canto of INFERNO,,"VESPERAS (or ""vespers""): an evening
 ceremony.
 
-""Now it's dark.""",,,,"VESPERAS (oder ""vespers""):
+""Now it's dark.""",,,,,,"VESPERAS (oder ""vespers""):
 eine abendliche Zeremony.
 
 ""Nun ist es dunkel.""",,,,,,,,,"VESPRO: una cerimonia
 serale.
 
-""Ed ora, è buio.""",,,,,,"VÉSPERAS: uma cerimônia no início da noite.
+""Ed ora, è buio.""",,,,,,,,"VÉSPERAS: uma cerimônia no início da noite.
 ""Já está escuro.""",,,,,,,,
 ML6STORY1_1,"Sverre André Kvernmo's CABAL level story
 taken from their readme files",,"You once were the biggest and baddest
@@ -2719,7 +2845,7 @@ only dismantled, but also a victim of the
 utmost demonic humiliation: You've been
 morphed into a human! Of course you're out
 for revenge and have to kick the other
-members of the Cabal's butts one by one.",,,,"Einst warst du der mächtigste und
+members of the Cabal's butts one by one.",,,,,,"Einst warst du der mächtigste und
 furchteinflößendste Cyber-Dämon, der je
 über die Hölle herrschte. Du standest an
 der Spitze des Rates, der die Unterwelt
@@ -2742,7 +2868,7 @@ umiliazione demoniaca: Sei stato
 trasformato in un umano! Ovviamente sei
 in cerca di vendetta ed hai intenzione di
 prendere a calci nel sedere tutti gli altri
-membri della Cabala, uno alla volta.",,,,,,"Um dia você já foi o maio e mais cruel
+membri della Cabala, uno alla volta.",,,,,,,,"Um dia você já foi o maio e mais cruel
 Cyber-demon a comandar o inferno e dirigiu
 o conselho que governava o submundo:
 ""a Cabala"". Traído por outros membros,
@@ -2760,7 +2886,7 @@ rip-out-heart-routine and so shuns all use
 of technology and mechanical weaponry.
 His cult following has grown the last
 century, but still amounts to little.
-Unless you face them alone, of course...",,,,"""Blutmeer-Festung"" ist das Zuhause deines
+Unless you face them alone, of course...",,,,,,"""Blutmeer-Festung"" ist das Zuhause deines
 ehemaligen Beraters: Veavitdpoh (Very Evil
 Arch-Vile In The Deepest Parts Of Hell –
 Sehr böser Erz-Schurke aus den tiefsten
@@ -2782,7 +2908,7 @@ e quindi rifugge da qualsiasi tecnologia o
 arma meccanica. Il numero dei suoi seguaci
 è cresciuto nell'ultimo secolo, ma resta
 comunque esiguo.
-Sempre che non li affronti da solo, è ovvio...",,,,,,"O ""Forte do Mar-de-Sangue"" é o lar de seu
+Sempre che non li affronti da solo, è ovvio...",,,,,,,,"O ""Forte do Mar-de-Sangue"" é o lar de seu
 antigo conselheiro, AViMMPI (Arch-Vile
 Muito Mau das Profudenzas do Inferno).
 AViMMPI é um demônio das antigas que
@@ -2827,7 +2953,7 @@ maniacs at best. ""That's OK"" you think,
 ""maybe they brought some more ammo for
 the shotgun"", before cocking the rusty
 pump-action, causing an eyeball to fly out
-of the cartridge...",,,"Nachdem du nach deiner demütigenden
+of the cartridge...",,,,,"Nachdem du nach deiner demütigenden
 Verwandlung in einen Menschen in das endlose
 „Meer aus Blut“ geworfen wurdest, schwimmst
 du eine Ewigkeit, bis du schließlich mit dem
@@ -2865,7 +2991,7 @@ almeno un maniaco omicida. ""Va bene"", pensi,
 ""forse hanno altre munizioni per questo fucile
 a pompa"", prima di armare il vecchio fucile
 arrugginito, facendo schizzare fuori dalla
-cartuccia un bulbo oculare...",,,,,,"Após ser atirado ao infinito
+cartuccia un bulbo oculare...",,,,,,,,"Após ser atirado ao infinito
 ""Mar-de-Sangue"" em seguida a sua
 humilhante transformação em um humano,
 você passa uma eternidade nadando até
@@ -2890,7 +3016,7 @@ blood-depots. An important element in any
 powerful black magic is huge amounts of
 blood. By emptying the depot's tanks into
 the nearby river, you will have struck
-your first blow against the Cabal.",,,,"Du bist auf eines der Blut-Depots der
+your first blow against the Cabal.",,,,,,"Du bist auf eines der Blut-Depots der
 Kabal gestoßen. Ein wichtiger Bestandteil
 jeder mächtigen schwarzen Magie ist eine
 riesige Menge Blut. Indem du die Tanks des
@@ -2902,7 +3028,7 @@ enormi quantità di sangue è un elemento
 fondamentale in ogni forma di magia
 nera. Svuotare le cisterne del deposito
 nel vicino fiume significa sferrare il
-primo colpo contro la Cabala.",,,,,,"Você encontrou um dos depósitos-de-sangue
+primo colpo contro la Cabala.",,,,,,,,"Você encontrou um dos depósitos-de-sangue
 da Cabala. Um importante elemento em
 qualquer magia negra é uma quantidade
 exorbitante de sangue. Ao esvaziar os
@@ -2913,7 +3039,7 @@ ML6STORY3,Derelict Station,,"Just having escaped the Sea of Blood, you
 have sought out a derelict building in the
 search for arms & equipment.
 Unfortunately the station isn't as
-abandoned as you thought.",,,,"Kaum dem Meer aus Blut entkommen, hast du
+abandoned as you thought.",,,,,,"Kaum dem Meer aus Blut entkommen, hast du
 ein verfallenes Gebäude auf der Suche
 nach Waffen und Ausrüstung aufgesucht.
 Leider ist die Station nicht so verlassen,
@@ -2921,7 +3047,7 @@ wie du dachtest.",,,,,,,,,"Dopo essere fuggito dal Mare Insanguinato,
 ti sei recato verso un edificio in disuso alla
 ricerca di armi ed equipaggiamento.
 Purtroppo la struttura non è così
-abbandonata come pensavi.",,,,,,"Tendo acabado de escapar do
+abbandonata come pensavi.",,,,,,,,"Tendo acabado de escapar do
 Mar-de-Sangue, você vasculha um prédio em
 ruínas em busca de armas e equipamentos.
 Infelizmente, a estação não está é tão
@@ -2937,7 +3063,7 @@ of course. His immortal spirit was kept as a
 member of the Cabal, though, and so he was
 in on the betrayal against you. Time to
 enter his tomb and lay the old man down to
-rest for good...",,,,"In Mephistos Mausoleum hast du das Grab
+rest for good...",,,,,,"In Mephistos Mausoleum hast du das Grab
 eines alten Freundes und Mentors
 erreicht: ""Mephisto"". Ja, die gute alte
 Lucy war ein zäher Bastard. Aber dann war
@@ -2960,7 +3086,7 @@ Il suo spirito immortale è stato preservato
 come membro della Cabala, però, e come tale
 è stato coinvolto nel tuo tradimento. È ora di
 entrare nella sua tomba e assicurarci che
-il vecchio riposi per sempre...",,,,,,,,,,,,,,
+il vecchio riposi per sempre...",,,,,,,,,,,,,,,,
 ML6STORY5,The Express Elevator to Hell,,"When the ""Express Elevator to Hell""
 starts descending, the renegade Cabal has
 begun to realize you might be a threat to
@@ -2979,7 +3105,7 @@ deepest pits of Hell, the lift first slows
 down before it jerks to a halt. Ambush!
 Survive the initial onslaught and find a
 gateway out of the now sealed elevator.
-Tough, but that's the way you like it...",,,"Als der ""Express-Aufzug zur Hölle"" zu
+Tough, but that's the way you like it...",,,,,"Als der ""Express-Aufzug zur Hölle"" zu
 sinken beginnt, dämmert es den abtrünnigen
 Kabal, dass du vielleicht doch eine
 Bedrohung für sie bist, menschlich hin oder
@@ -2999,7 +3125,7 @@ dell'Inferno, l'ascensore rallenta per poi
 fermarsi di colpo. Un'imboscata!
 Sopravvivi all'assalto iniziale e trova un
 passaggio per uscire dall'ascensore.
-Sarà dura, ma è proprio così che ti piace...",,,,,,,,,,,,,,
+Sarà dura, ma è proprio così che ti piace...",,,,,,,,,,,,,,,,
 ML6STORY6,We Who Are About to Die,,"The Cabal has started striking back at
 you. That last gateway should have taken
 you... Well, somewhere else. Not to an
@@ -3009,7 +3135,7 @@ get ready for the first wave of
 hellspawned gladiators, you swear to
 blast the emperor's thumbs off before he
 can even think about turning them down on
-you...",,,,"Der Kabal hat begonnen zurückzuschlagen.
+you...",,,,,,"Der Kabal hat begonnen zurückzuschlagen.
 Dieses letzte Portal hätte dich
 eigentlich... nun ja, irgendwo anders
 hinbringen sollen. Nicht in eine Arena in
@@ -3029,7 +3155,7 @@ Mentre ti prepari alla prima ondata di
 gladiatori provenienti dalle viscere infernali,
 giuri di staccare i pollici dell'imperatore
 prima che possa anche solo pensare
-metterli versi...",,,,,,,,,,,,,,
+metterli versi...",,,,,,,,,,,,,,,,
 ML6STORY7,Eye of the Storm,,"You find yourself in the remains of an old
 fortress after ascending a lift shaft
 from the mines where you were trapped.
@@ -3046,7 +3172,7 @@ you know of this place, it should pose no
 great threat to you. It used to be the
 centre of a Cacodemon empire that
 perished some 665 years ago. Oh, by the
-way, it's new year's eve...",,,"Du befindest dich in den Überresten einer
+way, it's new year's eve...",,,,,"Du befindest dich in den Überresten einer
 alten Festung, nachdem du einen
 Aufzugsschacht aus den Minen, in denen du
 gefangen warst, hinaufgestiegen bist.
@@ -3064,7 +3190,7 @@ quanto ne sai questo luogo non dovrebbe
 rappresentare una minaccia per te. Un
 tempo era il centro di un impero dei
 Cacodemoni perito circa 665 anni fa.
-Ma guarda, siamo alla vigilia del nuovo anno...",,,,,,,,,,,,,,
+Ma guarda, siamo alla vigilia del nuovo anno...",,,,,,,,,,,,,,,,
 ML6STORY8,Black Tower,,"In ""Black Tower"", you're nearing the end of
 your journey. You and Chagrin, the ruler
 of the Black Tower, came off the same
@@ -3080,7 +3206,7 @@ Your task is simple: Enter the dreaded
 Black Tower, the nucleus of black magic
 and the occult in all of Hell, get to its
 highest floor, and slay Chagrin. Then
-there is the getting back out as well...",,,,"Im ""Schwarzen Turm"" näherst du dich dem
+there is the getting back out as well...",,,,,,"Im ""Schwarzen Turm"" näherst du dich dem
 Ende deiner Reise. Du und Chagrin, der
 Herrscher des Schwarzen Turms, stammtet
 vom selben Fließband als frisch
@@ -3112,7 +3238,7 @@ Il tuo compito è semplice: Entra nella
 temuta Torre Nera, il nucleo della magia
 nera e dell'occulto di tutto l'Inferno, sali
 al piano più alto, e uccidi Chagrin. Poi
-ci sarebbe anche la questione dell'uscita...",,,,,,,,,,,,,,
+ci sarebbe anche la questione dell'uscita...",,,,,,,,,,,,,,,,
 ML6STORY9,The Image of Evil,,"The Image of Evil is a humongous temple
 created to honor the first Demon to slay
 an angel; Lithlaar. In it you will find the
@@ -3121,7 +3247,7 @@ and his two Soulguards.","The Image of Evil is a humongous temple
 created to honour the first Demon to slay
 an angel; Lithlaar. In it you will find the
 Cybo that is now known as the lord of Hell
-and his two Soulguards.",,,"Das Abbild des Bösen ist ein riesiger
+and his two Soulguards.",,,,,"Das Abbild des Bösen ist ein riesiger
 Tempel, errichtet zu Ehren des ersten
 Dämonen, der einen Engel erschlug:
 Lithlaar. Darin wirst du den Cybo finden
@@ -3131,8 +3257,8 @@ tempio creato in onore del primo Demone
 ad aver ucciso un angelo; Lithlaar. Al suo
 interno troverai il Cyber conosciuto come
 il sovrano degli inferi, insieme alle sue
-due Guardie dell'Anima.",,,,,,,,,,,,,,
-,Doom 1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+due Guardie dell'Anima.",,,,,,,,,,,,,,,,
+,Doom 1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 D1INTRO1,"Doom 1 opening story
 taken from its manual",,"THE STORY SO FAR
 
@@ -3150,7 +3276,7 @@ with radioactive waste facilities on Mars
 and its two moons, Phobos and Deimos. With
 no action for fifty million miles, your day
 consisted of suckin' dust and watchin'
-restricted flicks in the rec room.",,,,"WIE ALLES BEGANN
+restricted flicks in the rec room.",,,,,,"WIE ALLES BEGANN
 
 Du bist ein Marinesoldat, einer der
 härtesten der Erde, kampferprobt und für
@@ -3189,7 +3315,7 @@ Phobos e Deimos. Non c'è praticamente
 niente da fare per 80 milioni di
 chilometri, quindi le giornate passano o 
 inalando polvere marziana, o guardando
-film vietati nella sala ricreativa.",,,,,,"A HISTÓRIA ATÉ AQUI
+film vietati nella sala ricreativa.",,,,,,,,"A HISTÓRIA ATÉ AQUI
 
 Você é um fuzileiro naval, um dos mais
 resilientes da Terra, fortalecido em
@@ -3216,7 +3342,7 @@ research on inter-dimensional space
 travel. So far they have been able to open
 gateways between Phobos and Deimos,
 throwing a few gadgets into one and
-watching them come out the other.",,,,"In den letzten vier Jahren hat das Militär,
+watching them come out the other.",,,,,,"In den letzten vier Jahren hat das Militär,
 der größte Unterstützer der UAC, die
 abgelegenen Einrichtungen auf Phobos und
 Deimos genutzt, um verschiedene geheime
@@ -3235,7 +3361,7 @@ spaziali interdimensionali. Fin'ora sono
 riusciti ad aprire dei varchi tra Phobos
 e Deimos, per poi lanciare qualche aggeggio
 in uno per vederlo poi riapparire
-dall'altro.",,,,,,"Pelos últimos quatro anos, as forças
+dall'altro.",,,,,,,,"Pelos últimos quatro anos, as forças
 armadas, os maiores fornecedores da UAC,
 usaram as instalações remotas de Fobos e
 Deimos para conduzir vários projetos
@@ -3257,7 +3383,7 @@ Matching heads with torsos to send home to
 the folks became a full-time job. Latest
 military reports state that the research
 is suffering a small set-back, but
-everything is under control.",,,,"In letzter Zeit jedoch sind diese Portale
+everything is under control.",,,,,,"In letzter Zeit jedoch sind diese Portale
 gefährlich instabil geworden. Militärische
 ""Freiwillige"", die sie betreten, sind
 entweder verschwunden oder von einer
@@ -3285,7 +3411,7 @@ ai loro torsi per poterli rispedire ai
 familiari ormai è una attività a tempo
 pieno. Secondo gli ultimi rapporti la
 ricerca sta subendo una piccola battuta
-d'arresto, ma è tutto sotto controllo.",,,,,,"Recentemente, contudo, os portais se
+d'arresto, ma è tutto sotto controllo.",,,,,,,,"Recentemente, contudo, os portais se
 tornaram perigosamente instáveis. Os
 ""voluntários"" militares que entraram
 nesses portais ou desapareceram, ou foram
@@ -3310,7 +3436,7 @@ Computer systems have gone berserk!""
 The rest was incoherent. Soon afterwards,
 Deimos simply vanished from the sky. Since
 then, attempts to establish contact with
-either moon have been unsuccessful.",,,,"Vor ein paar Stunden empfing der Mars eine
+either moon have been unsuccessful.",,,,,,"Vor ein paar Stunden empfing der Mars eine
 abgehackte Nachricht von Phobos.
 ""Wir benötigen sofortige militärische
 Unterstützung. Etwas verdammt Böses
@@ -3329,7 +3455,7 @@ sono impazziti!"". Il resto era incoerente.
 Poco dopo Deimos è letteralmente sparita
 nel nulla. Da allora, i tentativi di
 stabilire un contatto con entrambe le lune
-non hanno avuto esito positivo.",,,,,,"Algumas horas atrás, Marte recebeu uma
+non hanno avuto esito positivo.",,,,,,,,"Algumas horas atrás, Marte recebeu uma
 mensagem distorcida de Fobos.
 ""Requisitamos apoio militar imediato. Um
 Mau Absoluto está saindo dos Portais!
@@ -3348,7 +3474,7 @@ rest of the team went inside. For several
 hours, your radio picked up the sounds of
 combat: guns firing, men yelling orders,
 screams, bones cracking, then finally,
-silence. Seems your buddies are dead.",,,,"Du und deine Kameraden, die einzige
+silence. Seems your buddies are dead.",,,,,,"Du und deine Kameraden, die einzige
 Kampftruppe im Umkreis von fünfzig
 Millionen Kilometern, wurden sofort nach
 Phobos geschickt. Du hast den Befehl
@@ -3369,7 +3495,7 @@ inviato all'interno. Nelle ore successive
 la tua radio ha captato i suoni di una
 battaglia: spari, qualcuno che gridava
 ordini, rumore di ossa spezzate, ed infine,
-silenzio. A quanto pare sono morti.",,,,,,"Você e seus colegas, a única tropa de
+silenzio. A quanto pare sono morti.",,,,,,,,"Você e seus colegas, a única tropa de
 combate num raio de oitenta milhões de
 quilômetros, foram enviados imediatamente
 a Fobos. Suas ordens foram estabelecer um
@@ -3395,7 +3521,7 @@ deserves a couple of pellets in the
 forehead. Securing your helmet, you exit
 the landing pod. Hopefully you can find
 more substantial firepower somewhere
-within the station.",,,,"Du bist dran
+within the station.",,,,,,"Du bist dran
 
 Es sieht nicht allzu gut aus. Du wirst
 niemals alleine von diesem Planeten
@@ -3426,7 +3552,7 @@ colleghi. Meritano qualche buco nella
 fronte. Ti allacci il casco, ed esci dalla
 navicella. Speri di poter mettere le mani
 su delle armi più grosse da qualche
-parte nella stazione.",,,,,,"A Responsabilidade É Sua
+parte nella stazione.",,,,,,,,"A Responsabilidade É Sua
 
 As coisas não parecem boas. Você nunca vai
 conseguir encontrar a saída do planeta
@@ -3446,7 +3572,7 @@ D1INTRO7,,,"As you walk through the main entrance of
 the base, you hear animal-like growls
 echoing throughout the distant corridors.
 They know you're here. There's no turning
-back now.",,,,"Als du durch den Haupteingang der Basis
+back now.",,,,,,"Als du durch den Haupteingang der Basis
 gehst hörst du ein Knurren, ähnlich dem
 eines Tiers, das durch die weiten Korridore
 hallt. Sie wissen dass du hier bist. Es gibt
@@ -3454,12 +3580,12 @@ jetzt kein Zurück mehr.",,,,,,,,,"Non appena varchi l'ingresso principale
 della base, senti dei grugniti simili a
 quelli di un animale che riecheggiano nei
 corridoi, in lontananza. Sanno che sei qui.
-Non si torna più indietro.",,,,,,"Na medida em que você passa pela entrada
+Non si torna più indietro.",,,,,,,,"Na medida em que você passa pela entrada
 principal da base, você ou rugidos
 semelhantes aos de animais escoando pelos
 corredores distantes. Eles sabem que você
 está aqui. Agora não tem mais volta.",,,,,,,,
-,Doom II,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,Doom II,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 D2INTRO1,"Doom 2 opening story
 taken from its manual",,"THE STORY CONTINUES...
 
@@ -3473,7 +3599,7 @@ scene. By killing, killing, and killing, you
 won. You stopped the invasion, saved Mars
 base, and became a war hero. What they
 don't talk about so much is that you were
-the only survivor.",,,,"DIE GESCHICHTE GEHT WEITER...
+the only survivor.",,,,,,"DIE GESCHICHTE GEHT WEITER...
 
 Endlich zurück. Nach tagelangen harten
 Kämpfen im Weltraum bist du in deinen
@@ -3500,7 +3626,7 @@ massacrandoli avevi vinto. Hai fermato
 l'invasione, salvato la base marziana,
 ed ora sei un'eroe di guerra. Quello di cui
 non parlano è il fatto che tu sei anche
-l'unico superstite.",,,,,,"A HISTÓRIA CONTINUA...
+l'unico superstite.",,,,,,,,"A HISTÓRIA CONTINUA...
 
 [NEED HELP TRANSLATING]",,,,,,,,
 D2INTRO2,,,"But that's all behind you now. You've quit
@@ -3517,7 +3643,7 @@ blast away, killing the troublemaker. It
 looks like a human, but something's wrong.
 His mouth is filled with half-chewed flesh,
 and he's all messed up, like a zombie a bad
-horror movie. Hell, not again!",,,,"Aber das liegt jetzt alles hinter dir. Du
+horror movie. Hell, not again!",,,,,,"Aber das liegt jetzt alles hinter dir. Du
 hast beim Militär gekündigt und bist auf
 dem Weg nach Hause. Deine Landekapsel
 landet mit einem Knirschen. Du öffnest sie
@@ -3550,7 +3676,7 @@ Sembra umano, ma qualcosa che non va.
 Ha la bocca piena di carne mezza masticata
 ed ha il volto deformato, sembra uno zombi
 di un film horror scadente.
-L'Inferno! Ancora loro!",,,,,,"Mas agora isso tudo é passado. Você deixou
+L'Inferno! Ancora loro!",,,,,,,,"Mas agora isso tudo é passado. Você deixou
 o serviço militar e está indo para casa. O
 seu casulo aterrissa com um impacto seco.
 Você abre a escotilha e olha para fora.
@@ -3573,7 +3699,7 @@ just like on Mars. First, people are taken
 over, turned into cannibal Things. Then the
 real horror starts, the deformed
 monstrosities from Outside. But now it's on
-Earth.",,,,"Du spürst, es wiederholt sich alles, wie
+Earth.",,,,,,"Du spürst, es wiederholt sich alles, wie
 auf dem Mars. Zuerst werden die Menschen
 überwältigt und in diese kannibalischen
 Dinger verwandelt. Dann beginnt der wahre
@@ -3585,7 +3711,7 @@ che vengono possedute, trasformate
 in esseri cannibali. Poi arriva il vero
 orrore, con l'arrivo delle mostruosità
 deformi provenienti dall'Oltre. Ma
-adesso sta succedendo sulla Terra.",,,,,,"Você pode sentir. Está começando tudo de
+adesso sta succedendo sulla Terra.",,,,,,,,"Você pode sentir. Está começando tudo de
 novo, assim como foi em Marte. Primeiro, as
 pessoas são levadas, transformadas em
 Coisas canibais. E então o verdadeiro
@@ -3602,7 +3728,7 @@ fully human. The wise men of humanity have
 evolved a plan to save what's left of the
 human race. They have built enormous ships
 to carry the remaining people into space,
-safely away from the ruined world.",,,,"Es stellt sich heraus dass die Invasoren
+safely away from the ruined world.",,,,,,"Es stellt sich heraus dass die Invasoren
 schon überall sind. Die Monster reichen
 von Tokio bis Timbuktu, von Stockholm bis
 Scranton. Milliarden Menschen sind tot.
@@ -3626,7 +3752,7 @@ completamente umani. I sapienti dell'umanità
 elaborato un piano per salvare ciò che resta
 della razza umana. Hanno costruito enormi
 navi per trasportare i superstiti nello spazio,
-al sicuro da questo mondo in rovina.",,,,,,[NEED HELP TRANSLATING],,,,,,,,
+al sicuro da questo mondo in rovina.",,,,,,,,[NEED HELP TRANSLATING],,,,,,,,
 D2INTRO5,,,"Unfortunately, Earth's only ground
 spaceport has just been taken over by the
 demons. They've instituted a sort of force
@@ -3638,7 +3764,7 @@ the invaders at the spaceport. If you win,
 you might be able to turn off the barrier,
 so that the ships can leave, and Homo
 sapiens may not go extinct just yet. If you
-lose, that's it. Humanity is history.",,,,"Leider wurde der einzige Raumhafen der
+lose, that's it. Humanity is history.",,,,,,"Leider wurde der einzige Raumhafen der
 Erde gerade von den Dämonen übernommen.
 Sie haben eine Art Kraftfeld - eine
 Flammenbarriere - über dem Raumhafen
@@ -3663,7 +3789,7 @@ invasori nello spazioporto. Se vinci,
 potresti riuscire a disattivare la barriera
 in modo che le navi possano partire, e
 l'Homo sapiens forse riuscirà a non
-estinguersi. Ma se perdi l'umanità è finita.",,,,,,"Infelizmente, o único espaçoporto da Terra
+estinguersi. Ma se perdi l'umanità è finita.",,,,,,,,"Infelizmente, o único espaçoporto da Terra
 situado em solo foi dominado pelos
 demônios. Eles instituíram uma espécie de
 campo de força – uma barreira de fogo –
@@ -3682,7 +3808,7 @@ Soon, brave men drop like flies. You lose
 track of your friends, though sometimes
 you can hear them scream when they die,
 and the sounds of combat echo from deep
-within the starbase.",,,,"Du und deine Kameraden starten den
+within the starbase.",,,,,,"Du und deine Kameraden starten den
 Angriff. Bald fallen die tapferen Männer
 wie die Fliegen. Du verlierst deine Freunde
 aus den Augen, aber manchmal kannst du sie
@@ -3694,7 +3820,7 @@ come mosche. Perdi di vista i tuoi amici,
 anche se a volte li senti urlare mentre
 vengono uccisi, e i rumori della battaglia
 riecheggiano dalle profondità della
-base stellare.",,,,,,"Você e seus companheiros fazem um ataque.
+base stellare.",,,,,,,,"Você e seus companheiros fazem um ataque.
 Logo, homens caem como moscas. Você perde
 o contato com seus amigos, embora de vez
 em quando você ainda ouça seus gritos
@@ -3705,7 +3831,7 @@ tunnels ahead. They know you're here. They
 have no pity, no mercy, take no quarter,
 and crave none. They're the perfect enemy,
 in a way. No one's left but you. You... and
-Them.",,,,"Etwas faucht voller Wut aus den
+Them.",,,,,,"Etwas faucht voller Wut aus den
 stählernen Tunneln vor uns. Sie wissen
 dass du da bist. Sie haben kein Mitleid,
 keine Gnade, kennen kein Pardon, und haben
@@ -3717,14 +3843,14 @@ qui. Non provano pietà, sono spietati,
 non fanno prigionieri e nonsanno cos'è
 la clemenza. In un certo senso, sono il
 nemico perfetto. Ormai resti solo tu.
-Tu... e Loro.",,,,,,"Algo sibila com ódio nos túneis de aço à
+Tu... e Loro.",,,,,,,,"Algo sibila com ódio nos túneis de aço à
 frente. Eles sabem que você está aqui. Eles
 não têm piedade, não têm misericórdia, não
 negociam e anseiam pelo mesmo tratamento.
 De certa forma, eles são o inimigo perfeito.
 Não resta ninguém além de você. Você... e
 Eles.",,,,,,,,
-,TNT: Evilution,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,TNT: Evilution,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 TNINTRO1,"Final Doom opening story
 taken from its manual",,"THE STORY CONTINUES...
 
@@ -3742,7 +3868,7 @@ moons of Jupiter, hoping that the
 increased distance would enhance Earth's
 safety if something went wrong. Marines
 were stationed at the base, ready for
-anything.",,,,"DIE GESCHICHTE GEHT WEITER...
+anything.",,,,,,"DIE GESCHICHTE GEHT WEITER...
 
 Obwohl das gesamte obere Management der
 UAC tot war, ebenso wie der Großteil ihrer
@@ -3777,7 +3903,7 @@ una delle lune di Giove, sperando che
 la maggior distanza dalla Terra la renda
 più sicura in caso qualcosa vada storto.
 I Marine erano di stanza alla base,
-Pronti a qualsiasi evenienza.",,,,,,,,,,,,,,
+Pronti a qualsiasi evenienza.",,,,,,,,,,,,,,,,
 TNINTRO2,,,"The Invasion
 
 Soon after the UAC opened its first Gate,
@@ -3816,7 +3942,7 @@ numbers. But mass alone was no match for
 the marines. Set up in defensive positions
 around the gate, the marines were able to
 slaughter the monsters by the hundreds,
-taking few losses.",,,"DIE INVASION
+taking few losses.",,,,,"DIE INVASION
 
 Kurz nachdem die UAC ihr erstes Portal
 geöffnet hatte, erfolgte der erste Angriff
@@ -3857,7 +3983,7 @@ Ma i numeri da soli non erano all'altezza
 dei marine. Disposti in posizioni difensive
 intorno al portale, i marine massacrarono
 centinaia e centinaia di mostri, e lo
-fecero subendo poche perdite.",,,,,,,,,,,,,,
+fecero subendo poche perdite.",,,,,,,,,,,,,,,,
 TNINTRO3,,,"As suddenly as it had begun, the invasion
 ended. The last flaming skull screamed
 through, was hit by twenty simultaneous
@@ -3874,7 +4000,7 @@ defensive positions were strengthened, and
 the marines watched closely for another
 attempt, all their attention drawn inward
 towards the Gates. They were looking in
-the wrong direction.",,,,"So plötzlich wie sie begonnen hatte,
+the wrong direction.",,,,,,"So plötzlich wie sie begonnen hatte,
 endete die Invasion. Der letzte brennende
 Totenschädel schrie auf,
 wurde von zwanzig gleichzeitigen
@@ -3909,7 +4035,7 @@ rafforzate, e i marine tenevano gli occhi
 aperti in vista di un altro tentativo, occhi
 puntati all'interno verso il Portale.
 Non stavano guardando nella direzione
-giusta.",,,,,,,,,,,,,,
+giusta.",,,,,,,,,,,,,,,,
 TNINTRO4,,,"The Rain of Monsters
 
 Hell knew more than one trick. Months
@@ -3924,7 +4050,7 @@ field to meet it. But it never landed.
 Instead, it hovered over the base, miles in
 the air. The men and women looked up at it,
 and saw that something was terribly
-wrong.",,,,"DER MONSTER-REGEN
+wrong.",,,,,,"DER MONSTER-REGEN
 
 Die Hölle kannte mehr als nur einen Trick.
 Monate nach dem Zwischenfall mit dem
@@ -3957,7 +4083,7 @@ per accoglierla. Ma non atterrò mai. Invece
 continuò a restare sospesa sopra la base,
 a chilometri dal suolo. Gli uomini e le
 donne continuavano ad osservarla,
-e così capirono che qualcosa non andava..",,,,,,,,,,,,,,
+e così capirono che qualcosa non andava..",,,,,,,,,,,,,,,,
 TNINTRO5,,,"The ship could not have come from Earth. It
 was huge, kilometers long, and was built of
 bone, steel, flesh, corruption, and death.
@@ -3990,7 +4116,7 @@ attack from the direction of the Gate,
 were worthless. The monsters poured
 through the sewers, the air vents, the
 hallways, everywhere, rampaging,
-corrupting, and feasting.",,,"Das Schiff konnte nicht von der Erde
+corrupting, and feasting.",,,,,"Das Schiff konnte nicht von der Erde
 stammen. Es war riesig, kilometerlang, und
 gebaut aus Knochen, Stahl, Fleisch,
 Verderben und Tod. Es war ein
@@ -4025,16 +4151,16 @@ attacco dalla direzione del Portale, erano
 inutili. I mostri uscirono dalle fogne, dai
 condotti di ventilazione, dai corridoi,
 scatenandosi, corrompendo e
-banchettando ovunque.",,,,,,,,,,,,,,
+banchettando ovunque.",,,,,,,,,,,,,,,,
 TNINTRO6,,,"Once more, the surviving humans were left
 as zombified brain-dead monstrosities.
-existing only to kill and kill and kill.",,,,"Erneut blieben die überlebenden Menschen
+existing only to kill and kill and kill.",,,,,,"Erneut blieben die überlebenden Menschen
 nur noch als zombifizierte, hirntote
 Monstrositäten zurück. Sie existierten nur
 noch zum Töten, Töten und Töten.",,,,,,,,,"Ancora una volta, gli umani superstiti
 furono ridotti a mostri zombificati privi
 di cervello, che esistevano solo per
-uccidere, e uccidere, e uccidere..",,,,,,,,,,,,,,
+uccidere, e uccidere, e uccidere..",,,,,,,,,,,,,,,,
 TNINTRO7,,,"It's Up To You
 
 Only one man escaped death or
@@ -4049,7 +4175,7 @@ Them. The beings that still haunted your
 nightmares. Your reflexes weren't dulled
 by your experences, and you pulled out
 your pistol and blew the imp to gory
-shreds.",,,,"DU BIST DRAN
+shreds.",,,,,,"DU BIST DRAN
 
 Nur ein Mann entkam dem Tod oder der
 Zombifizierung. Der Kommandant der
@@ -4082,7 +4208,7 @@ Loro. Gli esseri che ancora tormentano
 i tuoi incubi. I tuoi riflessi non erano
 ancora intorpiditi da questa breve pace,
 e in un attimo hai estratto la pistola e
-fatto a pezzi questo demonio.",,,,,,,,,,,,,,
+fatto a pezzi questo demonio.",,,,,,,,,,,,,,,,
 TNINTRO8,,,"Hot-footing it back to the base, you saw it
 all and realized what had happened in a
 flash. The demon ship still floated above
@@ -4115,7 +4241,7 @@ you died trying, well, you were going to die
 anyway, some day. Death at the fangs of
 demons might be the very worst way to die,
 but if they did manage to get you, Hell
-would know it had been in a fight.",,,"Auf schnellstem Weg zurück zur Basis
+would know it had been in a fight.",,,,,"Auf schnellstem Weg zurück zur Basis
 sahst du alles und begriffst im Bruchteil
 einer Sekunde, was geschehen war. Das
 Dämonenschiff schwebte noch immer über
@@ -4153,8 +4279,8 @@ prima o poi. Morire fra le fauci di un demone
 non è un bel modo di andarsene, ma se
 dovessero in qualche modo riuscirci almeno
 l'Inferno saprà che gli hai dato filo da 
-torcere. La pistola è carica, sei pronto.",,,,,,,,,,,,,,
-,The Plutonia Experiment,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+torcere. La pistola è carica, sei pronto.",,,,,,,,,,,,,,,,
+,The Plutonia Experiment,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 PLINTRO1,,,"THE STORY CONTINUES...
 
 After Hell's catastrophic invasion of
@@ -4166,7 +4292,7 @@ the old trustees and stockholders were
 all dead, this wasn't much of a problem),
 and sent to research tools and
 technologies to prevent such an incursion
-from happening ever again.",,,,"DIE GESCHICHTE GEHT WEITER...
+from happening ever again.",,,,,,"DIE GESCHICHTE GEHT WEITER...
 
 Nach der katastrophalen Invasion der
 Hölle auf der Erde ergriffen die
@@ -4191,7 +4317,7 @@ grosso problema, dato che gli azionisti
 e i vecchi amministratori erano tutti
 morti), ed è stata incaricata di ricercare
 strumenti e tecnologie che impediscano
-ad un'invasione di avvenire di nuovo.",,,,,,,,,,,,,,
+ad un'invasione di avvenire di nuovo.",,,,,,,,,,,,,,,,
 PLINTRO2,,,"Though the invasion had been stopped, and
 the remaining demons were gradually being
 exterminated by mopping-up squads, it was
@@ -4209,7 +4335,7 @@ project began innocently enough.
 Naturally the scientists, in order to
 learn how to close Gates, had to relearn
 Gate technology first. This ability was
-rapidly regained. Perhaps too rapidly.",,,,"Obwohl die Invasion gestoppt werden
+rapidly regained. Perhaps too rapidly.",,,,,,"Obwohl die Invasion gestoppt werden
 konnte und die verbliebenen Dämonen nach
 und nach von den Aufräumkommandos
 ausgerottet wurden, war klar, dass die
@@ -4249,7 +4375,7 @@ Ovviamente gli scienziati, per imparare a
 a chiudere i Portali, dovevano prima
 riprendere familiarità con la tecnologia dei
 portali. Questa abilità fu rapidamente
-riacquisita. Forse troppo rapidamente.",,,,,,,,,,,,,,
+riacquisita. Forse troppo rapidamente.",,,,,,,,,,,,,,,,
 PLINTRO3,,,"The Terror
 
 Soon, beings from Outside had their dire
@@ -4267,7 +4393,7 @@ halfway through, was snipped in two when
 the Gate closed. Earth would now be safe
 from literal invasion by Hell. At least,
 once the technology could be set up
-around the globe.",,,,"DER TERROR
+around the globe.",,,,,,"DER TERROR
 
 Schon bald richteten Wesen von Außen ihre
 finstere Aufmerksamkeit auf die neuen
@@ -4306,7 +4432,7 @@ per metà fuori, fu tagliato in due alla
 chiusura del portale. La Terra era
 al sicuro dalle invasioni infernali. Almeno
 non appena questa tecnologia fosse
-stata installata in tutto il mondo.",,,,,,,,,,,,,,
+stata installata in tutto il mondo.",,,,,,,,,,,,,,,,
 PLINTRO4,,,"The next day, a ring of seven Gates opened,
 throughout the base, and a monstrous
 legion rampaged through. The Quantum
@@ -4317,7 +4443,7 @@ strong, too numerous. The marines fought
 like mad dogs, but were finally pulled
 down by the enemies' claws. The scientists,
 marines, and bureaucrats were all slain or
-transformed into undead mankillers.",,,,"Am nächsten Tag öffnete sich ein Ring aus
+transformed into undead mankillers.",,,,,,"Am nächsten Tag öffnete sich ein Ring aus
 sieben Portalen über die gesamte Basis
 verteilt, und eine monströse Legion
 stürmte hindurch und wütete alles nieder.
@@ -4342,7 +4468,7 @@ marine si batterono come cani rabbiosi,
 ma alla fine furono abbattuti dagli artigli
 dei nemici. Gli scienziati, i marine, e i
 burocrati morirono tutti, o vennero
-trasformati in assassini non morti.",,,,,,,,,,,,,,
+trasformati in assassini non morti.",,,,,,,,,,,,,,,,
 PLINTRO5,,,"The Task
 
 The Quantum Accelerator and its
@@ -4353,7 +4479,7 @@ government, frantic that the Quantum
 Accelerator will be destroyed or used in
 some alien fashion upon us, has ordered
 all marines to the site at once,
-regardless of their location.",,,,"Die Aufgabe
+regardless of their location.",,,,,,"Die Aufgabe
 
 Der Quantenbeschleuniger und seine
 Prototypen befinden sich tief im
@@ -4376,7 +4502,7 @@ l'Acceleratore Quantistico venga distrutto
 o usato in qualche modo ostile contro di
 noi ha ordinato a tutti i marine di recarsi
 immediatamente sul posto,
-indipendentemente dalla loro posizione.",,,,,,,,,,,,,,
+indipendentemente dalla loro posizione.",,,,,,,,,,,,,,,,
 PLINTRO6,,,"You were on leave at the beach, only a few
 minutes from the complex, when you got
 the word. You suited up, grabbed a pistol,
@@ -4387,7 +4513,7 @@ from the interior. Corpses were scattered
 everywhere. Obviously the Gatekeeper was
 doing something inside -- something that
 would soon reach some kind of awful
-climax.",,,,"Du warst gerade beurlaubt am Strand
+climax.",,,,,,"Du warst gerade beurlaubt am Strand
 unterwegs, nur wenige Minuten vom Komplex
 entfernt, als du die Nachricht erhalten
 hast. Du hast dich ausgerüstet, eine
@@ -4409,7 +4535,7 @@ dall'interno. C'erano cadaveri sparsi
 ovunque. Il Guardiano del Portale stava
 chiaramente facendo qualcosa li -- e
 sembra che presto raggiungerà il suo
-culmine.",,,,,,,,,,,,,,
+culmine.",,,,,,,,,,,,,,,,
 PLINTRO7,,,"You know that within an hour or two, an
 entire division of marines will arrive to
 assault the base with full artillery and
@@ -4440,7 +4566,7 @@ have finished their awful task, and will be
 prepared, once more, to take on the world.
 
 It's up to you. You have to enter the
-complex and stop the Gatekeeper. Alone.",,,"Du weißt, dass in ein bis zwei Stunden eine
+complex and stop the Gatekeeper. Alone.",,,,,"Du weißt, dass in ein bis zwei Stunden eine
 ganze Division Marines eintreffen wird, um
 die Basis mit voller Artillerie- und
 Luftunterstützung anzugreifen. Du weißt
@@ -4475,4 +4601,68 @@ il mondo.
 
 Ormai è tutto nelle tue mani. Devi entrare
 nel complesso e fermare il Guardiano del
-Portale. Da solo.",,,,,,,,,,,,,,
+Portale. Da solo.",,,,,,,,,,,,,,,,
+,Kick Attack,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+KICKDMINTRO1,,,"You're a veteran Quality Control Manager
+at a Kick bottling plant. Your world is one
+of suits and ties, tests and reports, but
+above all making sure that every bottle
+of Kick that hits the streets is a
+brain-mashing brew of nitro-driven fizz.
+
+You are not having a good day.
+
+The line has been shut down and you pulled
+the cord. You didn't need a spectrometer
+to know that something was wrong - this
+batch was weak, it did nothing for mouth or
+mind. It lacked, well... Kick.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+KICKDMINTRO2,,,"So you, with loosened tie and your jacket
+on a hook were crawling through
+passageways trying to find the problem.
+Storage tanks, feeder pipes, filling
+nozzles, just what you expected...but wait.
+What's that? Out of a newly cut scar on
+the side of an otherwise pristine wall came
+a crudely fashioned pipe. Clumsily welded
+to a major feeder main, it disappeared into
+the darkness.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+KICKDMINTRO3,,,"Punching a small hole in the pipe with a
+screwdriver, the liquid that dripped to the
+ground confirmed what you already
+feared - it was Alpine Spew. Someone was
+using Alpine Spew to take the kick out of
+Kick! You could already hear them echoing
+up from below: Surfer Mutants with
+Flattops shouting ""Hey Dude!"" The screams
+of flying two liter bottles with teeth so
+sharp they'd tear you apart faster than
+the Spew itself. And most chilling, the
+taunts of a musty old lounge singer:
+""C'mere baby..."" It sounded like he wanted
+your career to be over too.
+
+Something had to be done and you were the
+man to do it. Tie off, armed only with the
+pistol from your desk and a can of Kick you
+crawled into the inky abyss. It was time to
+Kick some Alpine ass...","Punching a small hole in the pipe with a
+screwdriver, the liquid that dripped to the
+ground confirmed what you already
+feared - it was Alpine Spew. Someone was
+using Alpine Spew to take the kick out of
+Kick! You could already hear them echoing
+up from below: Surfer Mutants with
+Flattops shouting ""Hey Dude!"" The screams
+of flying two litre bottles with teeth so
+sharp they'd tear you apart faster than
+the Spew itself. And most chilling, the
+taunts of a musty old lounge singer:
+""C'mere baby..."" It sounded like he wanted
+your career to be over too.
+
+Something had to be done and you were the
+man to do it. Tie off, armed only with the
+pistol from your desk and a can of Kick you
+crawled into the inky abyss. It was time to
+Kick some Alpine ass...",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
