@@ -76,10 +76,17 @@ class WadFusionStatusBar : BaseStatusBar
 		let id1WeapSwapAlways = CVar.FindCVar("wf_compat_id24_weapons").GetInt() >= 2;
 		let hudId24Compat = CVar.FindCVar("wf_compat_id24_hud").GetBool();
 		
+		bool kickDm = false;
+		string mapPrefix = Level.MapName.Left(3).MakeLower();
+		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
+		let kickDmActors = CVar.FindCVar("wf_compat_kickdm_actors").GetInt();
+		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmActors == 1 ) || kickDmActors >= 2 )
+			kickDm = true;
+		
 		if ( hudId24Compat && ( ( isId1 && id1WeapSwap ) || id1WeapSwapAlways ) )
-			DrawImage("STBRFUEL", (160, 168), DI_ITEM_TOP);
+			DrawImage(kickDm ? "KSTBRFUE" : "STBRFUEL", (160, 168), DI_ITEM_TOP);
 		else
-			DrawImage("STBAR", (0, 168), DI_ITEM_OFFSETS);
+			DrawImage(kickDm ? "KSTBAR" : "STBAR", (0, 168), DI_ITEM_OFFSETS);
 		DrawImage("STTPRCNT", (90, 171), DI_ITEM_OFFSETS);
 		DrawImage("STTPRCNT", (221, 171), DI_ITEM_OFFSETS);
 		
@@ -125,23 +132,30 @@ class WadFusionStatusBar : BaseStatusBar
 	
 	protected virtual void DrawBarKeys()
 	{
+		bool kickDm = false;
+		string mapPrefix = Level.MapName.Left(3).MakeLower();
+		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
+		let kickDmActors = CVar.FindCVar("wf_compat_kickdm_actors").GetInt();
+		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmActors == 1 ) || kickDmActors >= 2 )
+			kickDm = true;
+		
 		bool locks[6];
 		String image;
 		for(int i = 0; i < 6; i++) locks[i] = CPlayer.mo.CheckKeys(i + 1, false, true);
 		// key 1
 		if (locks[1] && locks[4]) image = "STKEYS6";
-		else if (locks[1]) image = "STKEYS0";
+		else if (locks[1]) image = kickDm ? "KSTKEYS0" : "STKEYS0";
 		else if (locks[4]) image = "STKEYS3";
 		DrawImage(image, (239, 171), DI_ITEM_OFFSETS);
 		// key 2
 		if (locks[2] && locks[5]) image = "STKEYS7";
-		else if (locks[2]) image = "STKEYS1";
+		else if (locks[2]) image = kickDm ? "KSTKEYS1" : "STKEYS1";
 		else if (locks[5]) image = "STKEYS4";
 		else image = "";
 		DrawImage(image, (239, 181), DI_ITEM_OFFSETS);
 		// key 3
 		if (locks[0] && locks[3]) image = "STKEYS8";
-		else if (locks[0]) image = "STKEYS2";
+		else if (locks[0]) image = kickDm ? "KSTKEYS2" : "STKEYS2";
 		else if (locks[3]) image = "STKEYS5";
 		else image = "";
 		DrawImage(image, (239, 191), DI_ITEM_OFFSETS);
@@ -168,7 +182,7 @@ class WadFusionStatusBar : BaseStatusBar
 			 ( !isId1 && id1WeapSwapAlways && cell != null && ( hasPlasmaRifle || hasBfg9000 ) ) ||
 			 ( !isId1 && !id1WeapSwapAlways && fuel != null && ( hasIncinerator || hasHeatwave ) ) || hudId24 ) )
 		{
-			DrawImage("STAMMO24", (249, 168), DI_ITEM_OFFSETS);
+			DrawImage(kickDm ? "KSTAMM24" : "STAMMO24", (249, 168), DI_ITEM_OFFSETS);
 			int amt1, maxamt;
 			[amt1, maxamt] = GetAmount("Clip");
 			DrawString(mIndexFont, FormatNumber(amt1, 3), (288, 169), DI_TEXT_ALIGN_RIGHT);
@@ -222,7 +236,7 @@ class WadFusionStatusBar : BaseStatusBar
 	
 	protected virtual void DrawBarWeapons()
 	{
-		DrawImage("STARMS", (104, 168), DI_ITEM_OFFSETS);
+		DrawImage(kickDm ? "KSTARMS" : "STARMS", (104, 168), DI_ITEM_OFFSETS);
 		DrawImage(CPlayer.HasWeaponsInSlot(2)? "STYSNUM2" : "STGNUM2", (111, 172), DI_ITEM_OFFSETS);
 		DrawImage(CPlayer.HasWeaponsInSlot(3)? "STYSNUM3" : "STGNUM3", (123, 172), DI_ITEM_OFFSETS);
 		DrawImage(CPlayer.HasWeaponsInSlot(4)? "STYSNUM4" : "STGNUM4", (135, 172), DI_ITEM_OFFSETS);
@@ -305,6 +319,13 @@ class WadFusionStatusBar : BaseStatusBar
 		if ( CVar.FindCVar("wf_hud_ultrawide_fullscreen").GetBool() && !CVar.FindCVar("vid_fullscreen").GetBool() )
 			ultraWide = 0;
 		
+		bool kickDm = false;
+		string mapPrefix = Level.MapName.Left(3).MakeLower();
+		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
+		let kickDmActors = CVar.FindCVar("wf_compat_kickdm_actors").GetInt();
+		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmActors == 1 ) || kickDmActors >= 2 )
+			kickDm = true;
+		
 		Vector2 keypos = (-10 - ultraWide, 2);
 		int rowc = 0;
 		double roww = 0;
@@ -312,8 +333,17 @@ class WadFusionStatusBar : BaseStatusBar
 		{
 			if (i is "Key" && i.Icon.IsValid())
 			{
-				DrawTexture(i.Icon, keypos, DI_SCREEN_RIGHT_TOP|DI_ITEM_LEFT_TOP);
-				Vector2 size = TexMan.GetScaledSize(i.Icon);
+				TextureID keyIcon = i.Icon;
+				
+				if ( i is "BlueCard" )
+					keyIcon = kickDm ? TexMan.CheckForTexture("KSTKEYS0") : keyIcon;
+				else if ( i is "YellowCard" )
+					keyIcon = kickDm ? TexMan.CheckForTexture("KSTKEYS1") : keyIcon;
+				else if ( i is "RedCard" )
+					keyIcon = kickDm ? TexMan.CheckForTexture("KSTKEYS2") : keyIcon;
+				
+				DrawTexture(keyIcon, keypos, DI_SCREEN_RIGHT_TOP|DI_ITEM_LEFT_TOP);
+				Vector2 size = TexMan.GetScaledSize(keyIcon);
 				keypos.Y += size.Y + 2;
 				roww = max(roww, size.X);
 				if (++rowc == 3)

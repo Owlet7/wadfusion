@@ -94,11 +94,20 @@ extend class WadFusionStatusBar
 		
 		if ( altHUDHealth )
 		{
+			bool hasKickDmBerserk = hasBerserk && kickDm && Wads.CheckNumforName("KATRA0", Wads.NS_SPRITES) != -1;
+			int healthPosYOffsetKickDm = 0;
+			
+			if ( hasKickDmBerserk || ( kickDm && !hasBerserk ) )
+				healthPosYOffsetKickDm = -1;
+			
 			if ( multiplayer )
 				DrawImage("STFBANY", (3 + ultraWide, -35 - healthPosYOffset), DI_ITEM_OFFSETS|DI_SCREEN_LEFT_BOTTOM|DI_TRANSLATABLE, healthAlpha);
 			
 			if ( !altHUDMugshotReplace )
-				DrawImage(hasBerserk ? "PSTRA0" : "MEDIA0", (20 + ultraWide, -10 - healthPosYOffset), DI_SCREEN_LEFT_BOTTOM, healthAlpha);
+			{
+				DrawImage(hasBerserk ? ( hasKickDmBerserk ? "KATRA0" : "PSTRA0" ) : ( kickDm ? "KADIA0" : "MEDIA0" ),
+						  (20 + ultraWide, -10 - healthPosYOffset - healthPosYOffsetKickDm), DI_SCREEN_LEFT_BOTTOM, healthAlpha);
+			}
 			else
 				DrawTexture(GetMugShot(5), (3 + ultraWide, -35 - healthPosYOffset), DI_ITEM_OFFSETS|DI_SCREEN_LEFT_BOTTOM, healthAlpha);
 			
@@ -167,7 +176,7 @@ extend class WadFusionStatusBar
 				for ( int j = CPlayer.Weapons.SlotSize(slot); j >= 0; j-- )
 				{
 					let getWeaponSlot      = CPlayer.Weapons.GetWeapon(slot, j);
-					let slotFistBerserk    = getWeaponSlot == "Fist" && hasBerserk;
+					let slotFistBerserk    = ( getWeaponSlot == "Fist" || getWeaponSlot == "kickDmFist" ) && hasBerserk;
 					let slotSuperShotgun   = getWeaponSlot == "SuperShotgun";
 					let slotIncinerator    = getWeaponSlot == "ID24Incinerator";
 					let slotPlasmaRifle    = getWeaponSlot == "PlasmaRifle";
@@ -391,7 +400,7 @@ extend class WadFusionStatusBar
 			if ( locks[1] && locks[4] )
 				keyImage = "STKEYS6";
 			else if ( locks[1] )
-				keyImage = "STKEYS0";
+				keyImage = kickDm ? "KSTKEYS0" : "STKEYS0";
 			else if ( locks[4] )
 				keyImage = "STKEYS3";
 			if ( locks[1] || locks[4] )
@@ -402,7 +411,7 @@ extend class WadFusionStatusBar
 			if ( locks[2] && locks[5] )
 				keyImage = "STKEYS7";
 			else if ( locks[2] )
-				keyImage = "STKEYS1";
+				keyImage = kickDm ? "KSTKEYS1" : "STKEYS1";
 			else if ( locks[5] )
 				keyImage = "STKEYS4";
 			if ( locks[2] || locks[5] )
@@ -413,7 +422,7 @@ extend class WadFusionStatusBar
 			if ( locks[0] && locks[3] )
 				keyImage = "STKEYS8";
 			else if ( locks[0] )
-				keyImage = "STKEYS2";
+				keyImage = kickDm ? "KSTKEYS2" : "STKEYS2";
 			else if ( locks[3] )
 				keyImage = "STKEYS5";
 			if ( locks[0] || locks[3] )

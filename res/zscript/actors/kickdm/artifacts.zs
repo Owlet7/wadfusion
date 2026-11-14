@@ -46,4 +46,12 @@ class KickDmBerserk : Berserk
 		Super.BeginPlay();
 		sprite = GetSpriteIndex(Wads.CheckNumforName("KATRA0", Wads.NS_SPRITES) != -1 ? "KATR" : "PSTR");
 	}
+	States
+	{
+	Pickup:
+		TNT1 A 0 A_GiveInventory("PowerStrength");
+		TNT1 A 0 HealThing(100, 0);
+		TNT1 A 0 A_SelectWeapon("KickDmFist");
+		Stop;
+	}
 }
