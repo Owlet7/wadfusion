@@ -87,19 +87,12 @@ class WadFusionStaticHandler : StaticEventHandler
 				{
 					if ( nextMapName.Mid(6) == String.Format("%02i", mlPistolStarts[i]) )
 					{
-						ForcePistolStart();
+						ForcePistolStart(0);
 						break;
 					}
 				}
 			}
 		}
-		
-		// replace kick attack fist and pistol with regular versions
-		string mapPrefix = Level.MapName.Left(3).MakeLower();
-		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
-		let kickDmActors = CVar.FindCVar("wf_compat_kickdm_actors").GetInt();
-		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmActors == 1 ) || kickDmActors >= 2 )
-			KickDmTakeDefaultInventory();
 	}
 	
 	override void WorldLinePreActivated(WorldEvent e)
@@ -125,7 +118,7 @@ class WadFusionStaticHandler : StaticEventHandler
 		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
 		let kickDmActors = CVar.FindCVar("wf_compat_kickdm_actors").GetInt();
 		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmActors == 1 ) || kickDmActors >= 2 )
-			KickDmGiveDefaultInventory();
+			KickDmInventoryReplacement();
 	}
 	
 	override void RenderOverlay(RenderEvent e)
@@ -133,7 +126,7 @@ class WadFusionStaticHandler : StaticEventHandler
 		HackMapsOverlay(); // wf_story.zs
 	}
 	
-	void ForcePistolStart()
+	void ForcePistolStart(bool kill)
 	{
 		for ( int i; i < MAXPLAYERS; i++ )
 		{
@@ -144,15 +137,20 @@ class WadFusionStaticHandler : StaticEventHandler
 			
 			if ( pPawn.Health > 0 )
 			{
-				players[i].Health = pPawn.Default.Health;
-				pPawn.Health = pPawn.Default.Health;
-				pPawn.ClearInventory();
-				pPawn.GiveDefaultInventory();
+				if ( !kill )
+				{
+					players[i].Health = pPawn.Default.Health;
+					pPawn.Health = pPawn.Default.Health;
+					pPawn.ClearInventory();
+					pPawn.GiveDefaultInventory();
+				}
+				else
+					pPawn.DamageMobj(null, null, 2147483647, "");
 			}
 		}
 	}
 	
-	void KickDmGiveDefaultInventory()
+	void KickDmInventoryReplacement()
 	{
 		for ( int i; i < MAXPLAYERS; i++ )
 		{
@@ -202,61 +200,6 @@ class WadFusionStaticHandler : StaticEventHandler
 				{
 					pPawn.TakeInventory("Fist", 1);
 					pPawn.GiveInventory("KickDmFist", 1);
-				}
-			}
-		}
-	}
-	
-	void KickDmTakeDefaultInventory()
-	{
-		for ( int i; i < MAXPLAYERS; i++ )
-		{
-			if ( !playerInGame[i] || !players[i].mo )
-				continue;
-			
-			PlayerPawn pPawn = PlayerPawn(players[i].mo);
-			
-			if ( pPawn.Health > 0 )
-			{
-				if ( pPawn.FindInventory("KickDmPlasmaRifle") )
-				{
-					pPawn.TakeInventory("KickDmPlasmaRifle", 1);
-					pPawn.TakeInventory("Cell", 40);
-					pPawn.GiveInventory("PlasmaRifle", 1);
-				}
-				
-				if ( pPawn.FindInventory("KickDmRocketLauncher") )
-				{
-					pPawn.TakeInventory("KickDmRocketLauncher", 1);
-					pPawn.TakeInventory("RocketAmmo", 2);
-					pPawn.GiveInventory("RocketLauncher", 1);
-				}
-				
-				if ( pPawn.FindInventory("KickDmChaingun") )
-				{
-					pPawn.TakeInventory("KickDmChaingun", 1);
-					pPawn.TakeInventory("Clip", 20);
-					pPawn.GiveInventory("Chaingun", 1);
-				}
-				
-				if ( pPawn.FindInventory("KickDmShotgun") )
-				{
-					pPawn.TakeInventory("KickDmShotgun", 1);
-					pPawn.TakeInventory("Shell", 8);
-					pPawn.GiveInventory("Shotgun", 1);
-				}
-				
-				if ( pPawn.FindInventory("KickDmPistol") )
-				{
-					pPawn.TakeInventory("KickDmPistol", 1);
-					pPawn.TakeInventory("Clip", 20);
-					pPawn.GiveInventory("Pistol", 1);
-				}
-				
-				if ( pPawn.FindInventory("KickDmFist") )
-				{
-					pPawn.TakeInventory("KickDmFist", 1);
-					pPawn.GiveInventory("Fist", 1);
 				}
 			}
 		}

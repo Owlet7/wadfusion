@@ -137,10 +137,11 @@ class WadFusionHandler : EventHandler
 			DoId24ActorTransparency(e);
 		
 		// replace some actor sounds and inventory icons with kickdm versions
-		string mapPrefix = Level.MapName.Left(3).MakeLower();
+		string mapName = Level.MapName.MakeLower();
+		string mapPrefix = mapName.Left(3).MakeLower();
 		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
 		let kickDmActors = CVar.FindCVar("wf_compat_kickdm_actors").GetInt();
-		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmActors == 1 ) || kickDmActors >= 2 )
+		if ( ( ( mapPrefix == "ka_" || mapName == "wf_newgame_kickdm" ) && kickDmSbt && kickDmActors == 1 ) || kickDmActors >= 2 )
 			DoKickDmActorModifications(e);
 		
 		// don't count spawned enemies e.g. icon of sin summons
