@@ -386,8 +386,8 @@ extend class WadFusionStatusBar
 			else if ( currentAmmoLength > 3 )
 				keyInvPosXOffset = 14 * ( currentAmmoLength - 3 );
 			
-			Vector2 keyInvPos = (-84 - keyInvPosXOffset - ultraWide, -25);
-			int keyInvPosYIncrement = 8;
+			Vector2 keyInvPos = (-84 - keyInvPosXOffset - ultraWide, -11);
+			int keyInvPosYIncrement = 10;
 			
 			String keyImage = "";
 			
@@ -396,16 +396,16 @@ extend class WadFusionStatusBar
 			for ( int i = 0; i < 6; i++ )
 				locks[i] = CPlayer.mo.CheckKeys(i + 1, false, true);
 			
-			// Blue key
-			if ( locks[1] && locks[4] )
-				keyImage = "STKEYS6";
-			else if ( locks[1] )
-				keyImage = kickDm ? "KSTKEYS0" : "STKEYS0";
-			else if ( locks[4] )
-				keyImage = "STKEYS3";
-			if ( locks[1] || locks[4] )
+			// Red key
+			if ( locks[0] && locks[3] )
+				keyImage = "STKEYS8";
+			else if ( locks[0] )
+				keyImage = kickDm ? "KSTKEYS2" : "STKEYS2";
+			else if ( locks[3] )
+				keyImage = "STKEYS5";
+			if ( locks[0] || locks[3] )
 				DrawImage(keyImage, keyInvPos, DI_SCREEN_RIGHT_BOTTOM, keysAlpha);
-			keyInvPos.Y += keyInvPosYIncrement;
+			keyInvPos.Y -= keyInvPosYIncrement;
 			
 			// Yellow key
 			if ( locks[2] && locks[5] )
@@ -416,16 +416,16 @@ extend class WadFusionStatusBar
 				keyImage = "STKEYS4";
 			if ( locks[2] || locks[5] )
 				DrawImage(keyImage, keyInvPos, DI_SCREEN_RIGHT_BOTTOM, keysAlpha);
-			keyInvPos.Y += keyInvPosYIncrement;
+			keyInvPos.Y -= keyInvPosYIncrement;
 			
-			// Red key
-			if ( locks[0] && locks[3] )
-				keyImage = "STKEYS8";
-			else if ( locks[0] )
-				keyImage = kickDm ? "KSTKEYS2" : "STKEYS2";
-			else if ( locks[3] )
-				keyImage = "STKEYS5";
-			if ( locks[0] || locks[3] )
+			// Blue key
+			if ( locks[1] && locks[4] )
+				keyImage = "STKEYS6";
+			else if ( locks[1] )
+				keyImage = kickDm ? "KSTKEYS0" : "STKEYS0";
+			else if ( locks[4] )
+				keyImage = "STKEYS3";
+			if ( locks[1] || locks[4] )
 				DrawImage(keyImage, keyInvPos, DI_SCREEN_RIGHT_BOTTOM, keysAlpha);
 		}
 		
