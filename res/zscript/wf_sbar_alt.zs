@@ -35,8 +35,8 @@ extend class WadFusionStatusBar
 		bool kickDm = false;
 		string mapPrefix = Level.MapName.Left(3).MakeLower();
 		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
-		let kickDmActors = CVar.FindCVar("wf_compat_kickdm_actors").GetInt();
-		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmActors == 1 ) || kickDmActors >= 2 )
+		let kickDmHUD = CVar.FindCVar("wf_compat_kickdm_hud").GetInt();
+		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmHUD == 1 ) || kickDmHUD >= 2 )
 			kickDm = true;
 		
 		let altHUDMugshot         = CVar.FindCVar("wf_hud_alt_mugshot").GetInt() >= 2;

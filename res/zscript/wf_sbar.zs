@@ -79,14 +79,16 @@ class WadFusionStatusBar : BaseStatusBar
 		bool kickDm = false;
 		string mapPrefix = Level.MapName.Left(3).MakeLower();
 		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
-		let kickDmActors = CVar.FindCVar("wf_compat_kickdm_actors").GetInt();
-		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmActors == 1 ) || kickDmActors >= 2 )
+		let kickDmHUD = CVar.FindCVar("wf_compat_kickdm_hud").GetInt();
+		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmHUD == 1 ) || kickDmHUD >= 2 )
 			kickDm = true;
 		
 		if ( hudId24Compat && ( ( isId1 && id1WeapSwap ) || id1WeapSwapAlways ) )
 			DrawImage(kickDm ? "KSTBRFUE" : "STBRFUEL", (160, 168), DI_ITEM_TOP);
+		else if ( kickDm )
+			DrawImage("KSTBAR", (160, 168), DI_ITEM_TOP);
 		else
-			DrawImage(kickDm ? "KSTBAR" : "STBAR", (0, 168), DI_ITEM_OFFSETS);
+			DrawImage("STBAR", (0, 168), DI_ITEM_OFFSETS);
 		DrawImage("STTPRCNT", (90, 171), DI_ITEM_OFFSETS);
 		DrawImage("STTPRCNT", (221, 171), DI_ITEM_OFFSETS);
 		
@@ -135,8 +137,8 @@ class WadFusionStatusBar : BaseStatusBar
 		bool kickDm = false;
 		string mapPrefix = Level.MapName.Left(3).MakeLower();
 		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
-		let kickDmActors = CVar.FindCVar("wf_compat_kickdm_actors").GetInt();
-		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmActors == 1 ) || kickDmActors >= 2 )
+		let kickDmHUD = CVar.FindCVar("wf_compat_kickdm_hud").GetInt();
+		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmHUD == 1 ) || kickDmHUD >= 2 )
 			kickDm = true;
 		
 		bool locks[6];
@@ -175,6 +177,13 @@ class WadFusionStatusBar : BaseStatusBar
 		let hasBfg9000 = CPlayer.mo.FindInventory("BFG9000");
 		let hasIncinerator = CPlayer.mo.FindInventory("ID24Incinerator");
 		let hasHeatwave = CPlayer.mo.FindInventory("ID24CalamityBlade");
+		
+		bool kickDm = false;
+		string mapPrefix = Level.MapName.Left(3).MakeLower();
+		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
+		let kickDmHUD = CVar.FindCVar("wf_compat_kickdm_hud").GetInt();
+		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmHUD == 1 ) || kickDmHUD >= 2 )
+			kickDm = true;
 		
 		// Only show id24 style ammo if the player has both cell and fuel ammo, or if wf_hud_id24 is true
 		if ( hudId24Compat && ( ( isId1 && id1WeapSwap && cell != null && ( hasPlasmaRifle || hasBfg9000 ) ) ||
@@ -236,6 +245,13 @@ class WadFusionStatusBar : BaseStatusBar
 	
 	protected virtual void DrawBarWeapons()
 	{
+		bool kickDm = false;
+		string mapPrefix = Level.MapName.Left(3).MakeLower();
+		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
+		let kickDmHUD = CVar.FindCVar("wf_compat_kickdm_hud").GetInt();
+		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmHUD == 1 ) || kickDmHUD >= 2 )
+			kickDm = true;
+		
 		DrawImage(kickDm ? "KSTARMS" : "STARMS", (104, 168), DI_ITEM_OFFSETS);
 		DrawImage(CPlayer.HasWeaponsInSlot(2)? "STYSNUM2" : "STGNUM2", (111, 172), DI_ITEM_OFFSETS);
 		DrawImage(CPlayer.HasWeaponsInSlot(3)? "STYSNUM3" : "STGNUM3", (123, 172), DI_ITEM_OFFSETS);
@@ -269,7 +285,22 @@ class WadFusionStatusBar : BaseStatusBar
 				hudHealthYOffset = 20;
 		
 		let berserk = CPlayer.mo.FindInventory("PowerStrength");
-		DrawImage(berserk? "PSTRA0" : "MEDIA0", (20 + ultraWide, -2 - hudHealthYOffset));
+		
+		bool kickDm = false;
+		string mapPrefix = Level.MapName.Left(3).MakeLower();
+		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
+		let kickDmHUD = CVar.FindCVar("wf_compat_kickdm_hud").GetInt();
+		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmHUD == 1 ) || kickDmHUD >= 2 )
+			kickDm = true;
+		
+		bool hasKickDmBerserk = berserk && kickDm && Wads.CheckNumforName("KATRA0", Wads.NS_SPRITES) != -1;
+		int hudHealthYOffsetKickDm = 0;
+		if ( hasKickDmBerserk || ( kickDm && !berserk ) )
+			hudHealthYOffsetKickDm = -1;
+		
+		DrawImage(berserk ? ( hasKickDmBerserk ? "KATRA0" : "PSTRA0" ) : ( kickDm ? "KADIA0" : "MEDIA0" ),
+				  (20 + ultraWide, -2 - hudHealthYOffset - hudHealthYOffsetKickDm));
+		
 		DrawString(mHUDFont, FormatNumber(CPlayer.health, 3), (44 + ultraWide, -20 - hudHealthYOffset));
 		
 		// Draw armor
@@ -322,8 +353,8 @@ class WadFusionStatusBar : BaseStatusBar
 		bool kickDm = false;
 		string mapPrefix = Level.MapName.Left(3).MakeLower();
 		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
-		let kickDmActors = CVar.FindCVar("wf_compat_kickdm_actors").GetInt();
-		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmActors == 1 ) || kickDmActors >= 2 )
+		let kickDmHUD = CVar.FindCVar("wf_compat_kickdm_hud").GetInt();
+		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmHUD == 1 ) || kickDmHUD >= 2 )
 			kickDm = true;
 		
 		Vector2 keypos = (-10 - ultraWide, 2);
