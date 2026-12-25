@@ -351,7 +351,10 @@ extend class WadFusionStaticHandler
 			if ( Level.MapTime >= 1 )
 			{
 				if ( CVar.FindCVar("wf_compat_pistolstart").GetBool() )
+				{
+					ForcePistolStart(0);
 					ForcePistolStart(1);
+				}
 				
 				Level.ChangeLevel(nextMap, 0, CHANGELEVEL_NOINTERMISSION);
 			}
