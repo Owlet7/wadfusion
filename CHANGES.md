@@ -18,6 +18,8 @@
 - Added "Show negative health" option for the alternate fullscreen HUD.
 - Made the weapon slots in the alternate fullscreen HUD show which weapon is
   being switched to as the current weapon is lowered.
+- Improved how custom weapons are handled by the weapon slots in the alternate
+  fullscreen HUD.
 - Made the deathmatch frags icon in the alternate fullscreen HUD animated.
 - Added support for "sigil_mp3" and "sigil2_shreds" filenames.
 - Added Italian localisation. (by STHX)

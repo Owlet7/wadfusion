@@ -26,18 +26,15 @@ extend class WadFusionStatusBar
 		if ( CVar.FindCVar("wf_hud_ultrawide_fullscreen").GetBool() && !CVar.FindCVar("vid_fullscreen").GetBool() )
 			ultraWide = 0;
 		
-		let id1WeapSwap        = CVar.FindCVar("wf_compat_id24_weapons").GetInt() == 1;
-		let id1WeapSwapAlways  = CVar.FindCVar("wf_compat_id24_weapons").GetInt() >= 2;
+		let id1WeapSwap       = CVar.FindCVar("wf_compat_id24_weapons").GetInt() == 1;
+		let id1WeapSwapAlways = CVar.FindCVar("wf_compat_id24_weapons").GetInt() >= 2;
+		
+		let kickDmSbt       = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
+		let kickDmCompat    = CVar.FindCVar("wf_compat_kickdm_actors").GetInt();
+		let kickDmCompatHUD = CVar.FindCVar("wf_compat_kickdm_hud").GetInt();
 		
 		let hudId24            = CVar.FindCVar("wf_hud_id24").GetBool();
 		let hudSwapHealthArmor = CVar.FindCVar("wf_hud_swaphealtharmor").GetBool();
-		
-		bool kickDm = false;
-		string mapPrefix = Level.MapName.Left(3).MakeLower();
-		let kickDmSbt = CVar.FindCVar("wf_map_kickdm_sbt").GetBool();
-		let kickDmHUD = CVar.FindCVar("wf_compat_kickdm_hud").GetInt();
-		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmHUD == 1 ) || kickDmHUD >= 2 )
-			kickDm = true;
 		
 		let altHUDMugshot         = CVar.FindCVar("wf_hud_alt_mugshot").GetInt() >= 2;
 		let altHUDMugshotReplace  = CVar.FindCVar("wf_hud_alt_mugshot").GetInt() == 1;
@@ -76,6 +73,15 @@ extend class WadFusionStatusBar
 		double infoAlpha    = CVar.FindCVar("wf_hud_alt_alpha_info").GetFloat();
 		
 		String mapName = Level.MapName.MakeLower();
+		string mapPrefix = mapName.Left(3);
+		
+		bool kickDmHUD = false;
+		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmCompatHUD == 1 ) || kickDmCompatHUD >= 2 )
+			kickDmHUD = true;
+		
+		bool kickDmWeapSwap = false;
+		if ( ( mapPrefix == "ka_" && kickDmSbt && kickDmCompat == 1 ) || kickDmCompat >= 2 )
+			kickDmWeapSwap = true;
 		
 		// Draw health
 		int healthPosYOffset = 0;
@@ -94,10 +100,10 @@ extend class WadFusionStatusBar
 		
 		if ( altHUDHealth )
 		{
-			bool hasKickDmBerserk = hasBerserk && kickDm && Wads.CheckNumforName("KATRA0", Wads.NS_SPRITES) != -1;
+			bool hasKickDmBerserk = hasBerserk && kickDmHUD && Wads.CheckNumforName("KATRA0", Wads.NS_SPRITES) != -1;
 			int healthPosYOffsetKickDm = 0;
 			
-			if ( hasKickDmBerserk || ( kickDm && !hasBerserk ) )
+			if ( hasKickDmBerserk || ( kickDmHUD && !hasBerserk ) )
 				healthPosYOffsetKickDm = -1;
 			
 			if ( multiplayer )
@@ -105,7 +111,7 @@ extend class WadFusionStatusBar
 			
 			if ( !altHUDMugshotReplace )
 			{
-				DrawImage(hasBerserk ? ( hasKickDmBerserk ? "KATRA0" : "PSTRA0" ) : ( kickDm ? "KADIA0" : "MEDIA0" ),
+				DrawImage(hasBerserk ? ( hasKickDmBerserk ? "KATRA0" : "PSTRA0" ) : ( kickDmHUD ? "KADIA0" : "MEDIA0" ),
 						  (20 + ultraWide, -10 - healthPosYOffset - healthPosYOffsetKickDm), DI_SCREEN_LEFT_BOTTOM, healthAlpha);
 			}
 			else
@@ -153,11 +159,11 @@ extend class WadFusionStatusBar
 		}
 		
 		// Draw weapon slots
+		let isId1           = mapPrefix == "lr_";
 		let hasIncinerator  = CPlayer.mo.FindInventory("ID24Incinerator");
 		let hasPlasmaRifle  = CPlayer.mo.FindInventory("PlasmaRifle");
 		let hasHeatwave     = CPlayer.mo.FindInventory("ID24CalamityBlade");
 		let hasBfg9000      = CPlayer.mo.FindInventory("BFG9000");
-		let isId1           = mapName.Left(3) == "lr_";
 		
 		if ( altHUDWeapInv )
 		{
@@ -175,21 +181,69 @@ extend class WadFusionStatusBar
 				
 				for ( int j = CPlayer.Weapons.SlotSize(slot); j >= 0; j-- )
 				{
-					let getWeaponSlot      = CPlayer.Weapons.GetWeapon(slot, j);
-					let slotFistBerserk    = ( getWeaponSlot == "Fist" || getWeaponSlot == "kickDmFist" ) && hasBerserk;
-					let slotSuperShotgun   = getWeaponSlot == "SuperShotgun";
-					let slotIncinerator    = getWeaponSlot == "ID24Incinerator";
-					let slotPlasmaRifle    = getWeaponSlot == "PlasmaRifle";
-					let slotHeatwave       = getWeaponSlot == "ID24CalamityBlade";
-					let slotBfg9000        = getWeaponSlot == "BFG9000";
-					let weaponSlotReplaced = getWeaponSlot != null && Actor.GetReplacee(getWeaponSlot) != getWeaponSlot;
+					let getWeaponSlot = CPlayer.Weapons.GetWeapon(slot, j);
 					
-					let replacedSuperShotgun = Actor.GetReplacement("SuperShotgun")      != "SuperShotgun";
-					let replacedIncinerator  = Actor.GetReplacement("ID24Incinerator")   != "ID24Incinerator";
-					let replacedPlasmaRifle  = Actor.GetReplacement("PlasmaRifle")       != "PlasmaRifle";
-					let replacedHeatwave     = Actor.GetReplacement("ID24CalamityBlade") != "ID24CalamityBlade";
-					let replacedBfg9000      = Actor.GetReplacement("BFG9000")           != "BFG9000";
+					let weaponSlotReplaced = getWeaponSlot != null && Actor.GetReplacement(getWeaponSlot) != getWeaponSlot;
+					if ( weaponSlotReplaced && !CPlayer.mo.FindInventory(getWeaponSlot) )
+						continue;
 					
+					let isDoom1 = mapName.Left(1) == "e" && mapName.Mid(2, 1) == "m";
+					let slotSuperShotgun = getWeaponSlot == "SuperShotgun";
+					let hasSuperShotgun = CPlayer.mo.FindInventory("SuperShotgun");
+					if ( slotSuperShotgun && ( isDoom1 && !hasSuperShotgun ) )
+						continue;
+					
+					let slotIncinerator = getWeaponSlot == "ID24Incinerator";
+					let slotPlasmaRifle = getWeaponSlot == "PlasmaRifle";
+					let slotHeatwave    = getWeaponSlot == "ID24CalamityBlade";
+					let slotBfg9000     = getWeaponSlot == "BFG9000";
+					if ( !hudId24 )
+					{
+						if ( ( slotIncinerator && ( !isId1 && !hasIncinerator ) ) ||
+							 ( slotPlasmaRifle && (  isId1 && !hasPlasmaRifle ) ) ||
+							 ( slotHeatwave    && ( !isId1 && !hasHeatwave    ) ) ||
+							 ( slotBfg9000     && (  isId1 && !hasBfg9000     ) ) )
+						{
+							weapInvPos.X += weapInvPosXIncrement;
+						}
+					}
+					
+					let slotFist                 = getWeaponSlot == "Fist";
+					let slotPistol               = getWeaponSlot == "Pistol";
+					let slotShotgun              = getWeaponSlot == "Shotgun";
+					let slotChaingun             = getWeaponSlot == "Chaingun";
+					let slotRocketLauncher       = getWeaponSlot == "RocketLauncher";
+					let slotKickDmFist           = getWeaponSlot == "KickDmFist";
+					let slotKickDmPistol         = getWeaponSlot == "KickDmPistol";
+					let slotKickDmShotgun        = getWeaponSlot == "KickDmShotgun";
+					let slotKickDmChaingun       = getWeaponSlot == "KickDmChaingun";
+					let slotKickDmRocketLauncher = getWeaponSlot == "KickDmRocketLauncher";
+					let slotKickDmPlasmaRifle    = getWeaponSlot == "KickDmPlasmaRifle";
+					let hasKickDmFist            = CPlayer.mo.FindInventory("KickDmFist");
+					let hasKickDmPistol          = CPlayer.mo.FindInventory("KickDmPistol");
+					let hasKickDmShotgun         = CPlayer.mo.FindInventory("KickDmShotgun");
+					let hasKickDmChaingun        = CPlayer.mo.FindInventory("KickDmChaingun");
+					let hasKickDmRocketLauncher  = CPlayer.mo.FindInventory("KickDmRocketLauncher");
+					let hasKickDmPlasmaRifle     = CPlayer.mo.FindInventory("KickDmPlasmaRifle");
+					if ( kickDmWeapSwap )
+					{
+						if ( slotFist || slotPistol || slotShotgun || slotChaingun || slotRocketLauncher || slotPlasmaRifle )
+							continue;
+					}
+					else
+					{
+						if ( ( slotKickDmFist           && !hasKickDmFist           ) ||
+							 ( slotKickDmPistol         && !hasKickDmPistol         ) ||
+							 ( slotKickDmShotgun        && !hasKickDmShotgun        ) ||
+							 ( slotKickDmChaingun       && !hasKickDmChaingun       ) ||
+							 ( slotKickDmRocketLauncher && !hasKickDmRocketLauncher ) ||
+							 ( slotKickDmPlasmaRifle    && !hasKickDmPlasmaRifle    ) )
+						{
+							weapInvPos.X += weapInvPosXIncrement;
+						}
+					}
+					
+					let slotFistBerserk  = ( slotFist || slotKickDmFist ) && hasBerserk;
 					let weapReady        = CPlayer.ReadyWeapon;
 					let weapPending      = CPlayer.PendingWeapon;
 					let weapInvReady     = weapReady != null && getWeaponSlot == weapReady.GetClassName();
@@ -198,28 +252,11 @@ extend class WadFusionStatusBar
 					let weapInvColor     = slotFistBerserk ? Font.CR_RED : ( weapInvReady ? Font.CR_GOLD : Font.CR_WHITE);
 					let weapInvAlphaType = weapInvHighlight ? weapInvAlpha : weapInvAlpha * 0.4;
 					
-					let hasSuperShotgun = CPlayer.mo.FindInventory("SuperShotgun");
-					let isDoom1         = mapName.Left(1) == "e" && mapName.Mid(2, 1) == "m";
-					
 					if ( CPlayer.mo.FindInventory(getWeaponSlot) )
 						DrawString(mIndexFont, slotStr, weapInvPos, DI_SCREEN_RIGHT_BOTTOM, weapInvColor, weapInvAlphaType);
 					
-					if ( j > 0 && !weaponSlotReplaced )
+					if ( j > 0 )
 						weapInvPos.X -= weapInvPosXIncrement;
-					
-					if ( slotSuperShotgun && ( isDoom1 && !hasSuperShotgun ) && !replacedSuperShotgun )
-						weapInvPos.X += weapInvPosXIncrement;
-					
-					if ( !hudId24 )
-					{
-						if ( ( slotIncinerator && ( !isId1 && !hasIncinerator ) && !replacedIncinerator ) ||
-							 ( slotPlasmaRifle && ( isId1 && !hasPlasmaRifle ) && !replacedPlasmaRifle ) ||
-							 ( slotHeatwave && ( !isId1 && !hasHeatwave ) && !replacedHeatwave ) ||
-							 ( slotBfg9000 && ( isId1 && !hasBfg9000 ) && !replacedBfg9000 ) )
-						{
-							weapInvPos.X += weapInvPosXIncrement;
-						}
-					}
 				}
 			}
 		}
@@ -400,7 +437,7 @@ extend class WadFusionStatusBar
 			if ( locks[0] && locks[3] )
 				keyImage = "STKEYS8";
 			else if ( locks[0] )
-				keyImage = kickDm ? "KSTKEYS2" : "STKEYS2";
+				keyImage = kickDmHUD ? "KSTKEYS2" : "STKEYS2";
 			else if ( locks[3] )
 				keyImage = "STKEYS5";
 			if ( locks[0] || locks[3] )
@@ -411,7 +448,7 @@ extend class WadFusionStatusBar
 			if ( locks[2] && locks[5] )
 				keyImage = "STKEYS7";
 			else if ( locks[2] )
-				keyImage = kickDm ? "KSTKEYS1" : "STKEYS1";
+				keyImage = kickDmHUD ? "KSTKEYS1" : "STKEYS1";
 			else if ( locks[5] )
 				keyImage = "STKEYS4";
 			if ( locks[2] || locks[5] )
@@ -422,7 +459,7 @@ extend class WadFusionStatusBar
 			if ( locks[1] && locks[4] )
 				keyImage = "STKEYS6";
 			else if ( locks[1] )
-				keyImage = kickDm ? "KSTKEYS0" : "STKEYS0";
+				keyImage = kickDmHUD ? "KSTKEYS0" : "STKEYS0";
 			else if ( locks[4] )
 				keyImage = "STKEYS3";
 			if ( locks[1] || locks[4] )
@@ -463,7 +500,7 @@ extend class WadFusionStatusBar
 		// Draw stats
 		if ( deathmatch && altHUDFrags )
 		{
-			DrawImage(kickDm ? "M_KICK1" : "M_SKULL1", (20 + ultraWide, -64), DI_SCREEN_LEFT_BOTTOM, fragsAlpha);
+			DrawImage(kickDmHUD ? "M_KICK1" : "M_SKULL1", (20 + ultraWide, -64), DI_SCREEN_LEFT_BOTTOM, fragsAlpha);
 			DrawString(mHUDFont, FormatNumber(CPlayer.FragCount, 1), (40 + ultraWide, -79),
 					   DI_SCREEN_LEFT_BOTTOM|DI_NOSHADOW, Font.CR_WHITE, fragsAlpha);
 		}
