@@ -1063,7 +1063,8 @@ def make_dirs():
     if not path.exists(DEST_DIR):
         os.mkdir(DEST_DIR)
     for dirname in ['colormaps', 'flats', 'graphics', 'mapinfo', 'maps',
-                    'music', 'patches', 'sounds', 'sprites', 'texdefs', 'zscript']:
+                    'music', 'patches', 'sounds', 'sprites', 'texdefs',
+                    'zscript', 'zscript/actors', 'zscript/actors/kickdm']:
         if not path.exists(DEST_DIR + dirname):
             os.mkdir(DEST_DIR + dirname)
 
