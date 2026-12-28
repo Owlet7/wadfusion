@@ -198,6 +198,9 @@ def declare_data():
         'texdefs/id1.txt',
         'texdefs/masterlevels.txt',
         'texdefs/masterlevelsrejects.txt',
+        'texdefs/kickdm.txt',
+        'texdefs/kickdm1.txt',
+        'texdefs/kickdm2.txt',
         'mapinfo/doomednums.txt',
         'mapinfo/episodes.txt',
         'mapinfo/clusters.txt',
@@ -1089,6 +1092,8 @@ def add_newgame():
         RES_FILES += ['maps/WF_NEWGAME_MAP01.wad']
     if map_exists('ml_map01'):
         RES_FILES += ['maps/WF_NEWGAME_ML_MAP01.wad']
+    if map_exists('ka_e1m1') or map_exists('ka_map01'):
+        RES_FILES += ['maps/WF_NEWGAME_KICKDM.wad']
     if map_exists('nv_map01'):
         RES_FILES += ['maps/WF_NEWGAME_NV_MAP01.wad']
     if map_exists('tn_map01'):
@@ -1127,11 +1132,11 @@ def add_sndinfo():
         texfile.write('$include "sndinfo.kickdm.txt"\n')
 
 def copy_resources():
+    # add newgame maps only for present wads
+    add_newgame()
     for src_file in RES_FILES:
         logs('Copying %s' % src_file)
         copyfile(RES_DIR + src_file, DEST_DIR + src_file)
-    # add newgame maps only for present wads
-    add_newgame()
     # add texture definition includes only for present wads
     add_textures()
     # add sound definition includes only for present wads
